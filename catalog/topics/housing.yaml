@@ -1,0 +1,448 @@
+sources:
+  - id: wogg-decision
+    title: § 24 WoGG – Entscheidung über den Wohngeldantrag
+    url: https://www.gesetze-im-internet.de/wogg/__24.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 24 Abs. 1 bis 3
+  - id: wogg-exclusion
+    title: § 7 WoGG – Ausschluss vom Wohngeld
+    url: https://www.gesetze-im-internet.de/wogg/__7.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 7 Abs. 1 Satz 1 Nr. 1 und Ausnahmen, Abs. 2
+  - id: berlin-jobcenter
+    title: Berliner Jobcenter
+    url: https://www.berlin.de/jobcenter/
+    publisher: Land Berlin · Berliner Jobcenter
+    retrievedAt: 2026-11-21
+    section: Berliner Jobcenter
+  - id: sgb-basic-income
+    title: § 7 SGB II – Leistungsberechtigte
+    url: https://www.gesetze-im-internet.de/sgb_2/__7.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 7 Abs. 1 und 2
+  - id: wage-statement
+    title: § 108 GewO – Abrechnung des Arbeitsentgelts
+    url: https://www.gesetze-im-internet.de/gewo/__108.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 108 Abs. 1 und 2
+  - id: rent-contract-law
+    title: § 126 BGB – Schriftform
+    url: https://www.gesetze-im-internet.de/bgb/__126.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 126 Abs. 2 – Unterzeichnung des Vertrags
+  - id: rent-receipt-law
+    title: § 368 BGB – Quittung
+    url: https://www.gesetze-im-internet.de/bgb/__368.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 368 Satz 1 – schriftliches Empfangsbekenntnis
+  - id: ba-basic-income-booklet
+    title: Merkblatt SGB II
+    url: https://www.arbeitsagentur.de/datei/merkblatt-sgb2_ba043375.pdf
+    publisher: Bundesagentur für Arbeit
+    retrievedAt: 2026-11-21
+    section: Rundfunkbeitrag – Bescheinigung zur Vorlage beim Beitragsservice
+
+services:
+  - id: housing-benefit
+    name: Wohngeld als Mietzuschuss
+    nameEn: Housing benefit for tenants
+    description: Mietzuschuss für den selbst genutzten Wohnraum bei der zuständigen Berliner Wohngeldstelle
+      beantragen. Das Verfahren steht auch Untermietenden offen.
+    summary: >-
+      Wer in Berlin zur Miete oder Untermiete wohnt, kann bei der Wohngeldstelle einen Zuschuss zur
+      Miete beantragen. Legen Sie für den Antrag Ausweis- und Einkommensnachweise, eine Kopie des
+      Mietvertrags und Belege für die Zahlungen der letzten drei Monate bereit.
+    summaryEn: >-
+      Berlin tenants and subtenants can apply for help with rent at the housing benefit office.
+      Prepare identity and income documents, a copy of the tenancy agreement and evidence of rent
+      paid over the last three months.
+    url: https://service.berlin.de/dienstleistung/120656/
+    initiatedBy: applicant
+  - id: basic-income-support
+    name: Grundsicherungsgeld nach dem SGB II
+    nameEn: Basic income support under SGB II
+    description: Leistungen zur Sicherung des Lebensunterhalts beim zuständigen Jobcenter beantragen. Das Jobcenter
+      prüft unter anderem Hilfebedürftigkeit, Einkommen, Vermögen und die Bedarfe für Wohnen und Heizung.
+    summary: >-
+      Bei finanziellem Bedarf können Sie beim Jobcenter Grundsicherungsgeld beantragen. Es prüft
+      Einkommen, Vermögen sowie die Kosten für Unterkunft und Heizung. Halten Sie je nach Lage
+      Kontoauszüge, Einkommensnachweise und Mietunterlagen bereit. Fehlende Unterlagen können Sie
+      nachreichen.
+    summaryEn: >-
+      If you need financial support, apply for basic income support at the Jobcenter. It assesses
+      income, assets and housing and heating costs. Prepare bank statements, proof of income and
+      tenancy documents as applicable. Missing documents can be submitted later.
+    url: https://www.arbeitsagentur.de/grundsicherung/finanziell-absichern/antrag-bescheid
+    initiatedBy: applicant
+  - id: pay-statement-issuance
+    name: Abrechnung des Arbeitsentgelts erhalten
+    nameEn: Receive a pay statement
+    description: Der Arbeitgeber erteilt die Entgeltabrechnung in Textform bei Zahlung. Bei unveränderten Angaben
+      gilt die Ausnahme des § 108 Abs. 2 GewO.
+    summary: >-
+      Beschäftigte erhalten bei der Lohnzahlung vom Arbeitgeber eine Abrechnung in Textform. Wenn
+      sich seit der letzten ordnungsgemäßen Abrechnung nichts geändert hat, braucht der Arbeitgeber
+      keine neue zu erstellen.
+    summaryEn: >-
+      Employees receive a written payslip from their employer when they are paid. If nothing has
+      changed since the last valid payslip, the employer does not need to issue a new one.
+    url: https://www.gesetze-im-internet.de/gewo/__108.html
+    initiatedBy: authority
+  - id: lease-document-provision
+    name: Ausfertigung des Mietvertrags bereitstellen
+    nameEn: Obtain a copy of the lease agreement
+    description: Bei einem schriftlichen Mietvertrag die unterzeichnete Vertragsurkunde aus den Vertragsunterlagen
+      verwenden. Bei mehreren gleichlautenden Urkunden kann jede Partei die für die andere Partei bestimmte
+      Urkunde unterzeichnen.
+    summary: >-
+      Für einen Nachweis des Mietverhältnisses verwenden Sie die unterschriebene Vertragsurkunde aus
+      Ihren Unterlagen. Beim Berliner Mietzuschuss wird eine Kopie des Vertrags einschließlich
+      einschlägiger Änderungen benötigt.
+    summaryEn: >-
+      Use the signed agreement from your records to document your tenancy. Berlin's rent subsidy
+      application requires a copy of the agreement and any relevant amendments.
+    url: https://service.berlin.de/dienstleistung/120656/
+    initiatedBy: applicant
+  - id: rent-receipt-issuance
+    name: Mietquittung anfordern
+    nameEn: Request a rent receipt
+    description: Für bereits gezahlte Miete eine Quittung bei den Vermietenden anfordern. Die Berliner Wohngeldstelle
+      nennt Quittungen und Kontoauszüge als Beispiele für Zahlungsnachweise.
+    summary: >-
+      Bitten Sie Ihre Vermieterin oder Ihren Vermieter um eine Quittung für bereits gezahlte Miete.
+      Diese kann bei der Wohngeldstelle als Nachweis dienen. Auch Kontoauszüge mit ersichtlicher
+      Mietzahlung kommen in Betracht.
+    summaryEn: >-
+      Ask your landlord for a receipt for rent you have paid. It can serve as evidence for the
+      housing benefit office. Bank statements showing the rent payments are also an option.
+    url: https://www.gesetze-im-internet.de/bgb/__368.html
+    initiatedBy: applicant
+
+requirements:
+  - id: housing-benefit-identity
+    description: Für den Berliner Mietzuschuss die Ausweisdokumente aller in der Wohnung lebenden Personen
+      in Kopie beifügen.
+    descriptionEn: For Berlin housing benefit, provide copies of identity documents for everyone living in
+      the home.
+  - id: housing-benefit-income
+    description: Einkommensnachweise für alle Haushaltsmitglieder in Kopie einreichen.
+    descriptionEn: Submit copies of income evidence for all household members.
+  - id: housing-benefit-lease
+    description: Eine Kopie des Mietvertrags mit etwaigen ergänzenden Vereinbarungen oder Änderungsschreiben
+      vorlegen.
+    descriptionEn: Provide a copy of the lease and any supplementary agreements or amendments.
+  - id: housing-benefit-rent-payments
+    description: Die geleisteten Mietzahlungen der letzten drei Monate belegen, etwa durch Quittungen oder
+      Kontoauszüge mit ausgewiesener Miete.
+    descriptionEn: Document rent paid in the previous three months, for example with receipts or bank statements
+      showing the payments.
+  - id: basic-income-bank-statements
+    description: Kontoauszüge der vergangenen drei Monate als Nachweise zur Finanzlage vorlegen, soweit Konten
+      vorhanden sind. Fehlende Nachweise möglichst früh nachreichen.
+    descriptionEn: Provide bank statements for the last three months as financial evidence where accounts exist.
+      Provide outstanding evidence as soon as possible.
+  - id: basic-income-earnings
+    description: Bei Erwerbseinkommen den Lohn belegen. Fehlende Nachweise können für die Prüfung nachgereicht
+      werden.
+    descriptionEn: If there is employment income, document earnings. Missing evidence can be submitted later
+      for assessment.
+  - id: basic-income-rent
+    description: Bei einem Mietverhältnis den Mietvertrag für die Prüfung von Wohnen und Heizung vorlegen.
+      Weitere Wohnkostenbelege können je nach Fall nötig sein. Fehlende Nachweise möglichst früh nachreichen.
+    descriptionEn: For a rented home, provide the lease to support the housing and heating assessment. Other
+      housing documents may be required. Supply outstanding evidence as early as possible.
+
+evidence_lists:
+  - id: housing-id-evidence
+    description: Ausweisdokumente der in der Wohnung lebenden Personen
+  - id: housing-income-evidence
+    description: Einkommensnachweise für die Wohngeldstelle
+  - id: housing-lease-evidence
+    description: Vertrag über den vermieteten Wohnraum
+  - id: housing-rent-payment-evidence
+    description: Zahlungsnachweise für die Miete, bezogen auf die letzten drei Monate
+  - id: basic-income-statement-evidence
+    description: Kontoauszüge für den vom Jobcenter angegebenen Zeitraum
+  - id: basic-income-earnings-evidence
+    description: Lohn- oder Gehaltsnachweis im Demo-Fall
+  - id: basic-income-rent-evidence
+    description: Mietvertrag für die Prüfung der Unterkunftskosten
+
+authorities:
+  - id: employer
+    name: Arbeitgeber
+    nameEn: Employer
+    url: https://www.gesetze-im-internet.de/gewo/__108.html
+    region: Berlin
+  - id: rental-parties
+    name: Vermietende und Mietende
+    nameEn: Landlord and tenant
+    url: https://www.gesetze-im-internet.de/bgb/__126.html
+    region: Berlin
+  - id: rent-recipient
+    name: Vermietende als Empfänger der Mietzahlung
+    nameEn: Landlord receiving the rent payment
+    url: https://www.gesetze-im-internet.de/bgb/__368.html
+    region: Berlin
+
+relationships:
+  - type: HANDLED_BY
+    from: housing-benefit
+    to: housing-allowance-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: housing-benefit
+    to: berlin-housing
+    properties: {}
+  - type: DESCRIBED_BY
+    from: housing-benefit
+    to: wogg-decision
+    properties: {}
+  - type: DESCRIBED_BY
+    from: housing-benefit
+    to: wogg-exclusion
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: housing-benefit
+    to: housing-benefit-identity
+    properties: {}
+  - type: ACCEPTS
+    from: housing-benefit-identity
+    to: housing-id-evidence
+    properties: {}
+  - type: INCLUDES
+    from: housing-id-evidence
+    to: id-document
+    properties: {}
+  - type: SUPPORTED_BY
+    from: housing-benefit-identity
+    to: berlin-housing
+    properties:
+      quote: Ausweisdokumente (in Kopie)
+  - type: HAS_REQUIREMENT
+    from: housing-benefit
+    to: housing-benefit-income
+    properties: {}
+  - type: ACCEPTS
+    from: housing-benefit-income
+    to: housing-income-evidence
+    properties: {}
+  - type: INCLUDES
+    from: housing-income-evidence
+    to: income-proof
+    properties: {}
+  - type: SUPPORTED_BY
+    from: housing-benefit-income
+    to: berlin-housing
+    properties:
+      quote: Einkommensnachweise für alle Haushaltsmitglieder (in Kopie)
+  - type: HAS_REQUIREMENT
+    from: housing-benefit
+    to: housing-benefit-lease
+    properties: {}
+  - type: ACCEPTS
+    from: housing-benefit-lease
+    to: housing-lease-evidence
+    properties: {}
+  - type: INCLUDES
+    from: housing-lease-evidence
+    to: tenancy-agreement
+    properties: {}
+  - type: SUPPORTED_BY
+    from: housing-benefit-lease
+    to: berlin-housing
+    properties:
+      quote: Ihr Mietvertrag (in Kopie)
+  - type: HAS_REQUIREMENT
+    from: housing-benefit
+    to: housing-benefit-rent-payments
+    properties: {}
+  - type: ACCEPTS
+    from: housing-benefit-rent-payments
+    to: housing-rent-payment-evidence
+    properties: {}
+  - type: INCLUDES
+    from: housing-rent-payment-evidence
+    to: rent-payment-proof
+    properties: {}
+  - type: SUPPORTED_BY
+    from: housing-benefit-rent-payments
+    to: berlin-housing
+    properties:
+      quote: Miet-Zahlungen für die letzten drei Monate
+  - type: ISSUES
+    from: housing-benefit
+    to: housing-benefit-notice
+    properties:
+      sourceId: wogg-decision
+  - type: HAS_PRIORITY_OVER
+    from: housing-benefit
+    to: basic-income-support
+    properties:
+      note: Wohngeld vorrangig prüfen, wenn es allein oder zusammen mit Kinderzuschlag die Hilfebedürftigkeit
+        aller Mitglieder der Bedarfsgemeinschaft für mindestens drei zusammenhängende Monate beseitigt. Die
+        zuständige Stelle prüft den Einzelfall.
+      sourceId: sgb-priority
+  - type: HANDLED_BY
+    from: basic-income-support
+    to: jobcenter
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: basic-income-support
+    to: ba-basic-income
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-income-support
+    to: berlin-jobcenter
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-income-support
+    to: sgb-basic-income
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-income-support
+    to: sgb-application
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: basic-income-support
+    to: basic-income-bank-statements
+    properties: {}
+  - type: ACCEPTS
+    from: basic-income-bank-statements
+    to: basic-income-statement-evidence
+    properties: {}
+  - type: INCLUDES
+    from: basic-income-statement-evidence
+    to: bank-statements
+    properties:
+      canSubmitLater: true
+      sourceId: ba-basic-income
+  - type: SUPPORTED_BY
+    from: basic-income-bank-statements
+    to: ba-basic-income
+    properties:
+      quote: Kontoauszüge der vergangenen 3 Monate
+  - type: HAS_REQUIREMENT
+    from: basic-income-support
+    to: basic-income-earnings
+    properties: {}
+  - type: ACCEPTS
+    from: basic-income-earnings
+    to: basic-income-earnings-evidence
+    properties: {}
+  - type: INCLUDES
+    from: basic-income-earnings-evidence
+    to: income-proof
+    properties:
+      canSubmitLater: true
+      sourceId: ba-basic-income
+  - type: SUPPORTED_BY
+    from: basic-income-earnings
+    to: ba-basic-income
+    properties:
+      quote: Lohnbescheinigung
+  - type: HAS_REQUIREMENT
+    from: basic-income-support
+    to: basic-income-rent
+    properties: {}
+  - type: ACCEPTS
+    from: basic-income-rent
+    to: basic-income-rent-evidence
+    properties: {}
+  - type: INCLUDES
+    from: basic-income-rent-evidence
+    to: tenancy-agreement
+    properties:
+      canSubmitLater: true
+      sourceId: ba-basic-income
+  - type: SUPPORTED_BY
+    from: basic-income-rent
+    to: ba-basic-income
+    properties:
+      quote: Mietvertrag
+  - type: ISSUES
+    from: basic-income-support
+    to: basic-income-notice
+    properties:
+      sourceId: ba-basic-income
+  - type: EXCLUDES
+    from: basic-income-support
+    to: housing-benefit
+    properties:
+      note: Bei berücksichtigten Unterkunftskosten schließt SGB-II-Bezug die betroffenen Personen grundsätzlich
+        vom Wohngeld aus. § 7 WoGG enthält Ausnahmen, etwa bei ausschließlich darlehensweiser Gewährung, und
+        kann weitere berücksichtigte Mitglieder der Bedarfsgemeinschaft erfassen.
+      sourceId: wogg-exclusion
+  - type: DESCRIBED_BY
+    from: basic-income-support
+    to: ba-basic-income-booklet
+    properties: {}
+  - type: ISSUES
+    from: basic-income-support
+    to: basic-income-contribution-certificate
+    properties:
+      sourceId: ba-basic-income-booklet
+  - type: HANDLED_BY
+    from: pay-statement-issuance
+    to: employer
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: pay-statement-issuance
+    to: wage-statement
+    properties: {}
+  - type: ISSUES
+    from: pay-statement-issuance
+    to: income-proof
+    properties:
+      sourceId: wage-statement
+  - type: HANDLED_BY
+    from: lease-document-provision
+    to: rental-parties
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: lease-document-provision
+    to: berlin-housing
+    properties: {}
+  - type: DESCRIBED_BY
+    from: lease-document-provision
+    to: rent-contract-law
+    properties: {}
+  - type: ISSUES
+    from: lease-document-provision
+    to: tenancy-agreement
+    properties:
+      sourceId: rent-contract-law
+  - type: HANDLED_BY
+    from: rent-receipt-issuance
+    to: rent-recipient
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: rent-receipt-issuance
+    to: rent-receipt-law
+    properties: {}
+  - type: DESCRIBED_BY
+    from: rent-receipt-issuance
+    to: berlin-housing
+    properties: {}
+  - type: ISSUES
+    from: rent-receipt-issuance
+    to: rent-payment-proof
+    properties:
+      sourceId: rent-receipt-law

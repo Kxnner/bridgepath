@@ -1,0 +1,5 @@
+/klassenfahrt/
+/klassenfahrt-vorher/
+
+# The committed demo store keeps its write-ahead log
+!/store/**/*.log

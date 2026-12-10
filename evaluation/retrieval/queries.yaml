@@ -1,0 +1,184 @@
+# Realistische Nutzerformulierungen fuer Retrieval-Evaluation (2 pro Katalogeintrag).
+# q1 = Deutsch umgangssprachlich, q2 = rotierend en/ar/tr/uk/ru.
+- {id: register-residence, kind: goal, lang: de, text: "Bin grad nach Berlin gezogen, wo muss ich mich jetzt offiziell melden?"}
+- {id: register-residence, kind: goal, lang: en, text: "just moved into a flat in Berlin, how do I tell the city I live here now?"}
+- {id: school-place, kind: goal, lang: de, text: "Mein Sohn muss hier in Berlin zur Schule, wie krieg ich da nen Platz?"}
+- {id: school-place, kind: goal, lang: ar, text: "وصلنا برلين جديد وبنتي لازم تروح المدرسة، كيف ألاقي لها مدرسة؟"}
+- {id: open-bank-account, kind: goal, lang: de, text: "Ich hab hier noch kein Girokonto, wie komm ich an eins?"}
+- {id: open-bank-account, kind: goal, lang: tr, text: "Almanya'da hesabım yok, maaşım yatsın diye bankada hesap açmak istiyorum"}
+- {id: cheaper-transport, kind: goal, lang: de, text: "Die Monatskarte für die BVG ist mir zu teuer, gibt's das billiger?"}
+- {id: cheaper-transport, kind: goal, lang: uk, text: "Проїзний на метро в Берліні дуже дорогий, чи є якась знижка для малозабезпечених?"}
+- {id: broadcast-fee-exemption, kind: goal, lang: de, text: "Ich krieg ständig Briefe wegen GEZ, muss ich das zahlen wenn ich kaum Geld hab?"}
+- {id: broadcast-fee-exemption, kind: goal, lang: ru, text: "Приходят письма платить за ГЕЦ, а у меня денег нет. Можно как-то не платить?"}
+- {id: school-trip-support, kind: goal, lang: de, text: "Die Klasse fährt eine Woche weg und ich kann das nicht bezahlen"}
+- {id: school-trip-support, kind: goal, lang: en, text: "my kid's class is going away for a few days and I can't afford it, is there any help?"}
+- {id: child-benefit-goal, kind: goal, lang: de, text: "Krieg ich hier Geld vom Staat für mein Kind?"}
+- {id: child-benefit-goal, kind: goal, lang: ar, text: "هل في فلوس شهرية من الدولة للأطفال؟ عندي ولد صغير"}
+- {id: doctor-after-hours, kind: goal, lang: de, text: "Mein Kind hat Fieber und es ist Sonntag, alle Praxen sind zu"}
+- {id: doctor-after-hours, kind: goal, lang: tr, text: "Gece yarısı çok hastayım ama acil değil, doktorlar kapalı, ne yapabilirim?"}
+- {id: specialist-appointment, kind: goal, lang: de, text: "Ich brauch nen Termin beim Hautarzt, aber alle sagen erst in drei Monaten"}
+- {id: specialist-appointment, kind: goal, lang: uk, text: "Ніяк не можу записатися до кардіолога, скрізь кажуть чекати місяцями"}
+- {id: health-insurance-coverage, kind: goal, lang: de, text: "Ich hab grad gar keine Krankenkasse, was mach ich wenn ich krank werd?"}
+- {id: health-insurance-coverage, kind: goal, lang: ru, text: "У меня нет никакой медицинской страховки в Германии, как мне её получить?"}
+- {id: co-payment-exemption, kind: goal, lang: de, text: "Ich zahl dauernd in der Apotheke drauf, kann man das irgendwann stoppen?"}
+- {id: co-payment-exemption, kind: goal, lang: en, text: "I keep paying those extra fees at the pharmacy every month, is there a way to stop paying them?"}
+- {id: mental-health-crisis-support, kind: goal, lang: de, text: "Mir geht's psychisch richtig schlecht und ich weiß nicht mehr weiter"}
+- {id: mental-health-crisis-support, kind: goal, lang: ar, text: "نفسيتي تعبانة كتير وما عندي حدا أحكي معه، وين ألاقي مساعدة ببلاش؟"}
+- {id: protect-account-from-seizure, kind: goal, lang: de, text: "Ich hab Schulden und hab Angst, dass die mir das Konto sperren"}
+- {id: protect-account-from-seizure, kind: goal, lang: tr, text: "Borçlarım var, alacaklılar banka hesabımdaki paraya el koymasın istiyorum"}
+- {id: higher-protected-amount, kind: goal, lang: de, text: "Auf meinem geschützten Konto bleibt zu wenig, ich hab doch noch zwei Kinder"}
+- {id: higher-protected-amount, kind: goal, lang: uk, text: "На захищеному рахунку мені лишають замало, а я ще отримую гроші на дітей. Як збільшити суму?"}
+- {id: free-debt-counseling, kind: goal, lang: de, text: "Ich ertrinke in Rechnungen, wer hilft mir da umsonst?"}
+- {id: free-debt-counseling, kind: goal, lang: ru, text: "У меня куча долгов, где в Берлине помогают разобраться бесплатно?"}
+- {id: prevent-energy-cutoff, kind: goal, lang: de, text: "Die wollen mir den Strom abdrehen weil ich im Rückstand bin"}
+- {id: prevent-energy-cutoff, kind: goal, lang: en, text: "I'm behind on my electricity bills and they're threatening to switch it off, what can I do?"}
+- {id: housing-provider-confirmation, kind: document, lang: de, text: "Mein Vermieter hat mir so nen Zettel unterschrieben, dass ich eingezogen bin"}
+- {id: housing-provider-confirmation, kind: document, lang: ar, text: "صاحب البيت لازم يوقع لي ورقة إني سكنت بالشقة، شو اسمها؟"}
+- {id: registration-certificate, kind: document, lang: de, text: "Ich hab vom Bürgeramt so nen Zettel gekriegt, dass ich jetzt hier gemeldet bin"}
+- {id: registration-certificate, kind: document, lang: tr, text: "Adres kaydı yaptırdım, belediyeden bana verilen kağıt elimde, şimdi ne işe yarar?"}
+- {id: school-placement-letter, kind: document, lang: de, text: "Wir haben nen Brief gekriegt, auf welche Schule mein Kind gehen soll"}
+- {id: school-placement-letter, kind: document, lang: uk, text: "Нам прийшов лист, в якій школі дитина буде вчитися. Що робити далі?"}
+- {id: id-document, kind: document, lang: de, text: "Ich hab nur meinen Pass dabei, reicht das zum Ausweisen?"}
+- {id: id-document, kind: document, lang: ru, text: "У меня есть только загранпаспорт, его хватит, чтобы подтвердить личность?"}
+- {id: tax-id-letter, kind: document, lang: de, text: "Ich hab Post vom Bundeszentralamt mit so ner langen Steuernummer drin"}
+- {id: tax-id-letter, kind: document, lang: en, text: "got a letter with my personal tax number from the federal tax office, do I need to keep it?"}
+- {id: birth-certificate, kind: document, lang: de, text: "Die wollen die Geburtspapiere von meinem Kind sehen, die sind aus dem Ausland"}
+- {id: birth-certificate, kind: document, lang: ar, text: "طلبوا مني شهادة ميلاد ابني، وهي من سوريا، هل بتنفع؟"}
+- {id: child-benefit-payment-proof, kind: document, lang: de, text: "Ich muss zeigen, dass das Kindergeld wirklich bei mir ankommt, wie mach ich das?"}
+- {id: child-benefit-payment-proof, kind: document, lang: tr, text: "Çocuk parasının hesabıma yattığını göstermem lazım, ekstreyi mi götüreyim?"}
+- {id: income-proof, kind: document, lang: de, text: "Die wollen wissen, wie viel ich verdiene, was soll ich da vorlegen?"}
+- {id: income-proof, kind: document, lang: uk, text: "Від мене вимагають показати, скільки я заробляю. Які папери принести?"}
+- {id: tenancy-agreement, kind: document, lang: de, text: "Ich wohn zur Untermiete, hab aber den Vertrag dafür"}
+- {id: tenancy-agreement, kind: document, lang: ru, text: "У меня есть договор на комнату, которую я снимаю. Это подойдёт?"}
+- {id: rent-payment-proof, kind: document, lang: de, text: "Wie beweis ich, dass ich die Miete jeden Monat gezahlt hab?"}
+- {id: rent-payment-proof, kind: document, lang: en, text: "they want proof that I actually pay my rent every month, what counts?"}
+- {id: bank-statements, kind: document, lang: de, text: "Das Jobcenter will die Ausdrucke von meinem Konto der letzten drei Monate"}
+- {id: bank-statements, kind: document, lang: ar, text: "الجوب سنتر طلب مني ورق الحساب البنكي لآخر ثلاث شهور"}
+- {id: housing-benefit-notice, kind: document, lang: de, text: "Ich hab den Brief, dass ich Zuschuss zur Miete vom Amt krieg"}
+- {id: housing-benefit-notice, kind: document, lang: tr, text: "Kira yardımı onaylandı diye mektup geldi, elimde duruyor"}
+- {id: basic-income-notice, kind: document, lang: de, text: "Ich hab den Bescheid vom Jobcenter, dass ich Bürgergeld krieg"}
+- {id: basic-income-notice, kind: document, lang: uk, text: "Джобцентр надіслав лист, що мені призначили виплати на життя"}
+- {id: student-id, kind: document, lang: de, text: "Meine Tochter hat so nen Ausweis von der Schule, zählt der als Nachweis?"}
+- {id: student-id, kind: document, lang: ru, text: "У сына есть школьная карточка с фото, можно её показать вместо справки?"}
+- {id: basic-income-contribution-certificate, kind: document, lang: de, text: "Ich brauch vom Jobcenter nen Zettel für die GEZ, dass ich Leistungen krieg"}
+- {id: basic-income-contribution-certificate, kind: document, lang: en, text: "need a paper from the jobcenter to send to the TV licence people so I don't have to pay"}
+- {id: broadcast-exemption-confirmation, kind: document, lang: de, text: "Die GEZ hat geschrieben, dass ich nichts mehr zahlen muss"}
+- {id: broadcast-exemption-confirmation, kind: document, lang: ar, text: "وصلتني رسالة إني ما عاد لازم أدفع رسوم التلفزيون والراديو"}
+- {id: basic-account-agreement, kind: document, lang: de, text: "Hab bei der Bank so nen einfachen Kontovertrag unterschrieben, obwohl ich keine Papiere hatte"}
+- {id: basic-account-agreement, kind: document, lang: tr, text: "Bankayla en basit hesap için sözleşme imzaladım, onun kopyası bende"}
+- {id: berlin-social-ticket, kind: document, lang: de, text: "Ich hab das billige Monatsticket, muss da mein Name drauf?"}
+- {id: berlin-social-ticket, kind: document, lang: uk, text: "Купила дешевий соціальний проїзний, треба на ньому щось вписувати?"}
+- {id: child-benefit-notice, kind: document, lang: de, text: "Die Familienkasse hat geschrieben, wie viel ich fürs Kind krieg"}
+- {id: child-benefit-notice, kind: document, lang: ru, text: "Пришло решение из семейной кассы, что мне будут платить деньги на ребёнка"}
+- {id: child-supplement-notice, kind: document, lang: de, text: "Ich hab den Brief, dass ich zusätzlich zum Kindergeld noch was extra krieg"}
+- {id: child-supplement-notice, kind: document, lang: en, text: "got approved for the extra money for kids on top of the normal child money, I have the letter"}
+- {id: school-trip-confirmation, kind: document, lang: de, text: "Die Lehrerin soll mir ein Formular zur Klassenfahrt ausfüllen, was ist das?"}
+- {id: school-trip-confirmation, kind: document, lang: ar, text: "المعلمة عبّت لي ورقة فيها تكلفة رحلة الصف وموعد الدفع"}
+- {id: school-trip-support-notice, kind: document, lang: de, text: "Das Amt hat geschrieben, dass die die Klassenfahrt bezahlen"}
+- {id: school-trip-support-notice, kind: document, lang: tr, text: "Okul gezisinin parasını devlet ödeyecek diye onay mektubu geldi"}
+- {id: school-attendance-certificate, kind: document, lang: de, text: "Ich brauch nen Zettel von der Schule, dass mein Kind da hingeht"}
+- {id: school-attendance-certificate, kind: document, lang: uk, text: "Потрібна довідка, що дитина ходить у цю школу"}
+- {id: referral-with-placement-code, kind: document, lang: de, text: "Mein Hausarzt hat mir nen Überweisungszettel mit so nem Code drauf gegeben"}
+- {id: referral-with-placement-code, kind: document, lang: ru, text: "Терапевт дал направление к специалисту, там напечатан какой-то код"}
+- {id: health-insurance-card, kind: document, lang: de, text: "Ich hab endlich die Karte von der Krankenkasse mit meinem Foto"}
+- {id: health-insurance-card, kind: document, lang: en, text: "my insurance card with my photo just came in the post, do I show it at every doctor?"}
+- {id: co-payment-receipts, kind: document, lang: de, text: "Ich hab ganz viele Kassenzettel aus der Apotheke gesammelt"}
+- {id: co-payment-receipts, kind: document, lang: ar, text: "عندي كتير وصولات من الصيدلية عن المبالغ اللي دفعتها للأدوية"}
+- {id: co-payment-exemption-notice, kind: document, lang: de, text: "Die Kasse hat mir geschrieben, dass ich dieses Jahr nix mehr dazuzahlen muss"}
+- {id: co-payment-exemption-notice, kind: document, lang: tr, text: "Sigortadan kart geldi, bu yıl eczanede artık ek para ödemeyecekmişim"}
+- {id: p-account, kind: document, lang: de, text: "Mein Konto ist jetzt so ein geschütztes Konto gegen Pfändung"}
+- {id: p-account, kind: document, lang: uk, text: "Банк переробив мій рахунок на захищений від арешту, у мене є підтвердження"}
+- {id: p-account-certificate, kind: document, lang: de, text: "Ich brauch so ne Bescheinigung, damit mehr Geld auf dem geschützten Konto frei bleibt"}
+- {id: p-account-certificate, kind: document, lang: ru, text: "Мне нужна справка для банка, чтобы на защищённом счёте оставляли больше денег из-за детей"}
+- {id: seizure-order, kind: document, lang: de, text: "Ich hab Post vom Gericht, dass ein Gläubiger an mein Konto geht"}
+- {id: seizure-order, kind: document, lang: en, text: "got a court paper saying someone I owe money to can take what's in my bank account"}
+- {id: energy-disconnection-notice, kind: document, lang: de, text: "Ich hab nen Brief, dass die mir bald den Strom abstellen"}
+- {id: energy-disconnection-notice, kind: document, lang: ar, text: "وصلني إنذار من شركة الكهربا إنهم رح يقطعوا الكهربا لأني ما دفعت"}
+- {id: energy-installment-refusal, kind: document, lang: de, text: "Der Stromanbieter hat schriftlich gesagt, dass ich nicht in Raten zahlen darf"}
+- {id: energy-installment-refusal, kind: document, lang: tr, text: "Elektrik şirketi taksitle ödemeyi kabul etmediğini yazılı olarak bildirdi"}
+- {id: energy-arrears-statement, kind: document, lang: de, text: "Ich brauch ne Aufstellung, wie viel ich beim Gasanbieter noch offen hab"}
+- {id: energy-arrears-statement, kind: document, lang: uk, text: "Потрібен папір від постачальника газу, скільки саме я їм винна"}
+- {id: residence-registration, kind: service, lang: de, text: "Wie mach ich die Anmeldung beim Bürgeramt nach dem Umzug, bis wann?"}
+- {id: residence-registration, kind: service, lang: ru, text: "Переехал в квартиру в Берлине, как прописаться и в какой срок?"}
+- {id: tax-id-allocation, kind: service, lang: de, text: "Wie krieg ich überhaupt meine Steuernummer, ich bin neu in Deutschland"}
+- {id: tax-id-allocation, kind: service, lang: en, text: "I'm new in Germany and my employer is asking for my tax number, how do I get one?"}
+- {id: school-placement-newcomers, kind: service, lang: de, text: "Mein Kind spricht noch kein Deutsch, wo kriegt es nen Platz in so ner Extraklasse?"}
+- {id: school-placement-newcomers, kind: service, lang: ar, text: "ابني ما بيحكي ألماني، وين بسجله بصف خاص للأطفال الجدد؟"}
+- {id: housing-provider-confirmation-issuance, kind: service, lang: de, text: "Mein Hauptmieter soll mir unterschreiben, dass ich eingezogen bin, wie läuft das?"}
+- {id: housing-provider-confirmation-issuance, kind: service, lang: tr, text: "Ev sahibinden taşındığımı onaylayan imzalı kağıdı nasıl alırım?"}
+- {id: identity-document-issuance, kind: service, lang: de, text: "Ich bin Deutscher und brauch nen neuen Pass zum Reisen"}
+- {id: identity-document-issuance, kind: service, lang: uk, text: "Я маю німецьке громадянство, як оформити закордонний паспорт?"}
+- {id: birth-certificate-issuance, kind: service, lang: de, text: "Mein Kind ist in Berlin geboren, wo krieg ich die Urkunde dafür her?"}
+- {id: birth-certificate-issuance, kind: service, lang: ru, text: "Ребёнок родился в Берлине, где получить свидетельство о рождении?"}
+- {id: berlin-ticket-s, kind: service, lang: de, text: "Ich krieg Wohngeld, darf ich dann das vergünstigte BVG-Ticket kaufen?"}
+- {id: berlin-ticket-s, kind: service, lang: en, text: "I'm on benefits, can I buy that cheap monthly pass for the U-Bahn and what do I need to carry?"}
+- {id: broadcast-fee-exemption-service, kind: service, lang: de, text: "Wie beantrag ich, dass ich keine GEZ mehr zahlen muss, ich krieg Bürgergeld"}
+- {id: broadcast-fee-exemption-service, kind: service, lang: ar, text: "باخد مساعدة من الجوب سنتر، كيف بقدم طلب ما أدفع رسوم الراديو والتلفزيون؟"}
+- {id: basic-account, kind: service, lang: de, text: "Die Bank will mir kein Konto geben weil ich keine Wohnung hab, geht das trotzdem?"}
+- {id: basic-account, kind: service, lang: tr, text: "Sığınmacıyım, sabit adresim yok, yine de bankada hesap açma hakkım var mı?"}
+- {id: account-statement-issuance, kind: service, lang: de, text: "Wo krieg ich die Ausdrucke von meinem Konto her, bei der Bank oder online?"}
+- {id: account-statement-issuance, kind: service, lang: uk, text: "Як отримати виписку з банківського рахунку за останні місяці?"}
+- {id: child-benefit, kind: service, lang: de, text: "Wie beantrag ich das Geld fürs Kind, es ist im Ausland geboren"}
+- {id: child-benefit, kind: service, lang: ru, text: "Как подать заявление на детские деньги в семейную кассу? Ребёнок родился не в Германии"}
+- {id: child-supplement, kind: service, lang: de, text: "Ich verdien wenig, gibt's zum Kindergeld noch was obendrauf?"}
+- {id: child-supplement, kind: service, lang: en, text: "I work but earn very little, is there extra money for families with kids besides the normal child payment?"}
+- {id: but-school-trip-housing-supplement, kind: service, lang: de, text: "Ich krieg Wohngeld, wo beantrag ich das Geld für die Klassenfahrt?"}
+- {id: but-school-trip-housing-supplement, kind: service, lang: ar, text: "عم آخد مساعدة إيجار من الدولة، وين بقدم طلب يدفعوا رحلة المدرسة؟"}
+- {id: but-school-trip-basic-income, kind: service, lang: de, text: "Ich bin beim Jobcenter, zahlen die die Klassenfahrt von meiner Tochter?"}
+- {id: but-school-trip-basic-income, kind: service, lang: tr, text: "Jobcenter'dan yardım alıyorum, çocuğumun sınıf gezisini onlar öder mi?"}
+- {id: but-school-trip-direct-jobcenter, kind: service, lang: de, text: "Wir kriegen keine Leistungen, verdienen aber wenig, hilft uns jemand bei der Klassenfahrt?"}
+- {id: but-school-trip-direct-jobcenter, kind: service, lang: uk, text: "Ми не отримуємо жодних допомог, але грошей мало. Чи можна попросити джобцентр оплатити шкільну поїздку?"}
+- {id: school-trip-confirmation-issuance, kind: service, lang: de, text: "Wie krieg ich das Formular für die Klassenfahrt von der Lehrerin ausgefüllt?"}
+- {id: school-trip-confirmation-issuance, kind: service, lang: ru, text: "Учитель должен заполнить бланк про школьную поездку для джобцентра, как это сделать?"}
+- {id: school-attendance-evidence-issuance, kind: service, lang: de, text: "Wo krieg ich die Bestätigung her, dass mein Kind Schüler ist?"}
+- {id: school-attendance-evidence-issuance, kind: service, lang: en, text: "how do I get a paper from the school office showing my son goes there?"}
+- {id: medical-on-call-service, kind: service, lang: de, text: "Welche Nummer ruf ich nachts an, wenn ich nen Arzt brauch aber kein Notfall ist?"}
+- {id: medical-on-call-service, kind: service, lang: ar, text: "شو الرقم اللي بتصل فيه بالليل إذا بدي دكتور يجي عالبيت ومش حالة طوارئ؟"}
+- {id: specialist-appointment-referral, kind: service, lang: de, text: "Ich hab ne Überweisung mit Code, wie buch ich damit schnell nen Facharzt?"}
+- {id: specialist-appointment-referral, kind: service, lang: tr, text: "Ev doktorumdan kodlu sevk kağıdı aldım, uzman doktordan randevuyu nasıl ayarlarım?"}
+- {id: appointment-without-referral, kind: service, lang: de, text: "Kann ich nen Termin beim Frauenarzt vermitteln lassen ohne vorher zum Hausarzt?"}
+- {id: appointment-without-referral, kind: service, lang: uk, text: "Хочу записатися до гінеколога або психотерапевта без направлення, через яку службу?"}
+- {id: referral-code-issuance, kind: service, lang: de, text: "Wie krieg ich von meiner Hausärztin so nen Überweisungszettel mit Code für dringende Termine?"}
+- {id: referral-code-issuance, kind: service, lang: ru, text: "Как попросить семейного врача дать направление с кодом, чтобы срочно попасть к специалисту?"}
+- {id: uninsured-clearing-counseling, kind: service, lang: de, text: "Wo kann ich mich beraten lassen, wenn ich gar nicht versichert bin?"}
+- {id: uninsured-clearing-counseling, kind: service, lang: en, text: "is there somewhere in Berlin that helps people with no health insurance get back into the system?"}
+- {id: statutory-health-insurance-membership, kind: service, lang: de, text: "Wie werd ich Mitglied bei ner normalen Krankenkasse wie AOK oder TK?"}
+- {id: statutory-health-insurance-membership, kind: service, lang: ar, text: "كيف بسجل بشركة تأمين صحي حكومية مثل AOK؟"}
+- {id: co-payment-exemption-service, kind: service, lang: de, text: "Ich hab dieses Jahr schon so viel in der Apotheke draufgezahlt, wie beantrag ich, dass das aufhört?"}
+- {id: co-payment-exemption-service, kind: service, lang: tr, text: "Bu yıl ilaçlara çok ek ücret ödedim, sigortaya başvurup muaf olabilir miyim?"}
+- {id: co-payment-receipt-issuance, kind: service, lang: de, text: "Muss ich mir in der Apotheke jedes Mal nen Beleg geben lassen?"}
+- {id: co-payment-receipt-issuance, kind: service, lang: uk, text: "Чи треба в аптеці щоразу брати чек за доплату і зберігати його?"}
+- {id: berlin-crisis-service, kind: service, lang: de, text: "Gibt's in Berlin ne Stelle, wo ich anonym anrufen kann wenn ich nicht mehr kann?"}
+- {id: berlin-crisis-service, kind: service, lang: ru, text: "Есть ли в Берлине служба, куда можно анонимно позвонить или прийти, если очень плохо на душе?"}
+- {id: housing-benefit, kind: service, lang: de, text: "Die Miete frisst mein ganzes Geld auf, gibt's da nen Zuschuss?"}
+- {id: housing-benefit, kind: service, lang: en, text: "my rent eats up most of my salary, can I get money from the city towards it?"}
+- {id: basic-income-support, kind: service, lang: de, text: "Ich hab keine Arbeit und kein Geld mehr, wie beantrag ich Bürgergeld?"}
+- {id: basic-income-support, kind: service, lang: ar, text: "ما عندي شغل ولا مصاري، كيف بقدم على مساعدة من الجوب سنتر؟"}
+- {id: pay-statement-issuance, kind: service, lang: de, text: "Mein Chef gibt mir keine Lohnabrechnung, muss der das?"}
+- {id: pay-statement-issuance, kind: service, lang: tr, text: "Patronum maaş bordrosu vermiyor, istemeye hakkım var mı?"}
+- {id: lease-document-provision, kind: service, lang: de, text: "Ich find meinen Mietvertrag nicht mehr, wie komm ich an ne Kopie?"}
+- {id: lease-document-provision, kind: service, lang: uk, text: "Загубила договір оренди квартири, як отримати його копію?"}
+- {id: rent-receipt-issuance, kind: service, lang: de, text: "Ich zahl die Miete bar, wie krieg ich vom Vermieter ne Quittung?"}
+- {id: rent-receipt-issuance, kind: service, lang: ru, text: "Плачу за квартиру наличными, как попросить у хозяина расписку?"}
+- {id: p-account-conversion, kind: service, lang: de, text: "Wie mach ich aus meinem normalen Konto eins, das vor Pfändung geschützt ist?"}
+- {id: p-account-conversion, kind: service, lang: en, text: "my account is in the red and I have debts, can the bank switch it to the protected kind?"}
+- {id: p-account-certificate-jobcenter, kind: service, lang: de, text: "Kann mir das Jobcenter bestätigen, was die zahlen, damit mehr auf dem geschützten Konto bleibt?"}
+- {id: p-account-certificate-jobcenter, kind: service, lang: ar, text: "بدي ورقة من الجوب سنتر للبنك عشان يتركوا لي مبلغ أكبر بالحساب المحمي"}
+- {id: p-account-certificate-family-office, kind: service, lang: de, text: "Die Familienkasse soll mir bescheinigen, dass das Kindergeld auf dem Konto geschützt ist"}
+- {id: p-account-certificate-family-office, kind: service, lang: tr, text: "Korumalı hesabımda çocuk parası da korunsun diye aile kasasından belge nasıl alırım?"}
+- {id: p-account-certificate-counseling, kind: service, lang: de, text: "Stellt die Schuldnerberatung auch so ne Bescheinigung fürs geschützte Konto aus?"}
+- {id: p-account-certificate-counseling, kind: service, lang: uk, text: "Чи може консультація з боргів видати довідку для банку, щоб на захищеному рахунку лишали більше?"}
+- {id: p-account-higher-allowance, kind: service, lang: de, text: "Ich hab die Bescheinigung, wie geb ich die der Bank, damit mehr frei bleibt?"}
+- {id: p-account-higher-allowance, kind: service, lang: ru, text: "Получил справку на повышенную сумму, как отдать её в банк и когда они это учтут?"}
+- {id: p-account-court-allowance, kind: service, lang: de, text: "Die Bank akzeptiert meine Bescheinigung nicht, kann ich zum Gericht gehen?"}
+- {id: p-account-court-allowance, kind: service, lang: en, text: "the bank won't accept my paper for a higher protected amount, can I ask the court instead?"}
+- {id: debt-counseling, kind: service, lang: de, text: "Wo find ich ne seriöse Beratung zu Schulden oder Privatinsolvenz, die nichts kostet?"}
+- {id: debt-counseling, kind: service, lang: ar, text: "بدي استشارة عن الديون والإفلاس ببرلين، بس من جهة رسمية وما بتاخد مصاري"}
+- {id: energy-disconnection-threat, kind: service, lang: de, text: "Ab wann dürfen die mir eigentlich den Strom abstellen, wenn ich nicht zahl?"}
+- {id: energy-disconnection-threat, kind: service, lang: tr, text: "Elektrik faturasını ödeyemezsem şirket ne zaman ve nasıl elektriği kesebilir?"}
+- {id: energy-installment-request, kind: service, lang: de, text: "Kann ich die Stromschulden beim Anbieter in kleinen Raten abstottern?"}
+- {id: energy-installment-request, kind: service, lang: uk, text: "Чи можна домовитися з постачальником світла платити борг частинами?"}
+- {id: energy-debt-loan-jobcenter, kind: service, lang: de, text: "Ich bin beim Jobcenter, können die mir die Stromschulden vorstrecken?"}
+- {id: energy-debt-loan-jobcenter, kind: service, lang: ru, text: "Получаю пособие от джобцентра, могут ли они дать в долг, чтобы погасить долг за газ?"}
+- {id: energy-debt-help-social-office, kind: service, lang: de, text: "Ich krieg nix vom Jobcenter, aber hab Stromschulden, wer übernimmt das?"}
+- {id: energy-debt-help-social-office, kind: service, lang: en, text: "I'm not on jobcenter money but have big gas debts, can the welfare office pay them off?"}

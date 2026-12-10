@@ -1,0 +1,1574 @@
+sources:
+  - id: berlin-district-tenant-advice
+    title: Mieterberatungen in den Bezirken
+    url: https://www.berlin.de/sen/wohnen/service/serviceadressen/mieterberatungen-in-den-bezirken/
+    publisher: Land Berlin · Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen
+    retrievedAt: 2026-11-26
+    section: Kostenlose Beratung in den Bezirken und Kündigungsschutz
+  - id: berlin-housing-certificate
+    title: Wohnberechtigungsschein (WBS) beantragen
+    url: https://service.berlin.de/dienstleistung/120671/
+    publisher: Land Berlin · ServicePortal
+    retrievedAt: 2026-11-24
+    section: Verfahrensablauf, Voraussetzungen, erforderliche Unterlagen, Gebühren und Zuständigkeit
+  - id: berlin-housing-certificate-form
+    title: Antrag auf einen Wohnberechtigungsschein (WBS), BauWohn 502
+    url: https://www.berlin.de/sen/stadt/_assets/service/formular-center/bereich-wohnen/bauwohn502.pdf
+    publisher: Land Berlin · Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen
+    retrievedAt: 2026-11-24
+    section: "Stand 11.26, S. 2–7, insbesondere S. 3 (Belege), B–C und D.5 Nr. 1–8"
+  - id: berlin-homelessness-assistance
+    title: Hilfe bei drohender oder bereits eingetretener Wohnungslosigkeit
+    url: https://service.berlin.de/dienstleistung/324485/
+    publisher: Land Berlin · ServicePortal
+    retrievedAt: 2026-11-24
+    section: Hilfsangebote, Voraussetzungen, Unterlagen, Gebühren, Rechtsgrundlagen (ASOG Berlin) und Zuständigkeit
+  - id: berlin-protected-housing-market
+    title: Geschützter Wohnungsmarkt – Informationen für Betroffene
+    url: https://www.berlin.de/lageso/soziales/geschuetzter-wohnungsmarkt/informationen-fuer-betroffene/
+    publisher: Land Berlin · Landesamt für Gesundheit und Soziales (LAGeSo)
+    retrievedAt: 2026-11-24
+    section: Aufnahmekriterien, Unterlagen für den Ersttermin und Fragen zur Vermittlung
+  - id: wofg-housing-eligibility
+    title: Wohnraumförderungsgesetz (WoFG)
+    url: https://www.gesetze-im-internet.de/wofg/WoFG.pdf
+    publisher: Gesetze im Internet · Bundesministerium der Justiz und Bundesamt für Justiz
+    retrievedAt: 2026-11-24
+    section: §§ 9, 18, 20–24 und 27 Abs. 1–5 (Einkommen, Haushaltsangehörige, WBS und Überlassung)
+  - id: wobindg-housing-certificate
+    title: § 5 WoBindG – Ausstellung der Bescheinigung über die Wohnberechtigung
+    url: https://www.gesetze-im-internet.de/wobindg/__5.html
+    publisher: Gesetze im Internet · Bundesministerium der Justiz und Bundesamt für Justiz
+    retrievedAt: 2026-11-24
+    section: § 5 (entsprechende Anwendung des § 27 Abs. 1–5 WoFG)
+  - id: sgb2-new-accommodation
+    title: § 22 SGB II – Bedarfe für Unterkunft und Heizung
+    url: https://www.gesetze-im-internet.de/sgb_2/__22.html
+    publisher: Gesetze im Internet · Bundesministerium der Justiz und Bundesamt für Justiz
+    retrievedAt: 2026-11-24
+    section: Abs. 1 und 1a (Kostensenkung) und Abs. 4–6 (Zusicherungen)
+
+goals:
+  - id: rent-social-housing
+    name: Eine bezahlbare Mietwohnung finden
+    nameEn: Find an affordable home to rent
+    aliases:
+      - Sozialwohnung suchen
+      - Wohnberechtigungsschein (WBS)
+      - WBS mit Dringlichkeit
+      - besonderer Wohnbedarf
+      - Umzugsaufforderung für den WBS
+      - BauWohn 504a
+      - Geschützter Wohnungsmarkt (GWM)
+      - Wohnungsvermittlung bei Wohnungslosigkeit
+      - Umzug mit Bürgergeld
+      - Mietangebot beim Jobcenter
+      - Zusicherung der Unterkunftskosten
+      - social housing certificate
+      - protected housing market
+      - Jobcenter rent approval
+    description: Eine dauerhafte Mietwohnung finden und finanzieren, etwa eine Sozialwohnung mit WBS, eine vermittelte Wohnung über die Soziale Wohnhilfe oder eine Wohnung mit Unterstützung des Jobcenters bei den neuen Unterkunftskosten.
+  - id: prevent-homelessness
+    name: Meine Wohnung behalten
+    nameEn: Keep my current home
+    aliases: [Wohnungsverlust, Räumungsklage, Kündigung Mietwohnung, Mietschulden, Räumung droht, eviction prevention]
+    description: Die derzeitige Wohnung bei drohendem Verlust sichern, etwa bei Mietschulden, einer Kündigung oder drohender Räumung.
+  - id: find-emergency-accommodation
+    name: Jetzt eine Unterkunft finden
+    nameEn: Find emergency accommodation now
+    aliases: [wohnungslos, obdachlos, kein Schlafplatz, Notunterkunft, ASOG, Unterbringung, homeless shelter]
+    description: Bei akuter Wohnungslosigkeit ohne andere Wohnmöglichkeit eine vorläufige Unterkunft finden.
+
+services:
+  - id: tenancy-termination-advice
+    name: Kündigung prüfen lassen
+    nameEn: Get advice on a tenancy termination notice
+    description: Kostenlose bezirkliche Mieterberatung zu Kündigung und Kündigungsschutz.
+    summary: >-
+      Wenden Sie sich mit Fragen zur Kündigung an die kostenlose Mieterberatung Ihres Bezirks.
+      Die Berliner Übersicht nennt Beratungszeiten, Orte und gegebenenfalls die Anmeldung.
+    summaryEn: >-
+      Contact your district’s free tenants’ advice service about the termination notice.
+      Berlin’s directory lists consultation hours, locations and any booking requirements.
+    url: https://www.berlin.de/sen/wohnen/service/serviceadressen/mieterberatungen-in-den-bezirken/
+    initiatedBy: applicant
+  - id: housing-eligibility-certificate
+    name: Wohnberechtigungsschein (WBS) beantragen
+    nameEn: Apply for a certificate of eligibility for social housing
+    description: Regulärer Antrag auf einen Berliner WBS für den Bezug einer belegungsgebundenen Wohnung.
+    summary: >-
+      Mit dem WBS können Sie sich berlinweit für Sozialwohnungen bewerben. Stellen Sie den Antrag online
+      oder per Post beim Wohnungsamt Ihres Bezirks. Wer erst nach Berlin zieht, kann ein Berliner Wohnungsamt
+      wählen. Das Amt prüft das Einkommen, die Haushaltsgröße und die Aufenthaltsvoraussetzungen. Der WBS
+      ist gebührenfrei und in der Regel ein Jahr gültig.
+    summaryEn: >-
+      A housing certificate lets you apply for social housing across Berlin. Apply online or by post to
+      your district housing office. If you are moving to Berlin, you can choose a Berlin district housing
+      office. It checks income, household size and residence eligibility. The certificate is free and
+      generally valid for a year.
+    url: https://service.berlin.de/dienstleistung/120671/
+    initiatedBy: applicant
+  - id: special-housing-certificate-basic-income
+    name: WBS mit besonderem Wohnbedarf bei Umzugsaufforderung des Jobcenters
+    nameEn: Apply for a special housing needs certificate after a Jobcenter request to move
+    description: Anerkennung im WBS-Antrag bei SGB-II-Bezug und konkreter Umzugsaufforderung.
+    summary: >-
+      Lassen Sie besonderen Wohnbedarf bescheinigen, wenn das Jobcenter Sie bei laufendem SGB-II-Bezug
+      konkret zum Umzug in eine angemessene Wohnung aufgefordert hat. Beantragen Sie die Anerkennung
+      zusammen mit dem WBS beim Wohnungsamt. Halten Sie den Leistungsbescheid und die Aufforderung
+      bereit. Sie müssen seit mindestens einem Jahr mit Hauptwohnsitz in Berlin gemeldet sein.
+      Der Antrag ist gebührenfrei.
+    summaryEn: >-
+      Apply for a special housing needs endorsement if you receive SGB II benefits and the Jobcenter
+      has specifically asked you to move to suitable housing. Request the endorsement in your housing
+      certificate application to the district housing office. Have the benefit decision and the request
+      to move ready. You must have been registered with your main home in Berlin for at least one year.
+      The application is free.
+    url: https://service.berlin.de/dienstleistung/120671/
+    initiatedBy: applicant
+  - id: special-housing-certificate-social-assistance
+    name: WBS mit besonderem Wohnbedarf bei Umzugsaufforderung des Sozialamts
+    nameEn: Apply for a special housing needs certificate after a social welfare office request to move
+    description: Anerkennung im WBS-Antrag bei SGB-XII-Bezug und konkreter Umzugsaufforderung.
+    summary: >-
+      Lassen Sie besonderen Wohnbedarf bescheinigen, wenn das Sozialamt Sie bei laufendem SGB-XII-Bezug
+      konkret zum Umzug in eine angemessene Wohnung aufgefordert hat. Beantragen Sie die Anerkennung
+      zusammen mit dem WBS beim Wohnungsamt. Halten Sie den Leistungsbescheid und die Aufforderung
+      bereit. Sie müssen seit mindestens einem Jahr mit Hauptwohnsitz in Berlin gemeldet sein.
+      Der Antrag ist gebührenfrei.
+    summaryEn: >-
+      Apply for a special housing needs endorsement if you receive SGB XII benefits and the social welfare
+      office has specifically asked you to move to suitable housing. Request the endorsement in your housing
+      certificate application. Have the benefit decision and the request to move ready. You must have been
+      registered with your main home in Berlin for at least one year. The application is free.
+    url: https://service.berlin.de/dienstleistung/120671/
+    initiatedBy: applicant
+  - id: special-housing-certificate-housing-hardship
+    name: WBS mit besonderem Wohnbedarf aus persönlichen oder wohnungsbezogenen Gründen
+    nameEn: Apply for a special housing needs certificate due to personal circumstances or housing hardship
+    description: Anerkennung für die Fallgruppen nach BauWohn 502 D.5 Nr. 1–6 und 8.
+    summary: >-
+      Mit dem Vermerk über besonderen Wohnbedarf kommen Sie auch für dafür reservierte Sozialwohnungen
+      infrage. Beantragen Sie den Vermerk beim Wohnungsamt zusammen mit dem gebührenfreien WBS.
+      Ab mindestens einem Jahr Hauptwohnsitzmeldung in Berlin prüft das Amt die Fallgruppe und ihre
+      Belege, etwa beengtes Wohnen mit Kindern, ungeeigneten Wohnraum bei Schwerbehinderung oder
+      Wohnungsverlust.
+    summaryEn: >-
+      A special housing needs endorsement lets you apply for social housing reserved for people with
+      particular needs. Request it from the housing office with your free certificate application.
+      If your main home has been registered in Berlin for at least a year, the office checks your
+      situation and evidence, such as overcrowding with children, unsuitable housing due to severe
+      disability, or loss of your home.
+    url: https://service.berlin.de/dienstleistung/120671/
+    initiatedBy: applicant
+  - id: social-housing-rental
+    name: Eine belegungsgebundene Wohnung mit WBS anmieten
+    nameEn: Rent a social housing apartment with a housing certificate
+    description: Nachweis der Wohnberechtigung vor Überlassung einer konkreten belegungsgebundenen Wohnung.
+    summary: >-
+      Legen Sie den passenden Berliner WBS den Vermietenden vor, bevor Ihnen die Sozialwohnung
+      überlassen wird. Prüfen Sie bei der Anzeige oder beim Anbieter, welche Einkommensstufe und
+      Wohnungsgröße zulässig sind. Für Wohnungen mit besonderer Belegungsbindung muss der WBS
+      zusätzlich die passende Zugehörigkeit ausweisen.
+    summaryEn: >-
+      Give the landlord the appropriate Berlin housing certificate before taking possession of
+      the apartment. Check the listing or ask the landlord about the income band and permitted
+      apartment size. For homes reserved for a specific group, the certificate must also show
+      that you belong to that group.
+    url: https://service.berlin.de/dienstleistung/120671/
+    initiatedBy: applicant
+  - id: housing-certificate-employer-statement
+    name: Einkommensbescheinigung des Arbeitgebers für den WBS einholen
+    nameEn: Obtain the employer income certificate for a housing certificate application
+    description: Arbeitgebende bescheinigen das Einkommen aus Beschäftigung auf BauWohn 504a.
+    summary: >-
+      Lassen Sie die Einkommensbescheinigung BauWohn 504a von Ihrem Arbeitgeber ausfüllen und unterzeichnen.
+      Reichen Sie sie mit der eigenen Einkommenserklärung ein, wenn Arbeitseinkommen nachzuweisen ist.
+    summaryEn: >-
+      Ask your employer to complete and sign the BauWohn 504a income certificate. Submit it with your own
+      income declaration if you need to document employment income.
+    url: https://service.berlin.de/dienstleistung/120671/
+    initiatedBy: applicant
+  - id: housing-relocation-request-jobcenter
+    name: Konkrete Umzugsaufforderung des Jobcenters erhalten
+    nameEn: Receive a specific request to move from the Jobcenter
+    description: Im Einzelfall vom Jobcenter ausgesprochene Aufforderung zum Umzug in angemessenen Wohnraum.
+    summary: >-
+      Eine konkrete Aufforderung des Jobcenters zum Umzug in eine angemessene Wohnung kann bei SGB-II-Bezug
+      besonderen Wohnbedarf für den WBS belegen. Bewahren Sie das Schreiben der Leistungsstelle für den
+      WBS-Antrag auf.
+    summaryEn: >-
+      A specific Jobcenter request to move to suitable housing can document special housing needs if
+      you receive SGB II benefits. Keep the notice for your housing certificate application.
+    url: https://www.berlin.de/jobcenter/
+    initiatedBy: authority
+  - id: housing-relocation-request-social-office
+    name: Konkrete Umzugsaufforderung des Sozialamts erhalten
+    nameEn: Receive a specific request to move from the social welfare office
+    description: Im Einzelfall vom Sozialamt ausgesprochene Aufforderung zum Umzug in angemessenen Wohnraum.
+    summary: >-
+      Eine konkrete Aufforderung des Sozialamts zum Umzug in eine angemessene Wohnung kann bei SGB-XII-Bezug
+      besonderen Wohnbedarf für den WBS belegen. Bewahren Sie das Schreiben der Leistungsstelle für den
+      WBS-Antrag auf.
+    summaryEn: >-
+      A specific request from the social welfare office to move to suitable housing can document special
+      housing needs if you receive SGB XII benefits. Keep the notice for your housing certificate application.
+    url: https://service.berlin.de/dienstleistung/120671/
+    initiatedBy: authority
+  - id: homelessness-prevention-assistance
+    name: Hilfe bei drohendem Wohnungsverlust
+    nameEn: Get help if you are about to lose your home
+    description: Bezirkliche Beratung und Unterstützung zur Sicherung oder Neuanmietung von Wohnraum.
+    summary: >-
+      Wenn Ihnen der Wohnungsverlust droht, wenden Sie sich frühzeitig an die Soziale Wohnhilfe
+      beim Amt für Soziales. Sie berät zu Miet- und Energieschulden und hilft bei der Suche nach
+      angemessenem Wohnraum. Bringen Sie zum Termin vorhandene Miet- und Räumungsunterlagen mit.
+      Die Hilfe ist laut ServicePortal gebührenfrei.
+    summaryEn: >-
+      If you are at risk of losing your home, contact the district social housing assistance team early.
+      It can advise on rent and energy debts and help you look for suitable housing. Bring any tenancy
+      and eviction documents you have. The Service Portal lists this service as free.
+    url: https://service.berlin.de/dienstleistung/324485/
+    initiatedBy: applicant
+  - id: emergency-accommodation-asog
+    name: Vorläufige Unterkunft bei akuter Wohnungslosigkeit (ASOG)
+    nameEn: Get temporary accommodation in an acute homelessness situation (ASOG)
+    description: Akute Vermittlung einer Unterkunft über das örtlich zuständige Amt für Soziales.
+    summary: >-
+      Wenn Sie aktuell keine Wohnung und keine andere Wohnmöglichkeit haben, wenden Sie sich direkt an
+      die Soziale Wohnhilfe. Das zuständige Amt für Soziales prüft vor Ort die Vermittlung einer Unterkunft.
+      Für Menschen ohne festen Wohnsitz oder Meldeanschrift gelten besondere Zuständigkeitsregeln.
+    summaryEn: >-
+      If you currently have no home or other place to stay, contact social housing assistance directly.
+      The responsible social welfare office assesses whether it can arrange accommodation. Separate rules
+      determine which office is responsible for people without a fixed or registered address.
+    url: https://service.berlin.de/dienstleistung/324485/
+    initiatedBy: applicant
+  - id: homelessness-assistance-refugee-office
+    name: Wohnungsnothilfe beim Landesamt für Flüchtlingsangelegenheiten
+    nameEn: Seek homelessness assistance from the refugee affairs office
+    description: Vom Berliner ServicePortal benannter Erstkontakt ohne Aufenthaltstitel oder bei laufendem Asylverfahren.
+    summary: >-
+      Wenn Ihnen der Wohnungsverlust droht oder Sie keine Wohnmöglichkeit haben und Ihr Asylverfahren
+      noch läuft oder Sie keinen Aufenthaltstitel haben, wenden Sie sich laut ServicePortal an das
+      Landesamt für Flüchtlingsangelegenheiten. Die Stelle klärt die Hilfe für Ihre Situation.
+    summaryEn: >-
+      If you are about to lose your home or have nowhere to stay and your asylum application is pending
+      or you have no residence permit, the Berlin Service Portal directs you to the State Office for
+      Refugee Affairs. The office will assess what help is available in your situation.
+    url: https://service.berlin.de/dienstleistung/324485/
+    initiatedBy: applicant
+  - id: rent-arrears-assistance-jobcenter
+    name: Übernahme von Mietschulden beim Jobcenter beantragen
+    nameEn: Apply to the Jobcenter for help with rent arrears
+    description: Prüfung der Schuldenübernahme zur Wohnungssicherung nach § 22 Abs. 8 SGB II.
+    summary: >-
+      Das Jobcenter kann Mietschulden übernehmen, um die Wohnung zu sichern. Der Weg gilt bei
+      Grundsicherungsgeld mit Unterkunfts- und Heizbedarf. Bei gerechtfertigter und notwendiger Hilfe
+      soll es die Schulden übernehmen, wenn sonst Wohnungslosigkeit droht. Einsetzbares Vermögen
+      nach § 12 Abs. 2 Satz 1 SGB II geht vor. Geldleistungen sollen als Darlehen erbracht werden.
+    summaryEn: >-
+      The Jobcenter can take over rent arrears to help you keep your home if you receive SGB II benefits
+      for housing and heating. It should cover the arrears when the help is justified and necessary to
+      prevent homelessness. Usable assets under section 12(2), first sentence, SGB II come first. Payments
+      should normally be made as a loan.
+    url: https://www.gesetze-im-internet.de/sgb_2/__22.html
+    initiatedBy: applicant
+  - id: protected-housing-market-homeless
+    name: Aufnahme in den Geschützten Wohnungsmarkt bei bestehender Wohnungslosigkeit
+    nameEn: Apply for the protected housing market if you are already homeless
+    description: Vermittlungsweg bei Unterbringung in einer Berliner Notunterkunft oder Anspruch darauf.
+    summary: >-
+      Lassen Sie bei der Sozialen Wohnhilfe Ihres Bezirks prüfen, ob Sie in den Geschützten Wohnungsmarkt
+      aufgenommen werden können. Dieser Weg gilt, wenn Sie wohnungslos sind und in einer Notunterkunft
+      des Landes untergebracht sind oder Anspruch auf Unterbringung haben. Nach der Aufnahme sucht der Bezirk
+      nach einem passenden Angebot. Bei erfolgreicher Vermittlung kann ein unbefristeter Mietvertrag zustande kommen.
+      Zum Ersttermin können Sie einen vorhandenen WBS und eine aktuelle Schufa-Auskunft mitbringen.
+    summaryEn: >-
+      Ask your district social housing assistance team to assess you for the protected housing market.
+      This route is for people who are homeless and staying in a Berlin state shelter or entitled to
+      accommodation. Once admitted, the district looks for a suitable offer. A successful referral
+      may lead to an open-ended tenancy. Bring a housing certificate and current Schufa credit report
+      to the first appointment if you already have them.
+    url: https://www.berlin.de/lageso/soziales/geschuetzter-wohnungsmarkt/informationen-fuer-betroffene/
+    initiatedBy: applicant
+  - id: protected-housing-market-imminent
+    name: Aufnahme in den Geschützten Wohnungsmarkt bei unmittelbar drohender Wohnungslosigkeit
+    nameEn: Apply for the protected housing market if homelessness is imminent
+    description: Vermittlungsweg bei unmittelbar bevorstehendem Wohnungsverlust, etwa nach Kündigung oder vor Entlassung.
+    summary: >-
+      Fragen Sie bei der Sozialen Wohnhilfe Ihres Bezirks nach einer Aufnahme in den Geschützten Wohnungsmarkt,
+      sobald Sie unmittelbar vor der Wohnungslosigkeit stehen. Klären Sie vor dem Termin, welche Unterlagen Sie
+      mitbringen sollen. Die Entscheidung liegt beim Bezirksamt. Die Vermittlung hängt davon ab, ob eine geeignete
+      Wohnung frei ist. Einen vorhandenen WBS oder eine aktuelle Schufa-Auskunft können Sie mitbringen.
+    summaryEn: >-
+      Ask your district social housing assistance team about the protected housing market as soon as
+      homelessness is imminent. Check which documents to bring before your appointment. Your district
+      decides whether to admit you. A referral depends on a suitable home becoming available. Bring
+      your housing certificate or a current Schufa credit report if you already have them.
+    url: https://www.berlin.de/lageso/soziales/geschuetzter-wohnungsmarkt/informationen-fuer-betroffene/
+    initiatedBy: applicant
+  - id: new-housing-cost-assurance
+    name: Zusicherung der Aufwendungen für eine neue Unterkunft nach § 22 Abs. 4 SGB II
+    nameEn: Obtain approval for new housing costs under section 22(4) SGB II
+    description: Prüfung der Aufwendungen für eine konkrete neue Unterkunft durch das für den neuen Ort zuständige Jobcenter.
+    summary: >-
+      Lassen Sie die Kosten einer konkreten neuen Wohnung vor Vertragsabschluss beim dafür örtlich zuständigen
+      Jobcenter prüfen. Beim Wechsel in ein anderes Angemessenheitsgebiet werden angemessene Kosten zugesichert.
+      Bei einem nicht erforderlichen Umzug im selben Gebiet wird höchstens der bisherige Bedarf anerkannt.
+      Höhere als angemessene Kosten setzen eine vorherige schriftliche Zusicherung voraus.
+    summaryEn: >-
+      Ask the Jobcenter responsible for the new home to review its costs before you sign. If you move
+      to a different cost assessment area, reasonable costs are approved. An unnecessary move within the
+      same area limits recognition to the previous amount. Costs above the applicable limit require
+      advance written approval.
+    url: https://www.gesetze-im-internet.de/sgb_2/__22.html
+    initiatedBy: applicant
+  - id: new-housing-cost-assurance-under-25
+    name: Zusicherung der Unterkunftskosten für Unter-25-Jährige nach § 22 Abs. 5 SGB II
+    nameEn: Obtain housing cost approval for under-25s under section 22(5) SGB II
+    description: Besondere vorherige Zusicherung für einen Umzug vor Vollendung des 25. Lebensjahres.
+    summary: >-
+      Wer vor dem 25. Geburtstag umzieht, braucht für die Anerkennung der Unterkunfts- und Heizkosten
+      grundsätzlich vor Vertragsabschluss die Zusicherung des Jobcenters. Begründen Sie den Umzug mit
+      schwerwiegenden sozialen Gründen, einem für die Arbeitsmarktintegration notwendigen Bezug
+      oder einem ähnlich schwerwiegenden Grund. Das Jobcenter prüft auch gesetzliche Ausnahmen.
+    summaryEn: >-
+      If you move before turning 25, you generally need the Jobcenter’s approval before signing for
+      your housing and heating costs to be recognised. Explain any serious social grounds, why moving
+      into the home is necessary to enter the labour market, or any similarly serious reason. The
+      Jobcenter also checks statutory exceptions.
+    url: https://www.gesetze-im-internet.de/sgb_2/__22.html
+    initiatedBy: applicant
+
+authorities:
+  - id: district-tenant-advice
+    name: Mieterberatung im Wohnbezirk
+    nameEn: Tenants’ advice service in your district
+    url: https://www.berlin.de/sen/wohnen/service/serviceadressen/mieterberatungen-in-den-bezirken/
+    region: Berlin
+  - id: district-housing-certificate-office
+    name: Bezirkliches Wohnungsamt (Wohnberechtigungsschein)
+    nameEn: District housing office for housing certificates
+    url: https://service.berlin.de/dienstleistung/120671/
+    region: Berlin
+  - id: district-social-housing-assistance
+    name: Soziale Wohnhilfe des Bezirks
+    nameEn: District social housing assistance team
+    url: https://www.berlin.de/lageso/soziales/geschuetzter-wohnungsmarkt/informationen-fuer-betroffene/
+    region: Berlin
+
+document_types:
+  - id: housing-certificate
+    name: Wohnberechtigungsschein (WBS)
+    nameEn: Certificate of eligibility for social housing
+    description: Bescheinigung des Wohnungsamts mit maßgeblicher Einkommensstufe und Wohnungsgröße.
+  - id: special-housing-certificate
+    name: Wohnberechtigungsschein mit anerkanntem besonderem Wohnbedarf
+    nameEn: Housing certificate with a special housing needs endorsement
+    description: WBS mit Vermerk für die einschlägige besondere Belegungsbindung.
+  - id: housing-certificate-income-declaration
+    name: Einkommenserklärung zum WBS (BauWohn 504)
+    nameEn: Income declaration for the housing certificate (BauWohn 504)
+    description: Erklärung zum Einkommen je berücksichtigter Person, im Papierantrag von den Volljährigen unterschrieben.
+  - id: housing-certificate-employer-income-proof
+    name: Einkommensbescheinigung des Arbeitgebers (BauWohn 504a)
+    nameEn: Employer income certificate (BauWohn 504a)
+    description: Für den WBS ausgefüllte und unterschriebene Arbeitgeberbescheinigung über Arbeitseinkommen.
+  - id: income-tax-assessment
+    name: Einkommensteuerbescheid
+    nameEn: Income tax assessment notice
+    description: Steuerbescheid, der für den WBS beispielsweise Einkünfte aus selbstständiger Tätigkeit belegt.
+  - id: pension-award-notice
+    name: Rentenbescheid
+    nameEn: Pension award notice
+    description: Bescheid des Rententrägers über die Rente.
+  - id: residence-permit
+    name: Aufenthaltstitel
+    nameEn: Residence permit
+    description: Amtlicher Nachweis eines Aufenthaltsrechts, beim WBS gegebenenfalls mit Prüfung der Gültigkeitsdauer.
+  - id: social-assistance-notice
+    name: Sozialhilfe-Bewilligungsbescheid (SGB XII)
+    nameEn: Social assistance award notice (SGB XII)
+    description: Bescheid des Sozialamts über die Bewilligung von Sozialhilfe.
+  - id: jobcenter-relocation-request
+    name: Konkrete Umzugsaufforderung des Jobcenters
+    nameEn: Specific Jobcenter request to move
+    description: Aufforderung des Jobcenters zum Umzug in eine angemessene Wohnung.
+  - id: social-office-relocation-request
+    name: Konkrete Umzugsaufforderung des Sozialamts
+    nameEn: Specific social welfare office request to move
+    description: Aufforderung des Sozialamts zum Umzug in eine angemessene Wohnung.
+  - id: tenancy-termination-notice
+    name: Kündigungsschreiben zur Mietwohnung
+    nameEn: Tenancy termination notice
+    description: Schreiben, das die Kündigung des Mietverhältnisses dokumentiert.
+  - id: housing-eviction-document
+    name: Unterlage zur Räumung der Wohnung
+    nameEn: Eviction document
+    description: Beispielsweise eine Mitteilung über die Räumungsklage oder die Zwangsräumung.
+  - id: rent-account-statement
+    name: Mietkontoauszug
+    nameEn: Rent account statement
+    description: Übersicht der Vermietenden über die Buchungen zum Mietverhältnis, beispielsweise zum Nachweis eines Mietrückstands.
+  - id: housing-cost-assurance
+    name: Zusicherung zur Berücksichtigung der Aufwendungen für die neue Unterkunft
+    nameEn: Approval for the costs of the new accommodation
+    description: Zusicherung des zuständigen Trägers zur Berücksichtigung der Aufwendungen für die konkrete neue Unterkunft.
+  - id: rental-offer
+    name: Konkretes Wohnungsangebot
+    nameEn: Offer for a specific rental home
+    description: Angebot für eine konkrete neue Wohnung, das vor Vertragsabschluss zur Prüfung der Aufwendungen dienen kann.
+  - id: severe-disability-card
+    name: Schwerbehindertenausweis
+    nameEn: Severe disability card
+    description: Amtlicher Ausweis zum Nachweis einer anerkannten Schwerbehinderung.
+  - id: severe-disability-assessment
+    name: Schwerbehindertenbescheid
+    nameEn: Official severe disability assessment
+    description: Amtlicher Feststellungsbescheid zur anerkannten Schwerbehinderung.
+  - id: maternity-record
+    name: Mutterpass
+    nameEn: Maternity record
+    description: Ärztlicher Mutterpass, für den WBS mit der maßgeblichen Schwangerschaftswoche.
+  - id: pregnancy-medical-certificate
+    name: Ärztliche Schwangerschaftsbescheinigung
+    nameEn: Medical certificate of pregnancy
+    description: Für den WBS gleichwertiger ärztlicher Nachweis einer Schwangerschaft mindestens in der 14. Woche.
+  - id: housing-certificate-paper-application
+    name: Schriftlicher WBS-Antrag (BauWohn 502)
+    nameEn: Paper housing certificate application (BauWohn 502)
+    description: Ausgefüllter WBS-Antrag mit den Unterschriften aller im Antrag aufgeführten Volljährigen.
+  - id: social-assistance-application-form
+    name: Antrag auf Sozialhilfe mit Anlagen
+    nameEn: Social assistance application with attachments
+    description: Antragsunterlagen für die formelle Prüfung von Sozialhilfe durch das Amt für Soziales.
+  - id: housing-certificate-partnership-declaration
+    name: Erklärung für zukünftige Lebenspartner (BauWohn 550)
+    nameEn: Declaration for prospective cohabiting partners (BauWohn 550)
+    description: WBS-Anlage, wenn die auf Dauer angelegte Lebensgemeinschaft erst nach Überlassung der Wohnung begründet wird.
+  - id: housing-certificate-joint-custody-declaration
+    name: Erklärung bei gemeinsamem Sorgerecht (BauWohn 549)
+    nameEn: Joint custody declaration (BauWohn 549)
+    description: Ergänzende Erklärung beider Erziehungsberechtigten für den WBS.
+  - id: administrative-benefit-notice
+    name: Aktueller Bescheid über Sozialleistungen oder Lohnersatzleistungen
+    nameEn: Current social security or income replacement benefit notice
+    description: Beispielsweise ein aktueller Bescheid von Sozialamt, Arbeitsagentur, Krankenkasse oder einem anderen Leistungsträger.
+  - id: financial-asset-proof
+    name: Nachweise über Vermögen
+    nameEn: Proof of assets
+    description: Belege über vorhandene Vermögenswerte, etwa Sparverträge, Versicherungen oder Wertgegenstände.
+  - id: debt-proof
+    name: Unterlagen zu bestehenden Schulden
+    nameEn: Evidence of existing debts
+    description: Beispielsweise Mahnungen oder Ratenzahlungsvereinbarungen zur jeweiligen Schuld.
+
+requirements:
+  - id: wbs-application
+    description: Den WBS online beantragen oder den von allen Volljährigen unterschriebenen Papierantrag mit Anlagen einreichen.
+    descriptionEn: Apply online or submit the paper application with attachments, signed by all adults named.
+  - id: wbs-identity
+    description: Identität aller im WBS-Antrag genannten Personen durch Ausweiskopien belegen.
+    descriptionEn: Provide copies of identity documents for everyone listed on the application.
+  - id: wbs-age
+    description: Antragstellende sind grundsätzlich mindestens 18 Jahre alt. Das Wohnungsamt klärt Ausnahmen.
+    descriptionEn: Applicants are generally at least 18. The housing office considers exceptions.
+    assessmentOnly: true
+  - id: wbs-independent-residence
+    description: >-
+      Ein nicht nur vorübergehender Aufenthalt und ein auf Dauer angelegter, selbstständiger Haushalt
+      sind Voraussetzung. Das ServicePortal nennt mindestens elf Monate Aufenthalt und lässt Anträge
+      auch vor einem Zuzug nach Berlin zu.
+    descriptionEn: >-
+      Applicants must be able to stay beyond a temporary visit and establish an independent household
+      as their long-term home. The Service Portal mentions a stay of at least eleven months and
+      accepts applications before moving to Berlin.
+  - id: wbs-residence-status
+    description: >-
+      Das Wohnungsamt prüft das Aufenthaltsrecht. Für deutsche oder EU-Staatsangehörige genügt in
+      der Regel der Ausweis. Bei Drittstaatsangehörigen nennt das Portal eine mindestens ein Jahr
+      gültige Aufenthaltserlaubnis.
+    descriptionEn: >-
+      The housing office checks residence status. Germans and other EU nationals generally use their identity
+      document. For nationals of non-EU countries, the portal specifies a residence permit valid for at least one year.
+    assessmentOnly: true
+  - id: wbs-household-members
+    description: >-
+      Im WBS zählen Haushaltsangehörige nach § 18 WoFG, die zusammen wirtschaften oder demnächst
+      aufgenommen werden. Eine Wohngemeinschaft kann keine Einzel-WBS zusammenlegen. Für eine
+      künftig beginnende dauerhafte Partnerschaft ist die ergänzende Erklärung vorgesehen.
+    descriptionEn: >-
+      The certificate covers household members under section 18 WoFG who live and manage a household
+      together or will join it shortly. Flatmates cannot pool individual certificates. A partnership
+      that will begin once housed requires the supplementary declaration.
+    assessmentOnly: true
+  - id: wbs-income-limit
+    description: >-
+      Das Wohnungsamt prüft das Gesamteinkommen des Haushalts gegen die maßgebliche Berliner
+      Einkommensgrenze. Das Gesetz lässt Ausnahmen bei besonderer Härte oder Freigabe einer
+      entsprechend günstigeren oder größeren geförderten Wohnung zu.
+    descriptionEn: >-
+      The housing office checks household income against the applicable Berlin limit. Exceptions may
+      apply in cases of serious hardship or when a qualifying cheaper or larger subsidised home is freed up.
+    assessmentOnly: true
+  - id: wbs-income-declaration
+    description: Für jede aufgeführte Person eine Einkommenserklärung abgeben und beim Papierantrag von den Volljährigen unterschreiben lassen.
+    descriptionEn: Submit an income declaration for everyone listed and have the adults sign it for a paper application.
+  - id: wbs-income-documents
+    description: >-
+      Soweit Einkommen vorliegt, zur Erklärung die Belege für jede zutreffende Einkommensart
+      einreichen. Je nach Einkommensart kommen etwa BauWohn 504a, Einkommensteuerbescheid oder Rentenbescheid infrage.
+    descriptionEn: >-
+      If there is income, submit evidence for each applicable source with the declaration. Examples are
+      form BauWohn 504a for employment, an income tax assessment, or a pension award notice.
+    assessmentOnly: true
+  - id: wbs-child-documents
+    description: >-
+      Für Kinder im Antrag Geburtsurkunden beifügen. Wenn ein besonderer Nachweis des
+      Aufenthaltsbestimmungsrechts nötig ist, je nach Fall Sorgerechtsnachweis oder Pflegeerlaubnis
+      beifügen. Bei gemeinsamem Sorgerecht dafür auch die erforderliche ergänzende Erklärung prüfen.
+    descriptionEn: >-
+      Attach birth certificates for children named in the application. When separate evidence of the
+      right to determine the child's residence is needed, provide custody or foster care documentation
+      as appropriate. Check whether the joint custody declaration is also required.
+    assessmentOnly: true
+  - id: wbs-pregnancy-documents
+    description: Ein ungeborenes Kind wird bei belegter Schwangerschaft mindestens in der 14. Woche berücksichtigt.
+    descriptionEn: An unborn child counts if evidence establishes that the pregnancy has reached at least week 14.
+    assessmentOnly: true
+  - id: wbs-special-berlin-registration
+    description: Für besonderen Wohnbedarf mindestens ein Jahr mit Hauptwohnsitz in Berlin gemeldet sein.
+    descriptionEn: To qualify for a special housing needs endorsement, have your main home registered in Berlin for at least one year.
+  - id: wbs-special-jobcenter-evidence
+    description: Laufenden SGB-II-Bezug und die konkrete Aufforderung des Jobcenters zum Umzug in eine angemessene Wohnung gemeinsam belegen.
+    descriptionEn: Document both current SGB II benefits and the specific Jobcenter request to move to suitable housing.
+  - id: wbs-special-social-office-evidence
+    description: Laufenden SGB-XII-Bezug und die konkrete Aufforderung des Sozialamts zum Umzug in eine angemessene Wohnung gemeinsam belegen.
+    descriptionEn: Document both current SGB XII benefits and the specific social welfare office request to move to suitable housing.
+  - id: wbs-special-hardship-category
+    description: >-
+      Das Wohnungsamt prüft eine Fallgruppe nach BauWohn 502 D.5 Nr. 1–6 oder 8. Dazu zählen Haushalte
+      mit Kindern oder ältere Menschen in den dort genannten Wohnverhältnissen, Schwerbehinderung
+      ab GdB 50 bei ungeeigneter Wohnung, Freimachung wegen bestimmter öffentlicher Maßnahmen,
+      benannte Gruppen ohne eigene Wohnung, Fälle der Räumungspflicht und Hilfebedarf bei häuslicher Gewalt.
+    descriptionEn: >-
+      The housing office assesses categories 1–6 and 8 in section D.5 of BauWohn 502. These include
+      households with children or older people in the specified housing situations, severe disability
+      rated 50 or more with unsuitable housing, displacement by certain public works, specified groups
+      without their own home, an obligation to vacate and a need for help due to domestic violence.
+    assessmentOnly: true
+  - id: wbs-special-tenancy-documents
+    description: Im Antrag auf besonderen Wohnbedarf Angaben zur bisherigen Unterkunft machen und den Mietvertrag beifügen, falls ein Mietverhältnis besteht.
+    descriptionEn: Give details of your current accommodation and attach the tenancy agreement if you have one.
+    assessmentOnly: true
+  - id: wbs-special-disability-documents
+    description: Bei besonderem Wohnbedarf wegen Schwerbehinderung Schwerbehindertenbescheid und Schwerbehindertenausweis gemeinsam beifügen.
+    descriptionEn: For special housing needs on grounds of severe disability, attach both the assessment and the disability card.
+    assessmentOnly: true
+  - id: social-housing-rental-certificate
+    description: Einen gültigen WBS vor der Überlassung den Vermietenden übergeben.
+    descriptionEn: Give the landlord a valid housing certificate before taking possession of the home.
+  - id: social-housing-rental-fit
+    description: >-
+      Die Wohnung muss zu Einkommensstufe und genehmigter Wohnungsgröße passen.
+      Bei einer besonderen Belegungsbindung ist der passende Vermerk im WBS erforderlich.
+    descriptionEn: >-
+      The home must match the applicable income band and permitted size. Housing reserved
+      for a specific group requires the corresponding endorsement on the certificate.
+  - id: housing-loss-threat
+    description: Ohne Unterstützung droht der Verlust der Wohnung.
+    descriptionEn: Without help, you are at risk of losing your home.
+  - id: housing-support-formal-application
+    description: Für die formelle Sozialhilfeprüfung verlangt die Unterlagenliste einen Sozialhilfeantrag mit Anlagen und einen Identitätsnachweis.
+    descriptionEn: For a formal social assistance assessment, the document list calls for an application with attachments and proof of identity.
+    assessmentOnly: true
+  - id: housing-support-last-address
+    description: Für die Wohnhilfe den letzten Wohnsitz belegen, etwa durch den Personalausweis mit Anschrift oder eine Meldebescheinigung.
+    descriptionEn: For housing assistance, show your last address, for example with an identity card showing the address or a registration certificate.
+    assessmentOnly: true
+  - id: housing-support-income-evidence
+    description: Vorhandenes Einkommen belegen, zum Beispiel durch Lohnabrechnungen oder aktuelle Bescheide.
+    descriptionEn: Document any income, for example with payslips or current benefit notices.
+    assessmentOnly: true
+  - id: housing-support-assets
+    description: Vorhandene Vermögenswerte belegen, etwa mit Kontoauszügen oder Unterlagen zu anderen Vermögenswerten.
+    descriptionEn: Document any assets, for example with bank statements or records of other assets.
+    assessmentOnly: true
+  - id: housing-support-debts
+    description: Vorhandene Schulden mit passenden Unterlagen belegen, etwa Mahnungen oder Ratenvereinbarungen.
+    descriptionEn: Document any debts with relevant records, such as reminders or instalment agreements.
+    assessmentOnly: true
+  - id: housing-support-tenancy
+    description: Mietvertrag und vorhandene Unterlagen zur Wohnung bei der Sozialen Wohnhilfe bereithalten.
+    descriptionEn: Have your tenancy agreement and any available papers about your home ready for the housing assistance team.
+    assessmentOnly: true
+  - id: emergency-no-accommodation
+    description: In der akuten Situation steht weder eine Wohnung noch eine andere Wohnmöglichkeit zur Verfügung. Die Stelle klärt die Lage beim Erstkontakt.
+    descriptionEn: In the immediate situation you have no home or other place to stay. The office assesses this at first contact.
+    assessmentOnly: true
+  - id: refugee-office-housing-need
+    description: Die Wohnung ist bereits verloren oder ihr Verlust droht.
+    descriptionEn: You have already lost your home or are at risk of losing it.
+  - id: refugee-office-responsibility
+    description: Das ServicePortal verweist bei fehlendem Aufenthaltstitel oder laufendem Asylverfahren an das Landesamt.
+    descriptionEn: The Service Portal refers people without a residence permit or with a pending asylum case to the state office.
+  - id: rent-arrears-basic-income-housing-costs
+    description: Grundsicherungsgeld nach SGB II wird für Unterkunft und Heizung erbracht.
+    descriptionEn: You receive SGB II benefits that cover housing and heating needs.
+  - id: rent-arrears-existing-debt
+    description: Die Mietrückstände für die Prüfung konkret belegen, etwa in einem Mietkontoauszug.
+    descriptionEn: Document the rent arrears for the assessment, for example with a rent account statement.
+    assessmentOnly: true
+  - id: rent-arrears-necessity
+    description: >-
+      Das Jobcenter prüft, ob die Schuldenübernahme die Unterkunft tatsächlich sichern kann und
+      gerechtfertigt ist. Wenn sie erforderlich ist und sonst Wohnungslosigkeit droht, greift die Soll-Regelung.
+    descriptionEn: >-
+      The Jobcenter checks whether taking over the debt is justified and can secure the home.
+      It should make the payment if it is necessary to prevent homelessness.
+    assessmentOnly: true
+  - id: rent-arrears-assets-first
+    description: Das Jobcenter prüft, welches Vermögen nach § 12 Abs. 2 Satz 1 SGB II vorrangig einzusetzen ist.
+    descriptionEn: The Jobcenter checks which assets under section 12(2), first sentence, SGB II must be used first.
+    assessmentOnly: true
+  - id: protected-housing-one-year-berlin
+    description: Seit mindestens einem Jahr nachweislich den gewöhnlichen Aufenthalt in Berlin haben.
+    descriptionEn: Be able to show that you have habitually lived in Berlin for at least one year.
+    assessmentOnly: true
+  - id: protected-housing-wbs-eligibility
+    description: Die Kriterien für einen Berliner WBS erfüllen. Ein bereits ausgestellter WBS kann zum Termin mitgebracht werden.
+    descriptionEn: Meet the Berlin housing certificate criteria. Bring the certificate to the appointment if you already have one.
+    assessmentOnly: true
+  - id: protected-housing-independent-household
+    description: Den eigenen Haushalt eigenverantwortlich führen können.
+    descriptionEn: Be able to manage your own household independently.
+    assessmentOnly: true
+  - id: protected-housing-market-access
+    description: Ohne Hilfe am Wohnungsmarkt keine Wohnung finden können.
+    descriptionEn: Be unable to secure a home on the rental market without help.
+    assessmentOnly: true
+  - id: protected-housing-current-homelessness
+    description: Bereits wohnungslos sein und in einer Notunterkunft des Landes Berlin untergebracht sein oder Anspruch auf Unterbringung haben.
+    descriptionEn: Already be homeless and either be staying in a Berlin state emergency shelter or be entitled to accommodation.
+    assessmentOnly: true
+  - id: protected-housing-imminent-homelessness
+    description: >-
+      Wohnungslosigkeit muss unmittelbar drohen, etwa durch Kündigung, Räumung oder Entlassung aus einer Einrichtung.
+      Wenn die Wohnung gekündigt oder geräumt wird, einen entsprechenden Nachweis zum Termin mitbringen.
+    descriptionEn: >-
+      Homelessness must be imminent, for example owing to termination of your tenancy, eviction or
+      discharge from an institution. Bring evidence of termination or eviction when it applies.
+    assessmentOnly: true
+  - id: protected-housing-identity
+    description: Vor dem Termin klären, welcher gültige Identitätsnachweis mitgebracht werden soll.
+    descriptionEn: Ask before the appointment which valid identity document to bring.
+    assessmentOnly: true
+  - id: protected-housing-income
+    description: In der Regel einen aktuellen Einkommensnachweis oder Leistungsbescheid zum Ersttermin mitbringen.
+    descriptionEn: Usually bring current proof of income or a current benefit decision to the first appointment.
+    assessmentOnly: true
+  - id: new-housing-cost-eligibility
+    description: Die Zusicherung betrifft eine nach SGB II leistungsberechtigte Person.
+    descriptionEn: Approval concerns a person eligible for SGB II benefits.
+  - id: new-housing-cost-before-contract
+    description: Die Zusicherung für eine konkrete neue Unterkunft vor Abschluss des Mietvertrags einholen.
+    descriptionEn: Request approval for a specific new home before signing its tenancy agreement.
+  - id: new-housing-cost-reasonableness
+    description: >-
+      Das für die neue Unterkunft zuständige Jobcenter prüft deren Kosten. Beim Wechsel des
+      Angemessenheitsgebiets sind angemessene Kosten zuzusichern. Höhere Kosten erfordern
+      eine vorherige schriftliche Zusicherung.
+    descriptionEn: >-
+      The Jobcenter responsible for the new home checks the costs. When the move is to a different
+      cost assessment area, reasonable costs must be approved. Higher costs require advance written approval.
+    assessmentOnly: true
+  - id: new-housing-cost-necessity-local-move
+    description: >-
+      Beim Umzug im selben Angemessenheitsgebiet prüft das Jobcenter, ob er erforderlich ist.
+      Bei einem nicht erforderlichen Umzug wird höchstens der bisherige Unterkunftsbedarf anerkannt.
+    descriptionEn: >-
+      For a move within the same cost assessment area, the Jobcenter checks whether it is necessary.
+      An unnecessary move limits recognition to the previous housing costs.
+    assessmentOnly: true
+  - id: new-housing-cost-under-25-age
+    description: Für die besondere Zusicherung beim Umzug ist die Person noch keine 25 Jahre alt.
+    descriptionEn: This special approval applies if the person has not yet turned 25 when they move.
+  - id: new-housing-cost-under-25-grounds
+    description: >-
+      Verpflichtende Zusicherung bei schwerwiegenden sozialen Gründen gegen das Wohnen bei den Eltern,
+      erforderlichem Bezug zur Arbeitsmarktintegration oder einem ähnlich schwerwiegenden Grund.
+      Das Jobcenter prüft auch, ob die vorherige Zusicherung aus wichtigem Grund unzumutbar war.
+    descriptionEn: >-
+      Approval is mandatory if serious social reasons rule out living with a parent, the home is
+      needed to enter the labour market, or a similarly serious reason applies. The Jobcenter also
+      checks whether there was good reason why obtaining advance approval was unreasonable.
+    assessmentOnly: true
+  - id: new-housing-cost-under-25-prior-benefit-application
+    description: >-
+      Das Jobcenter prüft den Ausschluss, wenn der Umzug vor dem Leistungsantrag gezielt dazu
+      diente, die Voraussetzungen für Leistungen herbeizuführen.
+    descriptionEn: >-
+      The Jobcenter checks the exclusion where a move before applying for benefits was deliberately
+      made to create eligibility.
+    assessmentOnly: true
+  - id: wbs-additional-room
+    description: Zusätzlicher Raumbedarf wegen persönlicher oder beruflicher Bedürfnisse, zu erwartendem Mehrbedarf oder besonderer Härte kann im Einzelfall geltend gemacht werden.
+    descriptionEn: Extra space may be requested for personal or work needs, foreseeable additional space needs or exceptional hardship.
+    assessmentOnly: true
+  - id: new-housing-cost-offer
+    description: Angaben zu den Kosten der konkreten Unterkunft bereithalten, etwa aus einem vorliegenden Wohnungsangebot.
+    descriptionEn: Have the costs of the specific home ready, for example from a rental offer if you have one.
+    assessmentOnly: true
+
+conditions:
+  - id: wbs-applying-online
+    question: Stellen Sie den WBS-Antrag online?
+    questionEn: Are you applying for the housing certificate online?
+  - id: wbs-applicant-adult
+    question: Sind Sie mindestens 18 Jahre alt oder hat das Wohnungsamt eine Ausnahme geklärt?
+    questionEn: Are you at least 18 or has the housing office confirmed an exception?
+  - id: wbs-long-term-home
+    question: Können Sie in Berlin auf längere Dauer einen eigenen Haushalt als Lebensmittelpunkt führen?
+    questionEn: Can you establish an independent household in Berlin as your long-term home?
+  - id: wbs-residence-right-clarified
+    question: Haben Sie die deutsche oder eine EU-Staatsangehörigkeit oder einen für den WBS ausreichenden Aufenthaltstitel?
+    questionEn: Are you a German or EU citizen or do you have a residence permit that qualifies for the housing certificate?
+  - id: wbs-household-eligible
+    question: Stellen Sie den Antrag allein oder mit Angehörigen oder Partnern eines gemeinsamen dauerhaften Haushalts?
+    questionEn: Are you applying alone or with family members or partners who share or will share a permanent household?
+  - id: wbs-income-limit-checked
+    question: Hat das Wohnungsamt die Einkommensgrenze oder eine Ausnahme für Ihren Haushalt bereits geklärt?
+    questionEn: Has the housing office already confirmed the income limit or an exception for your household?
+  - id: wbs-children-in-application
+    question: Stellen Sie den WBS-Antrag ohne Kinder oder liegen für alle aufgeführten Kinder die einschlägigen Unterlagen vor?
+    questionEn: Are you applying without children, or do you have the applicable documents for all children listed?
+  - id: wbs-income-evidence-complete
+    question: Hat Ihr Haushalt kein Einkommen oder liegen die Belege zu allen im WBS-Antrag angegebenen Einkünften vor?
+    questionEn: Does your household have no income, or do you have evidence covering all income listed on the application?
+  - id: wbs-berlin-main-address-one-year
+    question: Sind Sie seit mindestens einem Jahr mit Hauptwohnsitz in Berlin gemeldet?
+    questionEn: Have you been registered with your main home in Berlin for at least one year?
+  - id: wbs-hardship-household-with-child
+    question: Leben Kinder in Ihrem Haushalt oder wird eine Schwangerschaft ab der 14. Woche berücksichtigt, und ist die Wohnung zu klein, fehlt eine eigene Wohnung oder ist die Miete erheblich gestiegen?
+    questionEn: Does your household include children or a pregnancy of at least 14 weeks, and is your home too small, do you lack a home of your own, or has your rent increased substantially?
+  - id: wbs-hardship-older-household
+    question: Sind Sie über 65 und geben Sie eine Mietwohnung mit mehr Zimmern als Haushaltsmitgliedern auf, haben Sie keine eigene Wohnung oder ist Ihre Miete erheblich gestiegen?
+    questionEn: Are you over 65 and giving up a rented home with more rooms than household members, without a home of your own, or facing a substantial rent increase?
+  - id: wbs-hardship-severe-disability
+    question: Beträgt Ihr anerkannter Grad der Behinderung mindestens 50 und brauchen Sie wegen ungeeigneter Wohnverhältnisse eine andere oder erstmals eine eigene Wohnung?
+    questionEn: Do you have an official disability rating of at least 50 and need a different home or a home of your own because your current accommodation is unsuitable?
+  - id: wbs-hardship-public-works
+    question: Hat die zuständige Stelle bescheinigt, dass Sie Ihre Wohnung wegen einer der im Formular genannten öffentlichen Maßnahmen freimachen müssen?
+    questionEn: Has the responsible office certified that you must vacate your home due to one of the public measures specified on the form?
+  - id: wbs-hardship-no-own-home
+    question: Haben Sie keine eigene Wohnung und gehören Sie zu einer in Nummer 5 genannten Gruppe, etwa weil Sie in einer Notunterkunft leben oder von Housing First betreut werden?
+    questionEn: Do you lack a home of your own and belong to a group listed under item 5, for example because you are in emergency accommodation or receive Housing First support?
+  - id: wbs-hardship-required-to-vacate
+    question: Müssen Sie Ihre Wohnung nach einer gerichtlichen Entscheidung, einem Benutzungsverbot oder in einem anderen Räumungsfall nach Nummer 6 aufgeben?
+    questionEn: Must you leave your home because of a court decision, an occupancy ban or another case under item 6?
+  - id: wbs-hardship-domestic-violence
+    question: Sind Sie wegen häuslicher Gewalt bedroht oder betroffen und brauchen Sie deshalb Hilfe bei der Wohnungssuche?
+    questionEn: Are you at risk of or experiencing domestic violence and need help finding housing as a result?
+  - id: wbs-additional-space-needed
+    question: Brauchen Sie aufgrund Ihrer persönlichen oder beruflichen Situation, eines absehbaren Mehrbedarfs oder einer besonderen Härte zusätzlichen Wohnraum?
+    questionEn: Do you need extra space for personal or work reasons, a foreseeable need or exceptional hardship?
+  - id: wbs-no-current-tenancy
+    question: Haben Sie derzeit keinen Mietvertrag für Ihre Unterkunft?
+    questionEn: Do you currently have no tenancy agreement for your accommodation?
+  - id: wbs-fits-listed-home
+    question: Entspricht Ihr WBS den Vorgaben zu Größe, Einkommensstufe und gegebenenfalls besonderer Belegungsbindung dieser Wohnung?
+    questionEn: Does your housing certificate meet the size, income band and any special occupancy restrictions for this home?
+  - id: home-loss-threatened
+    question: Droht Ihnen ohne Hilfe der Verlust Ihrer Wohnung?
+    questionEn: Are you at risk of losing your home without help?
+  - id: identity-card-shows-last-address
+    question: Steht Ihr letzter Wohnsitz auf Ihrem Personalausweis?
+    questionEn: Does your identity card show your last address?
+  - id: no-place-to-stay
+    question: Haben Sie derzeit weder eine Wohnung noch eine andere Möglichkeit unterzukommen?
+    questionEn: Do you currently have neither a home nor another place to stay?
+  - id: already-or-soon-homeless
+    question: Sind Sie bereits wohnungslos oder droht Ihnen der Verlust Ihrer Wohnung?
+    questionEn: Are you already homeless or at risk of losing your home?
+  - id: no-permit-or-pending-asylum
+    question: Haben Sie keinen Aufenthaltstitel oder läuft Ihr Asylverfahren noch?
+    questionEn: Do you have no residence permit or is your asylum case still pending?
+  - id: receives-basic-income-for-housing
+    question: Deckt Ihr Grundsicherungsgeld auch Unterkunft und Heizung ab?
+    questionEn: Do your SGB II benefits cover housing and heating?
+  - id: rent-arrears-payment-would-protect-home
+    question: Kann Ihre Wohnung durch Begleichung der Rückstände gesichert werden?
+    questionEn: Could paying the arrears help you keep your home?
+  - id: usable-assets-for-rent-arrears
+    question: Hat das Jobcenter geklärt, ob für die Mietschulden zuerst Vermögen einzusetzen ist?
+    questionEn: Has the Jobcenter checked whether assets must be used first to pay the rent arrears?
+  - id: protected-housing-berlin-one-year
+    question: Leben Sie nachweislich seit mindestens einem Jahr gewöhnlich in Berlin?
+    questionEn: Can you show that you have habitually lived in Berlin for at least one year?
+  - id: protected-housing-meets-wbs-criteria
+    question: Hat eine Berliner Stelle bereits geklärt, dass Sie die Kriterien für einen WBS erfüllen?
+    questionEn: Has a Berlin authority already confirmed that you meet the criteria for a housing certificate?
+  - id: protected-housing-can-manage-home
+    question: Können Sie einen eigenen Haushalt eigenverantwortlich führen?
+    questionEn: Can you manage your own household independently?
+  - id: protected-housing-needs-market-help
+    question: Brauchen Sie Hilfe, weil Sie allein keine Wohnung auf dem Wohnungsmarkt finden?
+    questionEn: Do you need help because you cannot find a home on the rental market on your own?
+  - id: protected-housing-homeless-with-shelter-or-entitlement
+    question: Sind Sie bereits wohnungslos und in einer Berliner Landesnotunterkunft untergebracht oder hat die Wohnhilfe Ihren Unterbringungsanspruch geklärt?
+    questionEn: Are you already homeless and either staying in a Berlin state emergency shelter or confirmed by housing assistance as entitled to accommodation?
+  - id: protected-housing-homelessness-imminent
+    question: Stehen Sie unmittelbar vor der Wohnungslosigkeit, etwa wegen Kündigung, Räumung oder Entlassung aus einer Einrichtung?
+    questionEn: Is homelessness imminent, for example due to termination, eviction or discharge from an institution?
+  - id: new-housing-cost-sgb2-eligible
+    question: Sind Sie nach dem SGB II leistungsberechtigt?
+    questionEn: Are you eligible for SGB II benefits?
+  - id: new-housing-specific-home-not-contracted
+    question: Geht es um eine konkrete neue Unterkunft, für die Sie den Vertrag noch nicht abgeschlossen haben?
+    questionEn: Do you have a specific new home in mind for which you have yet to sign a contract?
+  - id: new-housing-costs-known
+    question: Kennen Sie die Aufwendungen für die neue Unterkunft, etwa aus einem konkreten Wohnungsangebot?
+    questionEn: Do you know the costs of the new home, for example from a specific rental offer?
+  - id: new-housing-cost-jobcenter-assessed
+    question: Hat das zuständige Jobcenter die Kosten für diese Wohnung bereits als angemessen eingestuft oder höhere Kosten vorher schriftlich zugesichert?
+    questionEn: Has the responsible Jobcenter assessed the costs as reasonable or given advance written approval for higher costs?
+  - id: new-housing-local-move-needed
+    question: Ziehen Sie innerhalb desselben Angemessenheitsgebiets um und ist der Umzug aus Ihrer Sicht erforderlich?
+    questionEn: Are you moving within the same cost assessment area and do you consider the move necessary?
+  - id: new-housing-moving-under-25
+    question: Sind Sie beim geplanten Umzug noch keine 25 Jahre alt?
+    questionEn: Will you still be under 25 when you move?
+  - id: new-housing-under-25-serious-grounds
+    question: Können Sie aus schwerwiegenden sozialen Gründen nicht bei den Eltern wohnen, brauchen Sie die Unterkunft für den Einstieg in Arbeit oder liegt ein ähnlich schwerwiegender Grund vor?
+    questionEn: Do serious social reasons prevent you from living with a parent, do you need the home to enter the labour market, or is there a similarly serious reason?
+  - id: new-housing-under-25-prior-benefits
+    question: Haben Sie die SGB-II-Leistung bereits beantragt oder ist der Grund für einen früheren Umzug mit dem Jobcenter geklärt?
+    questionEn: Have you already applied for SGB II benefits or has the Jobcenter assessed the reason for any earlier move?
+
+evidence_lists:
+  - {id: wbs-paper-application-evidence, description: Schriftlicher und unterschriebener WBS-Antrag}
+  - {id: wbs-identity-evidence, description: Kopien gültiger Ausweisdokumente für den WBS}
+  - {id: wbs-non-eu-residence-evidence, description: Ausweis und Aufenthaltstitel für Drittstaatsangehörige}
+  - {id: wbs-partnership-evidence, description: Erklärung bei erst künftig begründetem gemeinsamen Haushalt}
+  - {id: wbs-income-declaration-evidence, description: Einkommenserklärungen aller Personen im WBS-Antrag}
+  - {id: wbs-employment-income-evidence, description: Arbeitgeberbescheinigung BauWohn 504a}
+  - {id: wbs-self-employment-income-evidence, description: Einkommensteuerbescheid als Beleg für selbstständige Einkünfte}
+  - {id: wbs-pension-income-evidence, description: Rentenbescheid als Beleg für Renteneinkünfte}
+  - {id: wbs-birth-evidence, description: Geburtsurkunden der Kinder}
+  - {id: wbs-joint-custody-evidence, description: Geburtsurkunde und zusätzliche Erklärung bei einschlägigem gemeinsamem Sorgerecht}
+  - {id: wbs-maternity-record-evidence, description: Mutterpass mit Nachweis der maßgeblichen Schwangerschaftswoche}
+  - {id: wbs-pregnancy-certificate-evidence, description: Gleichwertige ärztliche Bescheinigung der Schwangerschaft}
+  - {id: wbs-jobcenter-relocation-evidence, description: SGB-II-Bescheid und konkrete Umzugsaufforderung des Jobcenters}
+  - {id: wbs-social-office-relocation-evidence, description: Sozialhilfebescheid und konkrete Umzugsaufforderung des Sozialamts}
+  - {id: wbs-special-tenancy-evidence, description: Mietvertrag zur Prüfung der bisherigen Wohnverhältnisse}
+  - {id: wbs-special-disability-evidence, description: Schwerbehindertenbescheid und Schwerbehindertenausweis}
+  - {id: standard-housing-certificate-evidence, description: WBS für die belegungsgebundene Wohnung}
+  - {id: special-housing-certificate-evidence, description: WBS mit besonderem Wohnbedarf für die entsprechende Belegungsbindung}
+  - {id: housing-support-application-evidence, description: Sozialhilfeantrag mit Anlagen und amtlicher Identitätsnachweis}
+  - {id: housing-support-residence-permit-evidence, description: Sozialhilfeantrag mit Anlagen und Aufenthaltstitel als Identitätsnachweis}
+  - {id: housing-support-address-evidence, description: Meldebescheinigung zum letzten Wohnsitz}
+  - {id: housing-support-employment-evidence, description: Lohnabrechnungen zum Nachweis vorhandenen Einkommens}
+  - {id: housing-support-benefit-evidence, description: Leistungsbescheid zum Nachweis vorhandenen Einkommens}
+  - {id: housing-support-basic-income-evidence, description: Aktueller SGB-II-Bescheid}
+  - {id: housing-support-social-assistance-evidence, description: Aktueller SGB-XII-Bescheid}
+  - {id: housing-support-bank-assets-evidence, description: Kontoauszüge zu vorhandenem Vermögen}
+  - {id: housing-support-other-assets-evidence, description: Nachweise zu sonstigem Vermögen}
+  - {id: housing-support-debt-evidence, description: Zum Schuldenfall passende Unterlagen}
+  - {id: housing-support-contract-evidence, description: Mietvertrag zur Wohnung}
+  - {id: housing-support-termination-and-contract-evidence, description: Mietvertrag und vorliegende Kündigung}
+  - {id: housing-support-eviction-and-contract-evidence, description: Mietvertrag und vorliegende Räumungsunterlagen}
+  - {id: housing-support-arrears-and-contract-evidence, description: Mietvertrag und vorhandener Mietkontoauszug}
+  - {id: rent-arrears-statement-evidence, description: Mietkontoauszug mit den Rückständen}
+  - {id: protected-housing-identity-evidence, description: Gültiger Personalausweis oder Reisepass}
+  - {id: protected-housing-residence-permit-evidence, description: Gültiger Aufenthaltstitel zur Identifikation}
+  - {id: protected-housing-current-income-evidence, description: Aktueller Einkommensnachweis für den Termin}
+  - {id: protected-housing-benefit-evidence, description: Aktueller Leistungsbescheid für den Termin}
+  - {id: protected-housing-basic-income-evidence, description: Aktueller SGB-II-Bescheid für den Termin}
+  - {id: protected-housing-social-assistance-evidence, description: Aktueller SGB-XII-Bescheid für den Termin}
+  - {id: protected-housing-housing-benefit-evidence, description: Aktueller Wohngeldbescheid für den Termin}
+  - {id: protected-housing-termination-evidence, description: Nachweis über eine Kündigung der Wohnung}
+  - {id: protected-housing-eviction-evidence, description: Nachweis über die Räumung der Wohnung}
+  - {id: new-housing-rental-offer-evidence, description: Vorhandenes Angebot für die konkrete neue Wohnung}
+
+relationships:
+  - {type: ACHIEVES, from: tenancy-termination-advice, to: prevent-homelessness}
+  - type: HANDLED_BY
+    from: tenancy-termination-advice
+    to: district-tenant-advice
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: tenancy-termination-advice
+    to: berlin-district-tenant-advice
+    properties:
+      quote: Für Mieterinnen und Mieter, die Fragen zum Mietvertrag, zur Mieterhöhung,
+        zur Modernisierung und zum Kündigungsschutz haben, stehen Mietrechtsexperten bereit.
+  - {type: ACHIEVES, from: social-housing-rental, to: rent-social-housing}
+  - {type: ACHIEVES, from: homelessness-prevention-assistance, to: prevent-homelessness}
+  - {type: ACHIEVES, from: emergency-accommodation-asog, to: find-emergency-accommodation}
+  - {type: ACHIEVES, from: homelessness-assistance-refugee-office, to: prevent-homelessness}
+  - {type: ACHIEVES, from: homelessness-assistance-refugee-office, to: find-emergency-accommodation}
+  - {type: ACHIEVES, from: rent-arrears-assistance-jobcenter, to: prevent-homelessness}
+  - {type: ACHIEVES, from: protected-housing-market-homeless, to: rent-social-housing}
+  - {type: ACHIEVES, from: protected-housing-market-imminent, to: rent-social-housing}
+  - {type: ACHIEVES, from: new-housing-cost-assurance, to: rent-social-housing}
+  - {type: ACHIEVES, from: new-housing-cost-assurance-under-25, to: rent-social-housing}
+
+  - {type: HANDLED_BY, from: housing-eligibility-certificate, to: district-housing-certificate-office, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: special-housing-certificate-basic-income, to: district-housing-certificate-office, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: special-housing-certificate-social-assistance, to: district-housing-certificate-office, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: special-housing-certificate-housing-hardship, to: district-housing-certificate-office, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: social-housing-rental, to: rental-parties, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: housing-certificate-employer-statement, to: employer, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: housing-relocation-request-jobcenter, to: jobcenter, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: housing-relocation-request-social-office, to: district-social-office, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: homelessness-prevention-assistance, to: district-social-housing-assistance, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: emergency-accommodation-asog, to: district-social-housing-assistance, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: homelessness-assistance-refugee-office, to: berlin-refugee-affairs-office, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: rent-arrears-assistance-jobcenter, to: jobcenter, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: protected-housing-market-homeless, to: district-social-housing-assistance, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: protected-housing-market-imminent, to: district-social-housing-assistance, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: new-housing-cost-assurance, to: jobcenter, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: new-housing-cost-assurance-under-25, to: jobcenter, properties: {region: Berlin}}
+
+  - {type: DESCRIBED_BY, from: housing-eligibility-certificate, to: berlin-housing-certificate}
+  - {type: DESCRIBED_BY, from: housing-eligibility-certificate, to: berlin-housing-certificate-form}
+  - {type: DESCRIBED_BY, from: housing-eligibility-certificate, to: wofg-housing-eligibility}
+  - {type: DESCRIBED_BY, from: housing-eligibility-certificate, to: wobindg-housing-certificate}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-basic-income, to: berlin-housing-certificate}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-basic-income, to: berlin-housing-certificate-form}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-basic-income, to: wofg-housing-eligibility}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-social-assistance, to: berlin-housing-certificate}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-social-assistance, to: berlin-housing-certificate-form}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-social-assistance, to: wofg-housing-eligibility}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-housing-hardship, to: berlin-housing-certificate}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-housing-hardship, to: berlin-housing-certificate-form}
+  - {type: DESCRIBED_BY, from: special-housing-certificate-housing-hardship, to: wofg-housing-eligibility}
+  - {type: DESCRIBED_BY, from: social-housing-rental, to: berlin-housing-certificate}
+  - {type: DESCRIBED_BY, from: social-housing-rental, to: berlin-housing-certificate-form}
+  - {type: DESCRIBED_BY, from: social-housing-rental, to: wofg-housing-eligibility}
+  - {type: DESCRIBED_BY, from: housing-certificate-employer-statement, to: berlin-housing-certificate}
+  - {type: DESCRIBED_BY, from: housing-certificate-employer-statement, to: berlin-housing-certificate-form}
+  - {type: DESCRIBED_BY, from: housing-relocation-request-jobcenter, to: berlin-housing-certificate}
+  - {type: DESCRIBED_BY, from: housing-relocation-request-jobcenter, to: berlin-housing-certificate-form}
+  - {type: DESCRIBED_BY, from: housing-relocation-request-social-office, to: berlin-housing-certificate}
+  - {type: DESCRIBED_BY, from: housing-relocation-request-social-office, to: berlin-housing-certificate-form}
+  - {type: DESCRIBED_BY, from: homelessness-prevention-assistance, to: berlin-homelessness-assistance}
+  - {type: DESCRIBED_BY, from: emergency-accommodation-asog, to: berlin-homelessness-assistance}
+  - {type: DESCRIBED_BY, from: emergency-accommodation-asog, to: berlin-protected-housing-market}
+  - {type: DESCRIBED_BY, from: homelessness-assistance-refugee-office, to: berlin-homelessness-assistance}
+  - {type: DESCRIBED_BY, from: rent-arrears-assistance-jobcenter, to: sgb2-debts}
+  - {type: DESCRIBED_BY, from: rent-arrears-assistance-jobcenter, to: berlin-homelessness-assistance}
+  - {type: DESCRIBED_BY, from: rent-arrears-assistance-jobcenter, to: berlin-jobcenter}
+  - {type: DESCRIBED_BY, from: protected-housing-market-homeless, to: berlin-protected-housing-market}
+  - {type: DESCRIBED_BY, from: protected-housing-market-imminent, to: berlin-protected-housing-market}
+  - {type: DESCRIBED_BY, from: new-housing-cost-assurance, to: sgb2-new-accommodation}
+  - {type: DESCRIBED_BY, from: new-housing-cost-assurance, to: berlin-jobcenter}
+  - {type: DESCRIBED_BY, from: new-housing-cost-assurance-under-25, to: sgb2-new-accommodation}
+  - {type: DESCRIBED_BY, from: new-housing-cost-assurance-under-25, to: berlin-jobcenter}
+
+  - {type: ISSUES, from: housing-eligibility-certificate, to: housing-certificate, properties: {sourceId: wobindg-housing-certificate}}
+  - {type: ISSUES, from: special-housing-certificate-basic-income, to: special-housing-certificate, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: ISSUES, from: special-housing-certificate-social-assistance, to: special-housing-certificate, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: ISSUES, from: special-housing-certificate-housing-hardship, to: special-housing-certificate, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: ISSUES, from: housing-certificate-employer-statement, to: housing-certificate-employer-income-proof, properties: {sourceId: berlin-housing-certificate}}
+  - {type: ISSUES, from: housing-relocation-request-jobcenter, to: jobcenter-relocation-request, properties: {sourceId: berlin-housing-certificate}}
+  - {type: ISSUES, from: housing-relocation-request-social-office, to: social-office-relocation-request, properties: {sourceId: berlin-housing-certificate}}
+  - {type: ISSUES, from: new-housing-cost-assurance, to: housing-cost-assurance, properties: {sourceId: sgb2-new-accommodation}}
+  - {type: ISSUES, from: new-housing-cost-assurance-under-25, to: housing-cost-assurance, properties: {sourceId: sgb2-new-accommodation}}
+
+  # Die WBS-Varianten nutzen dieselben allgemeinen Voraussetzungen.
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-application}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-identity}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-age}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-independent-residence}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-residence-status}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-household-members}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-income-limit}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-income-declaration}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-income-documents}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-child-documents}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-pregnancy-documents}
+  - {type: HAS_REQUIREMENT, from: housing-eligibility-certificate, to: wbs-additional-room}
+
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-application}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-identity}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-age}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-independent-residence}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-residence-status}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-household-members}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-income-limit}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-income-declaration}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-income-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-child-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-pregnancy-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-additional-room}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-special-berlin-registration}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-special-jobcenter-evidence}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-basic-income, to: wbs-special-tenancy-documents}
+
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-application}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-identity}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-age}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-independent-residence}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-residence-status}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-household-members}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-income-limit}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-income-declaration}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-income-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-child-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-pregnancy-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-additional-room}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-special-berlin-registration}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-special-social-office-evidence}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-social-assistance, to: wbs-special-tenancy-documents}
+
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-application}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-identity}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-age}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-independent-residence}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-residence-status}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-household-members}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-income-limit}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-income-declaration}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-income-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-child-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-pregnancy-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-additional-room}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-special-berlin-registration}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-special-hardship-category}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-special-tenancy-documents}
+  - {type: HAS_REQUIREMENT, from: special-housing-certificate-housing-hardship, to: wbs-special-disability-documents}
+
+  - {type: HAS_REQUIREMENT, from: social-housing-rental, to: social-housing-rental-certificate}
+  - {type: HAS_REQUIREMENT, from: social-housing-rental, to: social-housing-rental-fit}
+  - {type: HAS_REQUIREMENT, from: homelessness-prevention-assistance, to: housing-loss-threat}
+  - {type: HAS_REQUIREMENT, from: homelessness-prevention-assistance, to: housing-support-formal-application}
+  - {type: HAS_REQUIREMENT, from: homelessness-prevention-assistance, to: housing-support-last-address}
+  - {type: HAS_REQUIREMENT, from: homelessness-prevention-assistance, to: housing-support-income-evidence}
+  - {type: HAS_REQUIREMENT, from: homelessness-prevention-assistance, to: housing-support-assets}
+  - {type: HAS_REQUIREMENT, from: homelessness-prevention-assistance, to: housing-support-debts}
+  - {type: HAS_REQUIREMENT, from: homelessness-prevention-assistance, to: housing-support-tenancy}
+  - {type: HAS_REQUIREMENT, from: emergency-accommodation-asog, to: emergency-no-accommodation}
+  - {type: HAS_REQUIREMENT, from: homelessness-assistance-refugee-office, to: refugee-office-housing-need}
+  - {type: HAS_REQUIREMENT, from: homelessness-assistance-refugee-office, to: refugee-office-responsibility}
+  - {type: HAS_REQUIREMENT, from: rent-arrears-assistance-jobcenter, to: rent-arrears-basic-income-housing-costs}
+  - {type: HAS_REQUIREMENT, from: rent-arrears-assistance-jobcenter, to: rent-arrears-existing-debt}
+  - {type: HAS_REQUIREMENT, from: rent-arrears-assistance-jobcenter, to: rent-arrears-necessity}
+  - {type: HAS_REQUIREMENT, from: rent-arrears-assistance-jobcenter, to: rent-arrears-assets-first}
+
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-homeless, to: protected-housing-one-year-berlin}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-homeless, to: protected-housing-wbs-eligibility}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-homeless, to: protected-housing-independent-household}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-homeless, to: protected-housing-market-access}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-homeless, to: protected-housing-current-homelessness}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-homeless, to: protected-housing-identity}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-homeless, to: protected-housing-income}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-imminent, to: protected-housing-one-year-berlin}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-imminent, to: protected-housing-wbs-eligibility}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-imminent, to: protected-housing-independent-household}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-imminent, to: protected-housing-market-access}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-imminent, to: protected-housing-imminent-homelessness}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-imminent, to: protected-housing-identity}
+  - {type: HAS_REQUIREMENT, from: protected-housing-market-imminent, to: protected-housing-income}
+
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance, to: new-housing-cost-eligibility}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance, to: new-housing-cost-before-contract}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance, to: new-housing-cost-offer}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance, to: new-housing-cost-reasonableness}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance, to: new-housing-cost-necessity-local-move}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance-under-25, to: new-housing-cost-eligibility}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance-under-25, to: new-housing-cost-before-contract}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance-under-25, to: new-housing-cost-offer}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance-under-25, to: new-housing-cost-under-25-age}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance-under-25, to: new-housing-cost-under-25-grounds}
+  - {type: HAS_REQUIREMENT, from: new-housing-cost-assurance-under-25, to: new-housing-cost-under-25-prior-benefit-application}
+
+  - {type: ASKS, from: wbs-application, to: wbs-applying-online}
+  - {type: ASKS, from: wbs-age, to: wbs-applicant-adult}
+  - {type: ASKS, from: wbs-independent-residence, to: wbs-long-term-home}
+  - {type: ASKS, from: wbs-residence-status, to: wbs-residence-right-clarified}
+  - {type: ASKS, from: wbs-household-members, to: wbs-household-eligible}
+  - {type: ASKS, from: wbs-income-limit, to: wbs-income-limit-checked}
+  - {type: ASKS, from: wbs-income-documents, to: wbs-income-evidence-complete}
+  - {type: ASKS, from: wbs-child-documents, to: wbs-children-in-application}
+  - {type: ASKS, from: wbs-special-berlin-registration, to: wbs-berlin-main-address-one-year}
+  - {type: ASKS, from: wbs-special-hardship-category, to: wbs-hardship-household-with-child}
+  - {type: ASKS, from: wbs-special-hardship-category, to: wbs-hardship-older-household}
+  - {type: ASKS, from: wbs-special-hardship-category, to: wbs-hardship-severe-disability}
+  - {type: ASKS, from: wbs-special-hardship-category, to: wbs-hardship-public-works}
+  - {type: ASKS, from: wbs-special-hardship-category, to: wbs-hardship-no-own-home}
+  - {type: ASKS, from: wbs-special-hardship-category, to: wbs-hardship-required-to-vacate}
+  - {type: ASKS, from: wbs-special-hardship-category, to: wbs-hardship-domestic-violence}
+  - {type: ASKS, from: wbs-special-tenancy-documents, to: wbs-no-current-tenancy}
+  - {type: ASKS, from: wbs-additional-room, to: wbs-additional-space-needed}
+  - {type: ASKS, from: social-housing-rental-fit, to: wbs-fits-listed-home}
+  - {type: ASKS, from: housing-loss-threat, to: home-loss-threatened}
+  - {type: ASKS, from: housing-support-last-address, to: identity-card-shows-last-address}
+  - {type: ASKS, from: emergency-no-accommodation, to: no-place-to-stay}
+  - {type: ASKS, from: refugee-office-housing-need, to: already-or-soon-homeless}
+  - {type: ASKS, from: refugee-office-responsibility, to: no-permit-or-pending-asylum}
+  - {type: ASKS, from: rent-arrears-basic-income-housing-costs, to: receives-basic-income-for-housing}
+  - {type: ASKS, from: rent-arrears-necessity, to: rent-arrears-payment-would-protect-home}
+  - {type: ASKS, from: rent-arrears-assets-first, to: usable-assets-for-rent-arrears}
+  - {type: ASKS, from: protected-housing-one-year-berlin, to: protected-housing-berlin-one-year}
+  - {type: ASKS, from: protected-housing-wbs-eligibility, to: protected-housing-meets-wbs-criteria}
+  - {type: ASKS, from: protected-housing-independent-household, to: protected-housing-can-manage-home}
+  - {type: ASKS, from: protected-housing-market-access, to: protected-housing-needs-market-help}
+  - {type: ASKS, from: protected-housing-current-homelessness, to: protected-housing-homeless-with-shelter-or-entitlement}
+  - {type: ASKS, from: protected-housing-imminent-homelessness, to: protected-housing-homelessness-imminent}
+  - {type: ASKS, from: new-housing-cost-eligibility, to: new-housing-cost-sgb2-eligible}
+  - {type: ASKS, from: new-housing-cost-before-contract, to: new-housing-specific-home-not-contracted}
+  - {type: ASKS, from: new-housing-cost-offer, to: new-housing-costs-known}
+  - {type: ASKS, from: new-housing-cost-reasonableness, to: new-housing-cost-jobcenter-assessed}
+  - {type: ASKS, from: new-housing-cost-necessity-local-move, to: new-housing-local-move-needed}
+  - {type: ASKS, from: new-housing-cost-under-25-age, to: new-housing-moving-under-25}
+  - {type: ASKS, from: new-housing-cost-under-25-grounds, to: new-housing-under-25-serious-grounds}
+  - {type: ASKS, from: new-housing-cost-under-25-prior-benefit-application, to: new-housing-under-25-prior-benefits}
+
+  - {type: ACCEPTS, from: wbs-application, to: wbs-paper-application-evidence}
+  - {type: ACCEPTS, from: wbs-identity, to: wbs-identity-evidence}
+  - {type: ACCEPTS, from: wbs-residence-status, to: wbs-non-eu-residence-evidence}
+  - {type: ACCEPTS, from: wbs-household-members, to: wbs-partnership-evidence}
+  - {type: ACCEPTS, from: wbs-income-declaration, to: wbs-income-declaration-evidence}
+  - {type: ACCEPTS, from: wbs-income-documents, to: wbs-employment-income-evidence}
+  - {type: ACCEPTS, from: wbs-income-documents, to: wbs-self-employment-income-evidence}
+  - {type: ACCEPTS, from: wbs-income-documents, to: wbs-pension-income-evidence}
+  - {type: ACCEPTS, from: wbs-child-documents, to: wbs-birth-evidence}
+  - {type: ACCEPTS, from: wbs-child-documents, to: wbs-joint-custody-evidence}
+  - {type: ACCEPTS, from: wbs-pregnancy-documents, to: wbs-maternity-record-evidence}
+  - {type: ACCEPTS, from: wbs-pregnancy-documents, to: wbs-pregnancy-certificate-evidence}
+  - {type: ACCEPTS, from: wbs-special-jobcenter-evidence, to: wbs-jobcenter-relocation-evidence}
+  - {type: ACCEPTS, from: wbs-special-social-office-evidence, to: wbs-social-office-relocation-evidence}
+  - {type: ACCEPTS, from: wbs-special-tenancy-documents, to: wbs-special-tenancy-evidence}
+  - {type: ACCEPTS, from: wbs-special-disability-documents, to: wbs-special-disability-evidence}
+  - {type: ACCEPTS, from: social-housing-rental-certificate, to: standard-housing-certificate-evidence}
+  - {type: ACCEPTS, from: social-housing-rental-certificate, to: special-housing-certificate-evidence}
+  - {type: ACCEPTS, from: housing-support-formal-application, to: housing-support-application-evidence}
+  - {type: ACCEPTS, from: housing-support-formal-application, to: housing-support-residence-permit-evidence}
+  - {type: ACCEPTS, from: housing-support-last-address, to: housing-support-address-evidence}
+  - {type: ACCEPTS, from: housing-support-income-evidence, to: housing-support-employment-evidence}
+  - {type: ACCEPTS, from: housing-support-income-evidence, to: housing-support-benefit-evidence}
+  - {type: ACCEPTS, from: housing-support-income-evidence, to: housing-support-basic-income-evidence}
+  - {type: ACCEPTS, from: housing-support-income-evidence, to: housing-support-social-assistance-evidence}
+  - {type: ACCEPTS, from: housing-support-assets, to: housing-support-bank-assets-evidence}
+  - {type: ACCEPTS, from: housing-support-assets, to: housing-support-other-assets-evidence}
+  - {type: ACCEPTS, from: housing-support-debts, to: housing-support-debt-evidence}
+  - {type: ACCEPTS, from: housing-support-tenancy, to: housing-support-contract-evidence}
+  - {type: ACCEPTS, from: housing-support-tenancy, to: housing-support-termination-and-contract-evidence}
+  - {type: ACCEPTS, from: housing-support-tenancy, to: housing-support-eviction-and-contract-evidence}
+  - {type: ACCEPTS, from: housing-support-tenancy, to: housing-support-arrears-and-contract-evidence}
+  - {type: ACCEPTS, from: rent-arrears-existing-debt, to: rent-arrears-statement-evidence}
+  - {type: ACCEPTS, from: protected-housing-identity, to: protected-housing-identity-evidence}
+  - {type: ACCEPTS, from: protected-housing-identity, to: protected-housing-residence-permit-evidence}
+  - {type: ACCEPTS, from: protected-housing-income, to: protected-housing-current-income-evidence}
+  - {type: ACCEPTS, from: protected-housing-income, to: protected-housing-benefit-evidence}
+  - {type: ACCEPTS, from: protected-housing-income, to: protected-housing-basic-income-evidence}
+  - {type: ACCEPTS, from: protected-housing-income, to: protected-housing-social-assistance-evidence}
+  - {type: ACCEPTS, from: protected-housing-income, to: protected-housing-housing-benefit-evidence}
+  - {type: ACCEPTS, from: protected-housing-imminent-homelessness, to: protected-housing-termination-evidence}
+  - {type: ACCEPTS, from: protected-housing-imminent-homelessness, to: protected-housing-eviction-evidence}
+  - {type: ACCEPTS, from: new-housing-cost-offer, to: new-housing-rental-offer-evidence}
+
+  - {type: INCLUDES, from: wbs-paper-application-evidence, to: housing-certificate-paper-application, properties: {sourceId: berlin-housing-certificate}}
+  - {type: INCLUDES, from: wbs-identity-evidence, to: id-document, properties: {sourceId: berlin-housing-certificate}}
+  - {type: INCLUDES, from: wbs-non-eu-residence-evidence, to: id-document, properties: {sourceId: berlin-housing-certificate}}
+  - {type: INCLUDES, from: wbs-non-eu-residence-evidence, to: residence-permit, properties: {sourceId: berlin-housing-certificate}}
+  - {type: INCLUDES, from: wbs-partnership-evidence, to: housing-certificate-partnership-declaration, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-income-declaration-evidence, to: housing-certificate-income-declaration, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-employment-income-evidence, to: housing-certificate-employer-income-proof, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-self-employment-income-evidence, to: income-tax-assessment, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-pension-income-evidence, to: pension-award-notice, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-birth-evidence, to: birth-certificate, properties: {sourceId: berlin-housing-certificate}}
+  - {type: INCLUDES, from: wbs-joint-custody-evidence, to: birth-certificate, properties: {sourceId: berlin-housing-certificate}}
+  - {type: INCLUDES, from: wbs-joint-custody-evidence, to: housing-certificate-joint-custody-declaration, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-maternity-record-evidence, to: maternity-record, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-pregnancy-certificate-evidence, to: pregnancy-medical-certificate, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-jobcenter-relocation-evidence, to: basic-income-notice, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-jobcenter-relocation-evidence, to: jobcenter-relocation-request, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-social-office-relocation-evidence, to: social-assistance-notice, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-social-office-relocation-evidence, to: social-office-relocation-request, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-special-tenancy-evidence, to: tenancy-agreement, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-special-disability-evidence, to: severe-disability-assessment, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: wbs-special-disability-evidence, to: severe-disability-card, properties: {sourceId: berlin-housing-certificate-form}}
+  - {type: INCLUDES, from: standard-housing-certificate-evidence, to: housing-certificate, properties: {sourceId: wofg-housing-eligibility}}
+  - {type: INCLUDES, from: special-housing-certificate-evidence, to: special-housing-certificate, properties: {sourceId: wofg-housing-eligibility}}
+  - {type: INCLUDES, from: housing-support-application-evidence, to: social-assistance-application-form, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-application-evidence, to: id-document, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-residence-permit-evidence, to: social-assistance-application-form, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-residence-permit-evidence, to: residence-permit, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-address-evidence, to: registration-certificate, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-employment-evidence, to: income-proof, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-benefit-evidence, to: administrative-benefit-notice, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-basic-income-evidence, to: basic-income-notice, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-social-assistance-evidence, to: social-assistance-notice, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-bank-assets-evidence, to: bank-statements, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-other-assets-evidence, to: financial-asset-proof, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-debt-evidence, to: debt-proof, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-contract-evidence, to: tenancy-agreement, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-termination-and-contract-evidence, to: tenancy-agreement, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-termination-and-contract-evidence, to: tenancy-termination-notice, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-eviction-and-contract-evidence, to: tenancy-agreement, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-eviction-and-contract-evidence, to: housing-eviction-document, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-arrears-and-contract-evidence, to: tenancy-agreement, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: housing-support-arrears-and-contract-evidence, to: rent-account-statement, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: rent-arrears-statement-evidence, to: rent-account-statement, properties: {sourceId: berlin-homelessness-assistance}}
+  - {type: INCLUDES, from: protected-housing-identity-evidence, to: id-document, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: protected-housing-residence-permit-evidence, to: residence-permit, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: protected-housing-current-income-evidence, to: income-proof, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: protected-housing-benefit-evidence, to: administrative-benefit-notice, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: protected-housing-basic-income-evidence, to: basic-income-notice, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: protected-housing-social-assistance-evidence, to: social-assistance-notice, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: protected-housing-housing-benefit-evidence, to: housing-benefit-notice, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: protected-housing-termination-evidence, to: tenancy-termination-notice, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: protected-housing-eviction-evidence, to: housing-eviction-document, properties: {sourceId: berlin-protected-housing-market}}
+  - {type: INCLUDES, from: new-housing-rental-offer-evidence, to: rental-offer, properties: {sourceId: berlin-protected-housing-market}}
+
+  - type: SUPPORTED_BY
+    from: wbs-application
+    to: berlin-housing-certificate
+    properties:
+      quote: Sie können den Antrag online stellen oder Sie stellen den (Papier-) Antrag schriftlich per Post.
+  - type: SUPPORTED_BY
+    from: wbs-identity
+    to: berlin-housing-certificate
+    properties:
+      quote: von allen Personen, die im Antrag genannt sind
+  - type: SUPPORTED_BY
+    from: wbs-age
+    to: berlin-housing-certificate
+    properties:
+      quote: Sie sind mindestens 18 Jahre alt
+  - type: SUPPORTED_BY
+    from: wbs-independent-residence
+    to: wofg-housing-eligibility
+    properties:
+      quote: >-
+        Antragsberechtigt sind Wohnungssuchende, die sich nicht nur vorübergehend im Geltungsbereich
+        dieses Gesetzes aufhalten und die rechtlich und tatsächlich in der Lage sind, für sich und ihre
+        Haushaltsangehörigen nach § 18 auf längere Dauer einen Wohnsitz als Mittelpunkt der
+        Lebensbeziehungen zu begründen und dabei einen selbstständigen Haushalt zu führen.
+  - type: SUPPORTED_BY
+    from: wbs-independent-residence
+    to: berlin-housing-certificate
+    properties:
+      quote: >-
+        Antragsberechtigt sind Wohnungssuchende, die sich nicht nur vorübergehend (mind. 11 Monate)
+        in Berlin aufhalten
+  - type: SUPPORTED_BY
+    from: wbs-residence-status
+    to: berlin-housing-certificate
+    properties:
+      quote: >-
+        Sie besitzen eine Staatsangehörigkeit eines außerhalb der EU liegenden Landes und haben eine
+        Aufenthaltserlaubnis, die mindestens 1 Jahr gültig ist.
+  - type: SUPPORTED_BY
+    from: wbs-household-members
+    to: wofg-housing-eligibility
+    properties:
+      quote: >-
+        Zum Haushalt rechnen die in Absatz 2 bezeichneten Personen, die miteinander eine Wohn- und
+        Wirtschaftsgemeinschaft führen (Haushaltsangehörige).
+  - type: SUPPORTED_BY
+    from: wbs-household-members
+    to: berlin-housing-certificate-form
+    properties:
+      quote: >-
+        Im WBS können nur Haushaltsangehörige im Sinne des § 18 WoFG berücksichtigt werden.
+  - type: SUPPORTED_BY
+    from: wbs-income-limit
+    to: wofg-housing-eligibility
+    properties:
+      quote: >-
+        Hat ein Land nach § 9 Abs. 3 eine Abweichung von der Einkommensgrenze festgelegt, ist der
+        Wohnberechtigungsschein unter Zugrundelegung dieser abweichenden Einkommensgrenze zu erteilen.
+  - type: SUPPORTED_BY
+    from: wbs-income-declaration
+    to: berlin-housing-certificate
+    properties:
+      quote: Bitte füllen Sie die Einkommenserklärung für jede Person aus. Sie muss von allen volljährigen Personen unterschrieben werden.
+  - type: SUPPORTED_BY
+    from: wbs-income-documents
+    to: berlin-housing-certificate-form
+    properties:
+      quote: >-
+        Für jede im Antrag aufgeführte Person eine Einkommenserklärung nach Vordruck und die entsprechenden
+        Einkommensnachweise (z.B. Einkommensbescheinigung des Arbeitgebers, Einkommensteuerbescheid bei
+        Selbstständigen, Rentenbescheide).
+  - type: SUPPORTED_BY
+    from: wbs-child-documents
+    to: berlin-housing-certificate
+    properties:
+      quote: 'Wenn Ihre Kinder mit im Antrag genannt werden: Geburtsurkunde Ihrer Kinder (in Kopie)'
+  - type: SUPPORTED_BY
+    from: wbs-child-documents
+    to: berlin-housing-certificate-form
+    properties:
+      quote: >-
+        Es bedarf eines besonderen Nachweises über die Berechtigung der Aufenthaltsbestimmung für
+        nichteheliche Kinder, Kinder aus früheren Ehen, Pflegekinder
+  - type: SUPPORTED_BY
+    from: wbs-pregnancy-documents
+    to: berlin-housing-certificate-form
+    properties:
+      quote: >-
+        oder einer gleichwertigen ärztlichen Bescheinigung eine mindestens in der 14. Woche
+        bestehende Schwangerschaft nachgewiesen, ist das noch ungeborene Kind im WBS zu berücksichtigen.
+  - type: SUPPORTED_BY
+    from: wbs-special-berlin-registration
+    to: berlin-housing-certificate-form
+    properties:
+      quote: >-
+        Zur Anerkennung des besonderen Wohnbedarfs müssen Sie mindestens ein Jahr mit
+        Hauptwohnsitz in Berlin gemeldet sein.
+  - type: SUPPORTED_BY
+    from: wbs-special-jobcenter-evidence
+    to: berlin-housing-certificate-form
+    properties:
+      quote: >-
+        Empfänger von Leistungen der Grundsicherung für Arbeitsuchende nach dem SGB II sowie
+        Empfänger von Leistungen der Sozialhilfe nach dem SBG XII, sofern eine konkrete Aufforderung
+        zum Umzug in eine „angemessene Wohnung“ durch die zuständige Stelle vorliegt.
+  - type: SUPPORTED_BY
+    from: wbs-special-jobcenter-evidence
+    to: berlin-housing-certificate
+    properties:
+      quote: >-
+        Personen, die vom JobCenter/Sozialamt eine Aufforderung zum Umzug in eine "angemessene Wohnung" erhalten haben.
+  - type: SUPPORTED_BY
+    from: wbs-special-social-office-evidence
+    to: berlin-housing-certificate-form
+    properties:
+      quote: >-
+        Empfänger von Leistungen der Grundsicherung für Arbeitsuchende nach dem SGB II sowie
+        Empfänger von Leistungen der Sozialhilfe nach dem SBG XII, sofern eine konkrete Aufforderung
+        zum Umzug in eine „angemessene Wohnung“ durch die zuständige Stelle vorliegt.
+  - type: SUPPORTED_BY
+    from: wbs-special-hardship-category
+    to: berlin-housing-certificate-form
+    properties:
+      quote: 'Anspruch auf einen "WBS mit besonderem Wohnbedarf" haben folgende Berechtigungsgruppen:'
+  - type: SUPPORTED_BY
+    from: wbs-special-hardship-category
+    to: berlin-housing-certificate
+    properties:
+      quote: 'Ihr Grad der Behinderung beträgt 50 oder mehr und es liegen ungeeignete Wohnverhältnisse vor.'
+  - type: SUPPORTED_BY
+    from: wbs-special-tenancy-documents
+    to: berlin-housing-certificate-form
+    properties:
+      quote: Bitte fügen Sie den Mietvertrag bei.
+  - type: SUPPORTED_BY
+    from: wbs-special-disability-documents
+    to: berlin-housing-certificate-form
+    properties:
+      quote: Bitte fügen Sie den Schwerbehindertenbescheid und den Schwerbehindertenausweis bei.
+  - type: SUPPORTED_BY
+    from: wbs-additional-room
+    to: berlin-housing-certificate-form
+    properties:
+      quote: >-
+        Zusätzlicher Raumbedarf kann nur anerkannt werden, wenn besondere persönliche oder berufliche
+        Bedürfnisse vorliegen oder nach allgemeiner Lebenserfahrung in absehbarer Zeit zu erwarten sind
+  - type: SUPPORTED_BY
+    from: wbs-additional-room
+    to: wofg-housing-eligibility
+    properties:
+      quote: Von der maßgeblichen Grenze kann im Einzelfall
+  - type: SUPPORTED_BY
+    from: social-housing-rental-certificate
+    to: wofg-housing-eligibility
+    properties:
+      quote: >-
+        Der Verfügungsberechtigte darf die Wohnung nur einem Wohnungssuchenden zum Gebrauch überlassen,
+        wenn dieser ihm vorher seine Wohnberechtigung durch Übergabe eines Wohnberechtigungsscheins nachweist.
+  - type: SUPPORTED_BY
+    from: social-housing-rental-fit
+    to: wofg-housing-eligibility
+    properties:
+      quote: >-
+        Soweit Wohnungen nach der Förderzusage bestimmten Haushalten vorbehalten sind und der
+        Wohnungssuchende und seine Haushaltsangehörigen zu diesen Haushalten gehören, sind im
+        Wohnberechtigungsschein Angaben zur Zugehörigkeit zu diesen Haushalten aufzunehmen.
+  - type: SUPPORTED_BY
+    from: social-housing-rental-fit
+    to: berlin-housing-certificate-form
+    properties:
+      quote: die Wohnung nicht mehr Räume hat, als im WBS angegeben sind
+  - type: SUPPORTED_BY
+    from: housing-loss-threat
+    to: berlin-homelessness-assistance
+    properties:
+      quote: Sie haben keine Wohnung oder Sie werden Ihre Wohnung demnächst verlieren, falls Sie keine Hilfe bekommen.
+  - type: SUPPORTED_BY
+    from: housing-support-formal-application
+    to: berlin-homelessness-assistance
+    properties:
+      quote: Antrag auf Sozialhilfe mit Anlagen
+        Ausweis-Dokument zum Beispiel Personalausweis, Reisepass, Aufenthaltstitel
+  - type: SUPPORTED_BY
+    from: housing-support-last-address
+    to: berlin-homelessness-assistance
+    properties:
+      quote: Nachweis über den letzten Wohnsitz zum Beispiel Personalausweis oder Melde-Bescheinigung
+  - type: SUPPORTED_BY
+    from: housing-support-income-evidence
+    to: berlin-homelessness-assistance
+    properties:
+      quote: Nachweis über vorhandenes Einkommen zum Beispiel Lohn-Abrechnungen
+  - type: SUPPORTED_BY
+    from: housing-support-assets
+    to: berlin-homelessness-assistance
+    properties:
+      quote: 'Nachweise über vorhandenes Vermögen zum Beispiel: Konto-Auszüge'
+  - type: SUPPORTED_BY
+    from: housing-support-debts
+    to: berlin-homelessness-assistance
+    properties:
+      quote: 'Nachweise über vorhandene Schulden zum Beispiel: Konto-Auszüge'
+  - type: SUPPORTED_BY
+    from: housing-support-tenancy
+    to: berlin-homelessness-assistance
+    properties:
+      quote: Mietvertrag und vorhandene Unterlagen zur Wohnung
+  - type: SUPPORTED_BY
+    from: emergency-no-accommodation
+    to: berlin-homelessness-assistance
+    properties:
+      quote: wenn Sie keine Wohnung oder andere Wohnmöglichkeit mehr haben.
+  - type: SUPPORTED_BY
+    from: refugee-office-housing-need
+    to: berlin-homelessness-assistance
+    properties:
+      quote: Sie haben keine Wohnung oder Sie werden Ihre Wohnung demnächst verlieren, falls Sie keine Hilfe bekommen.
+  - type: SUPPORTED_BY
+    from: refugee-office-responsibility
+    to: berlin-homelessness-assistance
+    properties:
+      quote: >-
+        Personen ohne Aufenthaltstitel oder im laufenden Asylverfahren wenden sich an das Landesamt für
+        Flüchtlingsangelegenheiten.
+  - type: SUPPORTED_BY
+    from: rent-arrears-basic-income-housing-costs
+    to: sgb2-debts
+    properties:
+      quote: Sofern Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung erbracht wird
+  - type: SUPPORTED_BY
+    from: rent-arrears-existing-debt
+    to: sgb2-debts
+    properties:
+      quote: können auch Schulden übernommen werden, soweit dies zur Sicherung der Unterkunft
+  - type: SUPPORTED_BY
+    from: rent-arrears-existing-debt
+    to: berlin-homelessness-assistance
+    properties:
+      quote: Mietvertrag und vorhandene Unterlagen zur Wohnung
+  - type: SUPPORTED_BY
+    from: rent-arrears-necessity
+    to: sgb2-debts
+    properties:
+      quote: Sie sollen übernommen werden, wenn dies gerechtfertigt und notwendig ist und sonst Wohnungslosigkeit einzutreten droht.
+  - type: SUPPORTED_BY
+    from: rent-arrears-assets-first
+    to: sgb2-debts
+    properties:
+      quote: Vermögen nach § 12 Absatz 2 Satz 1 ist vorrangig einzusetzen.
+  - type: SUPPORTED_BY
+    from: protected-housing-one-year-berlin
+    to: berlin-protected-housing-market
+    properties:
+      quote: Sie haben seit mindestens einem Jahr nachweislich Ihren gewöhnlichen Aufenthalt in Berlin
+  - type: SUPPORTED_BY
+    from: protected-housing-wbs-eligibility
+    to: berlin-protected-housing-market
+    properties:
+      quote: Sie erfüllen die Kriterien für einen Wohnberechtigungsschein (WBS) für das Land Berlin
+  - type: SUPPORTED_BY
+    from: protected-housing-independent-household
+    to: berlin-protected-housing-market
+    properties:
+      quote: Sie sind in der Lage, Ihren Haushalt eigenverantwortlich zu führen
+  - type: SUPPORTED_BY
+    from: protected-housing-market-access
+    to: berlin-protected-housing-market
+    properties:
+      quote: Sie können sich nicht ohne Hilfe am Wohnungsmarkt mit Wohnraum versorgen
+  - type: SUPPORTED_BY
+    from: protected-housing-current-homelessness
+    to: berlin-protected-housing-market
+    properties:
+      quote: >-
+        Sie sind bereits wohnungslos und in einer Notunterkunft des Landes Berlin untergebracht
+        oder haben Anspruch auf eine Unterbringung
+  - type: SUPPORTED_BY
+    from: protected-housing-imminent-homelessness
+    to: berlin-protected-housing-market
+    properties:
+      quote: >-
+        Sie stehen unmittelbar vor der Wohnungslosigkeit, beispielsweise aufgrund einer Kündigung
+        oder der Entlassung aus einer Einrichtung oder Unterkunft
+  - type: SUPPORTED_BY
+    from: protected-housing-identity
+    to: berlin-protected-housing-market
+    properties:
+      quote: Ihr gültiger Personalausweis, Reisepass oder Aufenthaltstitel
+  - type: SUPPORTED_BY
+    from: protected-housing-income
+    to: berlin-protected-housing-market
+    properties:
+      quote: ein aktueller Einkommensnachweis oder Leistungsbescheid Ihr Wohnberechtigungsschein (WBS), wenn vorhanden
+  - type: SUPPORTED_BY
+    from: new-housing-cost-eligibility
+    to: sgb2-new-accommodation
+    properties:
+      quote: die leistungsberechtigte Person die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers
+  - type: SUPPORTED_BY
+    from: new-housing-cost-before-contract
+    to: sgb2-new-accommodation
+    properties:
+      quote: >-
+        Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung
+        des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der
+        Aufwendungen für die neue Unterkunft einholen.
+  - type: SUPPORTED_BY
+    from: new-housing-cost-offer
+    to: sgb2-new-accommodation
+    properties:
+      quote: die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der Aufwendungen für die neue Unterkunft einholen
+  - type: SUPPORTED_BY
+    from: new-housing-cost-offer
+    to: berlin-protected-housing-market
+    properties:
+      quote: Wenn Sie ein Wohnungsangebot erhalten, vereinbaren Sie direkt mit der vermietenden Person einen Besichtigungstermin.
+  - type: SUPPORTED_BY
+    from: new-housing-cost-reasonableness
+    to: sgb2-new-accommodation
+    properties:
+      quote: >-
+        Bei einem Umzug in ein anderes für die Prüfung der Angemessenheit maßgebliches Gebiet sichert
+        der für die neue Unterkunft örtlich zuständige kommunale Träger die Berücksichtigung der
+        Aufwendungen für die neue Unterkunft zu, wenn diese angemessen sind.
+  - type: SUPPORTED_BY
+    from: new-housing-cost-necessity-local-move
+    to: sgb2-new-accommodation
+    properties:
+      quote: >-
+        Bei einem Umzug innerhalb des für die Prüfung der Angemessenheit maßgeblichen Gebiets wird
+        höchstens der bisherige Bedarf für die Unterkunft anerkannt, wenn der Umzug nicht erforderlich ist oder war.
+  - type: SUPPORTED_BY
+    from: new-housing-cost-under-25-age
+    to: sgb2-new-accommodation
+    properties:
+      quote: Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen
+  - type: SUPPORTED_BY
+    from: new-housing-cost-under-25-grounds
+    to: sgb2-new-accommodation
+    properties:
+      quote: die oder der Betroffene aus schwerwiegenden sozialen Gründen nicht auf die Wohnung der Eltern oder eines Elternteils verwiesen werden kann
+  - type: SUPPORTED_BY
+    from: new-housing-cost-under-25-prior-benefit-application
+    to: sgb2-new-accommodation
+    properties:
+      quote: >-
+        wenn diese vor der Beantragung von Leistungen in eine Unterkunft in der Absicht umziehen,
+        die Voraussetzungen für die Gewährung der Leistungen herbeizuführen.

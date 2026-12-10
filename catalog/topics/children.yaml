@@ -1,0 +1,1848 @@
+sources:
+  - id: berlin-childcare-voucher-portal
+    title: Kita-Gutschein für eine Kindertageseinrichtung oder Kindertagespflege beantragen oder erweitern
+    url: https://service.berlin.de/dienstleistung/324873/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-24
+    section: Betreuungsbedarf, Verfahrensablauf, Voraussetzungen und erforderliche Unterlagen
+  - id: berlin-childcare-voucher-guidance
+    title: Kita- und Willkommensgutschein
+    url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+    publisher: Land Berlin · Senatsverwaltung für Bildung, Jugend und Familie
+    retrievedAt: 2026-11-24
+    section: Betreuungsumfang, Antrag, Einlösung und häufige Fragen
+  - id: berlin-primary-school-enrollment
+    title: Anmeldung an der zuständigen öffentlichen Grundschule oder Gemeinschaftsschule
+    url: https://service.berlin.de/dienstleistung/350804/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-24
+    section: Verfahrensablauf, Voraussetzungen und erforderliche Unterlagen für 2027/2028
+  - id: berlin-education-benefit-guidance
+    title: Das Bildungspaket
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    publisher: Land Berlin · Senatsverwaltung für Bildung, Jugend und Familie
+    retrievedAt: 2026-11-24
+    section: Leistungsberechtigung, berlinpass-BuT, Mittagessen, Lernförderung und Ausflüge
+  - id: berlin-learning-support-guidance
+    title: Ergänzende Lernförderung an Schulen – Handreichung zum Bildungs- und Teilhabepaket
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/fachinfo-schule/handreichung-ergaenzende-lernfoerderung.pdf
+    publisher: Land Berlin · Senatsverwaltung für Bildung, Jugend und Familie
+    retrievedAt: 2026-11-24
+    section: Stand 1. September 2026, S. 3–6 und 17–19
+  - id: berlin-learning-support-form
+    title: Zusatzbogen für die ergänzende Lernförderung (Schul 401 BuT-LF)
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/fachinfo-schule/anlage-1_zusatzbogen_but-lf_schul_401_2025_2026.pdf
+    publisher: Land Berlin · Senatsverwaltung für Bildung, Jugend und Familie
+    retrievedAt: 2026-11-24
+    section: S. 1, gültig ab 1. August 2026, Angaben der antragstellenden Person und der Schule
+
+goals:
+  - id: childcare-place
+    name: Passende Betreuung für mein Kind bekommen
+    nameEn: Get suitable childcare for my child
+    aliases: [Kita-Gutschein, Willkommensgutschein, Kitaplatz, Tagesmutter, Kindertagespflege, Betreuungsvertrag, Kita-Stunden erweitern]
+    description: Einen Platz in der Kita oder Kindertagespflege mit passender Betreuungszeit bekommen oder die Betreuung ausweiten.
+  - id: school-learning-support
+    name: Kostenlose Lernförderung für mein Kind bekommen
+    nameEn: Get free learning support for my child
+    aliases: [Nachhilfe, ergänzende Lernförderung, Schul 401, Nachweis Lernförderbedarf, berlinpass-BuT für Nachhilfe, Bildung und Teilhabe]
+    description: Über das Bildungs- und Teilhabepaket zusätzliche Lernförderung bekommen, wenn die schulische Unterstützung für wesentliche Lernziele nicht ausreicht.
+  - id: child-lunch-support
+    name: Hilfe bei den Kosten für das Mittagessen meines Kindes bekommen
+    nameEn: Get help paying for my child's lunch
+    aliases: [BuT-Mittagessen, berlinpass-BuT für Mittagessen, kostenloses Kita-Essen, Essensgeld, Schulmittagessen, Verpflegungsanteil]
+    description: Die Kosten des gemeinsamen Mittagessens an der Schule, in der Kita oder in der Kindertagespflege übernehmen lassen.
+  - id: child-outing-support
+    name: Hilfe bei den Kosten für einen Tagesausflug meines Kindes bekommen
+    nameEn: Get help paying for my child's one-day outing
+    aliases: [Tagesausflug, Kita-Ausflug, Schulausflug, Ausflug Tagespflege, Nachweis Tagespflegeausflug, berlinpass-BuT für Ausflüge]
+    description: Über das Bildungs- und Teilhabepaket die Kosten für einen eintägigen Ausflug der Schule, der Kita oder der Kindertagespflege übernehmen lassen.
+
+services:
+  - id: childcare-voucher-standard
+    name: Kita-Gutschein ab dem ersten Geburtstag bis sieben Stunden beantragen
+    nameEn: Apply for a childcare voucher for up to seven hours from the first birthday
+    description: Erstantrag für eine Betreuung von bis zu sieben Stunden täglich ab dem ersten Geburtstag.
+    summary: >-
+      Mit dem Kita-Gutschein kann Ihr Kind ab dem ersten Geburtstag bis zu sieben Stunden täglich
+      öffentlich finanzierte Betreuung erhalten. Schicken Sie den unterschriebenen Antrag an das
+      Jugendamt Ihres Wohnbezirks oder geben Sie ihn im Familienservicebüro ab. Beantragen Sie den
+      Gutschein frühestens neun und möglichst spätestens zwei Monate vor Betreuungsbeginn.
+      Der Antrag ist gebührenfrei. Das Jugendamt schickt den Gutschein per Post.
+    summaryEn: >-
+      A childcare voucher gives your child access to up to seven hours a day of publicly funded
+      care from their first birthday. Send the signed application to your district youth welfare
+      office or hand it in at the family service office. Apply no earlier than nine months and
+      ideally at least two months before care starts. The application is free and the voucher is posted to you.
+    url: https://service.berlin.de/dienstleistung/324873/
+    initiatedBy: applicant
+  - id: childcare-voucher-infant
+    name: Kita-Gutschein für ein Kind unter einem Jahr beantragen
+    nameEn: Apply for a childcare voucher for a child under one
+    description: Erstantrag für Betreuung vor dem ersten Geburtstag mit Prüfung des Betreuungsbedarfs.
+    summary: >-
+      Für ein Kind ab acht Wochen können Sie einen Kita-Gutschein für Betreuung vor dem ersten
+      Geburtstag erhalten, wenn das Jugendamt den Bedarf anerkennt. Fügen Sie dem unterschriebenen
+      Antrag Nachweise zu Ihren Gründen bei und reichen Sie ihn beim Jugendamt Ihres Wohnbezirks
+      ein. Planen Sie für den gebührenfreien Erstantrag neun bis möglichst zwei Monate Vorlauf ein.
+    summaryEn: >-
+      You can get a childcare voucher for care before your child's first birthday from eight weeks
+      of age if the youth welfare office confirms a need for care. Send your signed form and evidence
+      of your reasons to your district office. Apply no earlier than nine months and ideally at least
+      two months before care starts. The application is free.
+    url: https://service.berlin.de/dienstleistung/324873/
+    initiatedBy: applicant
+  - id: childcare-voucher-extended
+    name: Kita-Gutschein für mehr als sieben Stunden beantragen
+    nameEn: Apply for a childcare voucher for more than seven hours
+    description: Erstantrag ab dem ersten Geburtstag für mehr als sieben Stunden tägliche Betreuung mit Bedarfsprüfung.
+    summary: >-
+      Braucht Ihr Kind ab dem ersten Geburtstag mehr als sieben Stunden Betreuung täglich,
+      beantragen Sie den Gutschein beim Jugendamt Ihres Wohnbezirks. Es prüft Ihren Bedarf,
+      etwa wegen Arbeits- oder Ausbildungszeiten oder aus familiären, sozialen oder
+      pädagogischen Gründen. Senden Sie den unterschriebenen Antrag mit den passenden Nachweisen
+      frühestens neun und möglichst spätestens zwei Monate vor Betreuungsbeginn. Der Antrag ist gebührenfrei.
+    summaryEn: >-
+      If your child needs more than seven hours of care per day from their first birthday, apply
+      to your district youth welfare office. It assesses your need, for example based on work or
+      training hours or family, social or educational reasons. Submit the signed form and relevant
+      evidence no earlier than nine months and ideally at least two months before care starts. The application is free.
+    url: https://service.berlin.de/dienstleistung/324873/
+    initiatedBy: applicant
+  - id: childcare-voucher-increase-hours
+    name: Betreuungsumfang eines Kita-Gutscheins erweitern
+    nameEn: Increase the hours on a childcare voucher
+    description: Den bewilligten Betreuungsumfang bei verändertem Bedarf beim Jugendamt neu festsetzen lassen.
+    summary: >-
+      Wenn Ihr Kind mehr Betreuungsstunden als bewilligt braucht, beantragen Sie beim Jugendamt
+      Ihres Wohnbezirks einen neuen Gutschein. Geben Sie die geänderten Stunden an und belegen
+      Sie Ihren Bedarf, soweit er geprüft werden muss. Soll eine Kita die Stunden noch im laufenden
+      Monat erhöhen, legen Sie ihre Einverständniserklärung bei. Der Antrag ist jederzeit möglich
+      und gebührenfrei.
+    summaryEn: >-
+      If your child needs more hours than the voucher covers, apply for a new voucher through your
+      district youth welfare office. Give the revised hours and provide evidence where the need must
+      be assessed. Include the daycare centre's consent if it will increase the hours in the current
+      month. You can apply at any time free of charge.
+    url: https://service.berlin.de/dienstleistung/324873/
+    initiatedBy: applicant
+  - id: welcome-childcare-voucher-issuance
+    name: Willkommensgutschein zum dritten Geburtstag erhalten
+    nameEn: Receive a welcome childcare voucher at age three
+    description: Automatische Ausgabe im Kita-Chancenjahr für Kinder, die bis zum dritten Geburtstag noch keine Kindertagesbetreuung besucht haben.
+    summary: >-
+      Hat Ihr Kind bis zum dritten Geburtstag noch keine Kita oder Kindertagespflege besucht,
+      kommt der Willkommensgutschein automatisch per Post. In der Regel müssen Sie und Ihr
+      Kind in Berlin wohnen und gemeldet sein. Sie können den Gutschein für bis zu sieben
+      Stunden Betreuung täglich auf einem freien Platz einlösen.
+    summaryEn: >-
+      If your child has not attended daycare or childminding by their third birthday, the welcome
+      voucher is sent automatically by post. You and your child generally need to live and be
+      registered in Berlin. Use it for an available place for up to seven hours of care per day.
+    url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+    initiatedBy: authority
+  - id: childcare-center-contract
+    name: Gutschein in einer Kita einlösen und Betreuungsvertrag abschließen
+    nameEn: Redeem a voucher and sign a childcare centre contract
+    description: Vertrag mit dem Träger einer öffentlich finanzierten Kita auf einem freien Platz abschließen.
+    summary: >-
+      Mit einem gültigen Kita- oder Willkommensgutschein schließen Sie auf einem freien Platz
+      einen Vertrag mit dem Kita-Träger. Der Träger meldet den Vertrag dem Jugendamt, das die
+      Finanzierung bestätigt. Ganztagsgutscheine lösen Sie spätestens sieben Monate nach dem
+      bewilligten Betreuungsbeginn ein. Vor Betreuungsbeginn sind die Gesundheitsnachweise für
+      Ihr Kind vorzulegen. Betreuung ist kostenfrei, für Mittagessen fallen regulär 23 Euro im
+      Monat an, sofern BuT die Kosten nicht übernimmt.
+    summaryEn: >-
+      Use a valid childcare or welcome voucher to sign a contract with a daycare provider that has
+      a vacancy. The provider reports the contract to the youth welfare office, which confirms funding.
+      Redeem a full-day voucher within seven months of the approved start date. Submit your child's
+      health records before care starts. Care is free. Lunch usually costs €23 a month unless covered by BuT.
+    url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+    initiatedBy: applicant
+  - id: childminding-contract
+    name: Gutschein für einen Platz in der Kindertagespflege einlösen
+    nameEn: Redeem a voucher for a childminding place
+    description: Vertrag für einen freien Kindertagespflegeplatz mit dem Jugendamt am Standort der Tagespflegestelle abschließen.
+    summary: >-
+      Für einen freien Kindertagespflegeplatz zeigen Sie der Tagespflegeperson den gültigen Kita-
+      oder Willkommensgutschein. Sie meldet die Aufnahme an das Jugendamt am Standort der
+      Tagespflegestelle. Mit diesem Amt schließen Sie den Betreuungsvertrag. Ganztagsgutscheine
+      lösen Sie spätestens sieben Monate nach dem bewilligten Betreuungsbeginn ein. Die Betreuung
+      ist kostenfrei. Das Mittagessen kostet regulär 23 Euro monatlich, sofern BuT die Kosten nicht übernimmt.
+    summaryEn: >-
+      Show a valid childcare or welcome voucher to a childminder with a vacancy. They report the
+      place to the youth welfare office in their district, where you sign the childcare contract.
+      Redeem a full-day voucher within seven months of the approved start date. Care is free. Lunch
+      usually costs €23 a month unless covered by BuT.
+    url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+    initiatedBy: applicant
+  - id: childcare-cost-notice-issuance
+    name: Kostenbeteiligungsbescheid zur Kindertagesbetreuung erhalten
+    nameEn: Receive the childcare cost contribution notice
+    description: Im Anschluss an den Betreuungsvertrag setzt das Jugendamt den Verpflegungsanteil fest.
+    summary: >-
+      Das zuständige Jugendamt setzt den Verpflegungsanteil für das Mittagessen in einem
+      Kostenbeteiligungsbescheid fest. Regulär sind das 23 Euro monatlich. Der Bescheid
+      kann gegenüber der Leistungsstelle auch als Nachweis für Kita oder Kindertagespflege dienen.
+    summaryEn: >-
+      The youth welfare office sets the lunch contribution in a written notice. The regular
+      charge is €23 a month. The notice can also serve as proof of daycare or childminding for
+      the benefits office.
+    url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+    initiatedBy: authority
+  - id: berlinpass-education-basic-income
+    name: berlinpass-BuT bei Grundsicherungsgeld erhalten
+    nameEn: Get a berlinpass-BuT with SGB II basic income support
+    description: Ausgabe von Amts wegen durch das Jobcenter, sobald der Betreuungs- oder Schulnachweis vorliegt.
+    summary: >-
+      Mit laufendem Grundsicherungsgeld erhalten Sie den berlinpass-BuT beim Jobcenter. Geben Sie
+      dort den Nachweis über Kita, Kindertagespflege oder Schulbesuch ab. Das Jobcenter stellt den
+      Pass dann ohne gesonderten Passantrag aus. Er gilt grundsätzlich für den Bewilligungszeitraum.
+      Die Ausstellung ist gebührenfrei und für die Vorlage in Schule oder Betreuung genügt ein Pass ohne Foto.
+    summaryEn: >-
+      If you receive basic income support, the Jobcenter issues the berlinpass-BuT after receiving
+      proof of daycare, childminding or school attendance. There is no separate application for the
+      pass. It normally covers the benefit award period and is free. Schools and childcare providers
+      accept the pass without a photo.
+    url: https://service.berlin.de/dienstleistung/324466/
+    initiatedBy: authority
+  - id: berlinpass-education-housing-benefit
+    name: Bildung und Teilhabe mit Wohngeld beantragen und berlinpass-BuT erhalten
+    nameEn: Apply for education benefits with housing benefit and get a berlinpass-BuT
+    description: Gesonderter Antrag nach § 6b BKGG bei der Wohngeldstelle über den Wohngeld-Haushaltszweig.
+    summary: >-
+      Mit Wohngeld beantragen Sie BuT gebührenfrei bei der Wohngeldstelle, online oder per Post.
+      Reichen Sie den Wohngeldbescheid und den Nachweis zu Schule oder Betreuung ein. Die Stelle
+      prüft den Kindergeldanspruch oder einen gleichgestellten Anspruch und wer beim Wohngeld als
+      Haushaltsmitglied zählt. Nach Prüfung kommt der berlinpass-BuT per Post.
+    summaryEn: >-
+      If you receive housing benefit, apply for BuT free of charge through the housing allowance
+      office online or by post. Submit the housing benefit notice and proof of school attendance or
+      childcare. The office checks entitlement to child benefit or an equivalent payment and who
+      counts as a household member for housing benefit. The berlinpass-BuT is posted after approval.
+    url: https://service.berlin.de/dienstleistung/324466/
+    initiatedBy: applicant
+  - id: berlinpass-education-child-supplement
+    name: Bildung und Teilhabe mit Kinderzuschlag beantragen und berlinpass-BuT erhalten
+    nameEn: Apply for education benefits with child supplement and get a berlinpass-BuT
+    description: Gesonderter Antrag nach § 6b BKGG bei der Wohngeldstelle über den Kinderzuschlagszweig.
+    summary: >-
+      Mit Kinderzuschlag beantragen Sie BuT gebührenfrei bei der Wohngeldstelle, online oder per
+      Post. Reichen Sie den Bescheid und den Nachweis zu Schule oder Betreuung ein. Das Kind
+      muss in Ihrem Haushalt leben und es muss ein Kindergeldanspruch oder gleichgestellter
+      Anspruch bestehen. Nach Prüfung kommt der berlinpass-BuT per Post.
+    summaryEn: >-
+      If you receive child supplement, apply for BuT free of charge through the housing allowance
+      office online or by post. Submit the award notice and proof of school attendance or childcare.
+      The child must live in your household and there must be entitlement to child benefit or an
+      equivalent payment. The berlinpass-BuT is posted after approval.
+    url: https://service.berlin.de/dienstleistung/324466/
+    initiatedBy: applicant
+  - id: berlinpass-education-social-assistance
+    name: berlinpass-BuT bei Sozialhilfe erhalten
+    nameEn: Get a berlinpass-BuT with social assistance
+    description: Ausgabe über die für die Sozialhilfe zuständige Leistungsstelle.
+    summary: >-
+      Bei laufender Sozialhilfe legen Sie den Nachweis über Kita, Kindertagespflege oder
+      Schulbesuch bei Ihrer Leistungsstelle vor, in der Regel beim Sozialamt. Der Pass kommt
+      ohne gesonderten Passantrag und ist gebührenfrei. Für Bildungsleistungen gilt in diesem
+      Rechtskreis keine Altersgrenze.
+    summaryEn: >-
+      If you receive social assistance, give proof of daycare, childminding or school attendance
+      to your benefits office, usually the social welfare office. The pass is free and there is no
+      separate application for it. Educational benefits in this system have no age limit.
+    url: https://service.berlin.de/dienstleistung/324466/
+    initiatedBy: authority
+  - id: berlinpass-education-asylum-benefits
+    name: berlinpass-BuT bei Asylbewerberleistungen erhalten
+    nameEn: Get a berlinpass-BuT with asylum seeker benefits
+    description: Ausgabe über die bisherige AsylbLG-Leistungsstelle, je nach Zuständigkeit LFU oder Sozialamt.
+    summary: >-
+      Bei laufenden Asylbewerberleistungen reichen Sie den Nachweis über Schule oder Betreuung
+      bei Ihrer bisherigen Leistungsstelle ein. Je nach Fall ist das Landesamt für
+      Flüchtlingsangelegenheiten und Unterbringung (LFU) oder das Sozialamt zuständig. Die
+      Stelle stellt den Pass ohne gesonderten Passantrag und gebührenfrei aus. Für
+      Bildungsleistungen gilt keine Altersgrenze.
+    summaryEn: >-
+      If you receive asylum seeker benefits, submit proof of school attendance or childcare to the
+      office already handling your benefits. This is the State Office for Refugee Affairs and
+      Accommodation (LFU) or the social welfare office, depending on your case. The pass is issued
+      free of charge without a separate pass application. Educational benefits have no age limit.
+    url: https://service.berlin.de/dienstleistung/324466/
+    initiatedBy: authority
+  - id: berlinpass-education-direct-jobcenter
+    name: BuT und berlinpass-BuT bei geringem Einkommen direkt prüfen lassen
+    nameEn: Request a Jobcenter assessment for BuT and a berlinpass-BuT on a low income
+    description: BuT-Anspruch nach SGB II bei einem ungedeckten Bildungsbedarf ohne laufenden Leistungsbezug prüfen lassen.
+    summary: >-
+      Wenn Ihr Einkommen für den konkreten Bildungsbedarf Ihres Kindes zu knapp ist,
+      können Sie auch ohne laufenden Leistungsbezug beim Jobcenter die BuT-Berechtigung
+      prüfen lassen. Belegen Sie Schule oder Betreuung. Das Jobcenter prüft den Bedarf
+      und Ihre finanziellen Verhältnisse. Bei anerkannter Hilfebedürftigkeit stellt es
+      den berlinpass-BuT aus. Die Prüfung ist gebührenfrei. Die Feststellung gilt meist sechs Monate.
+    summaryEn: >-
+      If your income is too low to cover your child's specific educational need, you can
+      ask the Jobcenter to assess BuT eligibility even if you receive no ongoing benefits.
+      Provide evidence of school attendance or childcare. The Jobcenter checks the need
+      and your finances and issues a berlinpass-BuT if you qualify. The assessment is free
+      and usually covers six months.
+    url: https://service.berlin.de/dienstleistung/324466/
+    initiatedBy: applicant
+  - id: learning-support-need-confirmation
+    name: Lernförderbedarf von der Schule auf Schul 401 bestätigen lassen
+    nameEn: Have the school confirm the need for learning support on Schul 401
+    description: Schule prüft den zusätzlichen Lernförderbedarf und dokumentiert die zu fördernden Kompetenzen.
+    summary: >-
+      Sprechen Sie die Schule an, wenn Ihr Kind über den Unterricht und die schulischen
+      Förderangebote hinaus Hilfe für wesentliche Lernziele braucht. Die Schule prüft
+      Eignung und Bedarf und hält beides auf Schul 401 fest. Den Teil für die
+      antragstellende Person füllen Sie aus, die Schule bestätigt den Bedarf.
+    summaryEn: >-
+      Ask the school if your child needs extra help with essential learning goals beyond regular
+      lessons and school support. The school assesses whether additional support is suitable and
+      necessary and records this on Schul 401. Complete the applicant section and have the school
+      confirm the need.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-learning-support-current-benefits
+    name: Ergänzende BuT-Lernförderung über Jobcenter, Sozialamt oder AsylbLG-Leistungsstelle
+    nameEn: BuT learning support through the Jobcenter, social welfare or asylum benefits office
+    description: Gesonderter Antrag durch Vorlage des Schulnachweises bei der Leistungsstelle, Durchführung über die Schule.
+    summary: >-
+      Ihr Kind erhält kostenlose Lernförderung über einen Kooperationsanbieter der Schule.
+      Reichen Sie bei Ihrer Leistungsstelle einen Schülerausweis I oder eine Schulbescheinigung
+      ein. Damit ist die Lernförderung gesondert beantragt. In der Schule legen Sie den gültigen
+      berlinpass-BuT und Schul 401 mit bestätigtem Förderbedarf vor.
+    summaryEn: >-
+      Your child gets free learning support through a provider working with the school.
+      Submit a Schülerausweis I school ID or attendance certificate to your benefits office.
+      This counts as the separate learning support application. Show the school a valid
+      berlinpass-BuT and Schul 401 confirming the need for support.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-learning-support-housing-supplement
+    name: Ergänzende BuT-Lernförderung bei Wohngeld oder Kinderzuschlag
+    nameEn: BuT learning support with housing benefit or child supplement
+    description: Gesonderter BuT-Antrag bei der Wohngeldstelle, Durchführung der ergänzenden Förderung über die Schule.
+    summary: >-
+      Ihr Kind erhält bei anerkanntem Förderbedarf kostenlose Unterstützung durch einen
+      Kooperationsanbieter der Schule. Beantragen Sie zunächst BuT bei der zuständigen
+      Wohngeldstelle. Legen Sie anschließend in der Schule den gültigen berlinpass-BuT und
+      den Zusatzbogen Schul 401 mit bestätigtem Förderbedarf vor.
+    summaryEn: >-
+      If the school confirms a need, your child gets free support from a provider working with
+      the school. First apply for BuT through your housing allowance office. Then show the school
+      a valid berlinpass-BuT and the supplementary form Schul 401 confirming the need for support.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-school-lunch
+    name: BuT-Mittagessen in der Schule ab Jahrgang 7
+    nameEn: BuT school lunch from year 7
+    description: Kosten des warmen gemeinsamen Mittagessens in schulischer Verantwortung über BuT decken.
+    summary: >-
+      Ab Jahrgang 7 kann BuT die Kosten eines gemeinsamen warmen Mittagessens in
+      Verantwortung der Schule übernehmen. Legen Sie den gültigen berlinpass-BuT beim
+      Caterer oder in der Schule vor. In den Jahrgängen 1 bis 6 gibt es in der Regel
+      bereits ein kostenbeteiligungsfreies Schulmittagessen.
+    summaryEn: >-
+      From year 7, BuT can cover the cost of a shared hot lunch provided under school
+      responsibility. Show a valid berlinpass-BuT to the meal provider or school.
+      School lunch in years 1 to 6 is generally already free of charge.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-childcare-center-lunch
+    name: BuT-Mittagessen in der Kita
+    nameEn: BuT lunch at a daycare centre
+    description: Kosten des gemeinschaftlichen Mittagessens in der besuchten Kita übernehmen lassen.
+    summary: >-
+      Nimmt Ihr Kind am gemeinsamen Mittagessen in der Kita teil, kann BuT die Kosten
+      übernehmen. Legen Sie den gültigen berlinpass-BuT in der Kita vor. Bei öffentlich
+      geförderter Betreuung entfällt dadurch der reguläre Mittagessensbeitrag von 23 Euro im Monat.
+    summaryEn: >-
+      If your child takes part in shared lunches at the daycare centre, BuT can cover the cost.
+      Show a valid berlinpass-BuT to the centre. For publicly funded childcare this covers the
+      regular €23 monthly lunch charge.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-childminding-lunch
+    name: BuT-Mittagessen in der Kindertagespflege
+    nameEn: BuT lunch in childminding care
+    description: Kosten der gemeinschaftlichen Mittagsverpflegung in der Kindertagespflege übernehmen lassen.
+    summary: >-
+      Für das gemeinsame Mittagessen in der Kindertagespflege kann BuT den Beitrag
+      übernehmen. Legen Sie den gültigen berlinpass-BuT beim zuständigen Jugendamt vor.
+      Bei öffentlich geförderter Betreuung sind das regulär 23 Euro im Monat.
+    summaryEn: >-
+      BuT can cover the cost of shared lunches in childminding care. Show a valid
+      berlinpass-BuT to the responsible youth welfare office. The usual cost in publicly
+      funded care is €23 a month.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-school-day-outing
+    name: BuT-Kostenübernahme für einen eintägigen Schulausflug
+    nameEn: BuT coverage for a one-day school outing
+    description: Teilnahme an einem eintägigen Ausflug der besuchten Schule als BuT-Dienstleistung.
+    summary: >-
+      Für einen eintägigen Ausflug übernimmt BuT die Ausflugskosten über die Schule.
+      Legen Sie dort den gültigen berlinpass-BuT vor. Kosten für die Verpflegung können
+      anfallen. Für eine mehrtägige Klassenfahrt gilt der eigene Nachweisweg über die Leistungsstelle.
+    summaryEn: >-
+      BuT covers the cost of a one-day outing through the school. Show the school a
+      valid berlinpass-BuT. You may still have to pay for food. Multi-day school trips
+      have their own evidence process through the benefits office.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-childcare-center-day-outing
+    name: BuT-Kostenübernahme für einen eintägigen Kita-Ausflug
+    nameEn: BuT coverage for a one-day daycare centre outing
+    description: Teilnahme an einem eintägigen Ausflug der Kita als BuT-Dienstleistung.
+    summary: >-
+      Für den eintägigen Kita-Ausflug legen Sie den gültigen berlinpass-BuT in der Kita vor.
+      Die Kita ermöglicht die Teilnahme über BuT. Kosten für die Verpflegung können anfallen.
+    summaryEn: >-
+      Show your child's valid berlinpass-BuT at the daycare centre for a one-day outing.
+      The centre arranges participation through BuT. You may still have to pay for food.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: childminding-day-outing-confirmation
+    name: Ausflugskosten von der Kindertagespflege bestätigen lassen
+    nameEn: Have the childminder confirm an outing and its costs
+    description: Die Tagespflegeperson bescheinigt Datum, Ziel und erstattungsfähige Kosten eines eintägigen Ausflugs.
+    summary: >-
+      Für die Erstattung eines eintägigen Tagespflegeausflugs lassen Sie den Nachweis
+      von der Tagespflegeperson bestätigen. Darauf stehen das Datum, das Ziel und
+      die erstattungsfähigen Ausflugskosten.
+    summaryEn: >-
+      To claim reimbursement for a one-day childminding outing, have the childminder
+      confirm the outing. The confirmation records its date, destination and reimbursable costs.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-childminding-day-outing-basic-income
+    name: Tagespflegeausflug bei Grundsicherungsgeld erstatten lassen
+    nameEn: Claim childminding outing costs with basic income support
+    description: Erstattung eines vorausbezahlten eintägigen Ausflugs der Kindertagespflege durch das Jobcenter.
+    summary: >-
+      Bei Grundsicherungsgeld erstattet das Jobcenter erstattungsfähige Kosten für einen
+      eintägigen Ausflug der Kindertagespflege. Reichen Sie die Bestätigung der
+      Tagespflegeperson und den Nachweis der Vorauszahlung ein. Belegen Sie auch den
+      Besuch der Kindertagespflege, sofern die Stelle den Nachweis noch nicht hat.
+    summaryEn: >-
+      If you receive basic income support, the Jobcenter reimburses eligible costs of a one-day
+      childminding outing. Submit the childminder's confirmation and proof you paid upfront. Provide
+      proof of the child's attendance if the office does not already have it.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-childminding-day-outing-housing-supplement
+    name: Tagespflegeausflug bei Wohngeld oder Kinderzuschlag übernehmen lassen
+    nameEn: Get childminding outing costs covered with housing benefit or child supplement
+    description: Gesonderter BuT-Antrag nach § 6b BKGG und bestätigter Ausflugsnachweis bei der Wohngeldstelle.
+    summary: >-
+      Bei Wohngeld oder Kinderzuschlag reichen Sie für einen eintägigen Tagespflegeausflug den
+      ausgefüllten und von der Tagespflegeperson bestätigten Nachweis bei der Wohngeldstelle
+      ein. Dort stellen Sie auch den gesonderten gebührenfreien BuT-Antrag, falls noch keiner
+      vorliegt. Die Wohngeldstelle prüft die Kostenübernahme.
+    summaryEn: >-
+      With housing benefit or child supplement, submit the completed outing confirmation signed by
+      the childminder to the housing allowance office. If you have not applied for BuT, submit the
+      separate free application there as well. The office assesses coverage of the outing costs.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-childminding-day-outing-social-assistance
+    name: Tagespflegeausflug bei Sozialhilfe erstatten lassen
+    nameEn: Claim childminding outing costs with social assistance
+    description: Erstattung eines vorausbezahlten eintägigen Ausflugs durch die Sozialhilfe-Leistungsstelle.
+    summary: >-
+      Bei Sozialhilfe reicht die Familie den bestätigten Ausflugsnachweis und den Nachweis
+      der Vorauszahlung bei ihrer Leistungsstelle ein, in der Regel beim Sozialamt. Die Stelle
+      erstattet die berücksichtigungsfähigen Kosten für den eintägigen Tagespflegeausflug.
+    summaryEn: >-
+      If you receive social assistance, submit the confirmed outing form and proof you paid
+      upfront to your benefits office, usually the social welfare office. It reimburses eligible
+      costs for the one-day childminding outing.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: but-childminding-day-outing-asylum-benefits
+    name: Tagespflegeausflug bei Asylbewerberleistungen erstatten lassen
+    nameEn: Claim childminding outing costs with asylum seeker benefits
+    description: Erstattung eines vorausbezahlten eintägigen Ausflugs über die bisherige AsylbLG-Leistungsstelle.
+    summary: >-
+      Bei Asylbewerberleistungen reichen Sie den bestätigten Ausflugsnachweis und den
+      Nachweis der Vorauszahlung bei Ihrer Leistungsstelle ein, je nach Fall beim LFU
+      oder Sozialamt. Die Stelle erstattet die berücksichtigungsfähigen Kosten für den
+      eintägigen Tagespflegeausflug.
+    summaryEn: >-
+      If you receive asylum seeker benefits, submit the confirmed outing form and proof you paid
+      upfront to the office handling your benefits, either the LFU or the social welfare office.
+      It reimburses eligible costs for the one-day childminding outing.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    initiatedBy: applicant
+  - id: primary-school-enrollment
+    name: Schulpflichtiges Kind an der zuständigen öffentlichen Grund- oder Gemeinschaftsschule anmelden
+    nameEn: Register a child of compulsory school age at the assigned public primary or community school
+    description: Persönliche Einschulungsanmeldung an der Schule im Einzugsbereich.
+    summary: >-
+      Melden Sie Ihr schulpflichtiges Kind persönlich an der vom Bezirk mitgeteilten Schule
+      an. Bringen Sie Ihre Personalpapiere und die Geburtsurkunde Ihres Kindes mit. Den
+      Anmeldebogen unterschreiben Sie vor Ort. Für 2027/2028 nennt Service Berlin den
+      5.–16. Oktober 2026 und die Geburtsdaten 1. Oktober 2020 bis 30. September 2021.
+      Bei einem anderen Schulwunsch stellen Sie nach der Erstanmeldung dort einen begründeten
+      schriftlichen Antrag.
+      Die Anmeldung ist gebührenfrei.
+    summaryEn: >-
+      Register your child in person at the school assigned by your district. Bring your identity
+      papers and your child's birth certificate. Sign the form at the school. For 2027/2028,
+      Service Berlin lists 5–16 October 2026 and births from 1 October 2020 to 30 September 2021.
+      If you prefer another school, register at the assigned school first and submit a
+      written request there explaining your reasons. Registration is free.
+    url: https://service.berlin.de/dienstleistung/350804/
+    initiatedBy: applicant
+  - id: primary-school-enrollment-early
+    name: Vorzeitige Einschulung an der zuständigen Schule beantragen
+    nameEn: Apply for early entry at the assigned primary school
+    description: Antrag auf vorzeitige Aufnahme bei passendem Geburtszeitraum und ohne Sprachförderbedarf.
+    summary: >-
+      Für 2027/2028 können Sie die vorzeitige Einschulung beantragen, wenn Ihr Kind
+      zwischen dem 1. Oktober 2021 und dem 31. März 2022 geboren wurde und keinen
+      Sprachförderbedarf hat. Melden Sie Ihr Kind persönlich an der zuständigen Schule
+      an und bringen Sie einen Sprachstandsnachweis mit. Die bezirkliche Schulaufsicht
+      entscheidet. Die Anmeldung ist gebührenfrei.
+    summaryEn: >-
+      For 2027/2028, you can apply for early entry if your child was born between
+      1 October 2021 and 31 March 2022 and does not need language support. Register
+      in person at the assigned school and bring evidence of your child's language
+      level. The district school supervisory authority decides. Registration is free.
+    url: https://service.berlin.de/dienstleistung/350804/
+    initiatedBy: applicant
+
+requirements:
+  - id: childcare-voucher-berlin-residence
+    description: Für den Berliner Kita-Gutschein muss ein Wohnsitz in Berlin vorliegen.
+    descriptionEn: A Berlin childcare voucher requires residence in Berlin.
+  - id: childcare-voucher-custody-consent
+    description: Die antragstellende Person ist sorgeberechtigt. Alle Sorgeberechtigten müssen zustimmen.
+    descriptionEn: The applicant must have parental responsibility. All holders of parental responsibility must agree.
+  - id: childcare-voucher-signed-application
+    description: Den unterschriebenen Antrag einreichen. Fehlt die Unterschrift einer weiteren sorgeberechtigten Person, kommt deren schriftliche Vollmacht hinzu. Bei Alleinsorge kann der Nachweis durch eine Negativbescheinigung oder einen Gerichtsbeschluss erfolgen.
+    descriptionEn: Submit the signed application. If another holder of parental responsibility does not sign, include their written authorisation. Sole parental responsibility can be evidenced by a negative certificate or a court order.
+  - id: childcare-voucher-age-from-one
+    description: Dieser Betreuungszweig gilt ab dem ersten Geburtstag.
+    descriptionEn: This childcare route starts at the child's first birthday.
+  - id: childcare-voucher-standard-hours
+    description: Die Betreuung im Erstantrag ohne Bedarfsprüfung umfasst höchstens sieben Stunden täglich.
+    descriptionEn: The initial application without a needs assessment covers up to seven hours of care a day.
+  - id: childcare-voucher-infant-age
+    description: Das Kind ist mindestens acht Wochen alt und soll im ersten Lebensjahr betreut werden.
+    descriptionEn: The child is at least eight weeks old and needs care before their first birthday.
+  - id: childcare-voucher-higher-hours
+    description: Bei diesem Erstantrag wird Betreuung von mehr als sieben Stunden täglich benötigt.
+    descriptionEn: This first application is for more than seven hours of care per day.
+  - id: childcare-voucher-care-need
+    description: Das Jugendamt prüft den Betreuungsbedarf vor dem ersten Geburtstag oder bei mehr als sieben Stunden täglich. Je nach Grund sind die passenden Nachweise beizufügen, bei beiden betreuenden Eltern etwa Arbeitszeitnachweise beider Eltern. Familiäre, soziale oder pädagogische Gründe werden im Einzelfall geprüft.
+    descriptionEn: The youth welfare office assesses need before age one or for more than seven hours of daily care. Include evidence relevant to your reason, such as working times for both parents if both care for the child. Family, social or educational grounds are considered individually.
+    assessmentOnly: true
+  - id: childcare-voucher-sole-custody-proof
+    description: Wird bei Alleinsorge ein Beleg verlangt, kommen eine schriftliche Erklärung oder die genannten amtlichen Nachweise in Betracht.
+    descriptionEn: If evidence of sole parental responsibility is requested, provide a written declaration or one of the official forms of proof listed.
+  - id: childcare-voucher-first-application-timing
+    description: Der Erstantrag ist frühestens neun und möglichst spätestens zwei Monate vor dem gewünschten Beginn einzureichen.
+    descriptionEn: Apply no earlier than nine months and ideally at least two months before the requested start.
+    assessmentOnly: true
+  - id: childcare-voucher-foster-care
+    description: Für ein Pflegekind ist eine Kopie des Pflegevertrags beizufügen.
+    descriptionEn: For a foster child, include a copy of the foster care contract.
+  - id: childcare-voucher-disclosure-block
+    description: Nur bei Auskunftssperre ist eine Meldebescheinigung beizufügen.
+    descriptionEn: Include a registration certificate only if disclosure is blocked.
+  - id: childcare-voucher-existing
+    description: Für die Erweiterung liegt bereits ein Kita-Gutschein vor.
+    descriptionEn: Increasing the funded hours requires an existing childcare voucher.
+  - id: childcare-voucher-changed-hours
+    description: Für die Erweiterung ist ein veränderter Bedarf an längerer Betreuung anzugeben.
+    descriptionEn: For an increase, specify the changed need for longer care.
+  - id: childcare-voucher-current-month-consent
+    description: Für eine Erhöhung der Kita-Stunden im laufenden Monat ist das Einverständnis der Kita erforderlich.
+    descriptionEn: Increasing hours at a daycare centre in the current month requires the centre's consent.
+  - id: welcome-childcare-voucher-eligibility
+    description: Das Kind wird drei Jahre alt und hat bis dahin noch keine Kindertagesbetreuung besucht.
+    descriptionEn: The child turns three and has not yet attended daycare or childminding.
+  - id: welcome-childcare-voucher-registration
+    description: Für die automatische Ausgabe wohnen Kind und Eltern in der Regel in Berlin und sind dort gemeldet.
+    descriptionEn: For automatic issue, the child and parents generally live and are registered in Berlin.
+    assessmentOnly: true
+  - id: childcare-contract-valid-voucher
+    description: Beim Vertragsabschluss wird ein gültiger Kita- oder Willkommensgutschein für das Kind eingelöst. Er kann nur nach Maßgabe der bewilligten Stunden genutzt werden.
+    descriptionEn: Redeem the child's valid childcare or welcome voucher when signing. It covers the approved care hours.
+  - id: childcare-center-vacancy
+    description: Für den Vertrag muss die öffentlich finanzierte Kita einen freien Platz haben.
+    descriptionEn: The publicly funded daycare centre must have a vacancy to offer a contract.
+  - id: childminding-vacancy
+    description: Für den Vertrag muss ein freier Platz in der Kindertagespflege vorhanden sein.
+    descriptionEn: A childminding place must be available to sign a contract.
+  - id: childcare-center-health-at-start
+    description: Vor Beginn in der Kita sind die ärztliche Unbedenklichkeitsbescheinigung und der Nachweis der Impfberatung vorzulegen. Der altersabhängige Masernschutz ist ab einem Jahr nachzuweisen.
+    descriptionEn: Before starting at the centre, provide a medical clearance certificate and proof of vaccination counselling. Proof of age-appropriate measles protection is required from age one.
+    assessmentOnly: true
+  - id: childcare-cost-notice-contract
+    description: Der Betreuungsvertrag ist die Grundlage dafür, dass das Jugendamt die Finanzierung und den Verpflegungsanteil festsetzt.
+    descriptionEn: The signed care contract is the basis for the youth welfare office to confirm funding and set the lunch contribution.
+  - id: education-pass-current-basic-income
+    description: Für diesen Weg liegt laufender SGB-II-Bezug vor. Der Bewilligungsbescheid belegt den Bezug im Fall.
+    descriptionEn: This route requires ongoing SGB II benefits. The award notice records receipt in the case.
+  - id: education-pass-current-housing-benefit
+    description: Für den Wohngeldzweig muss Wohngeld bewilligt sein.
+    descriptionEn: The housing benefit route requires a housing benefit award.
+  - id: education-pass-current-child-supplement
+    description: Für den Kinderzuschlagszweig wird Kinderzuschlag nach § 6a BKGG bezogen.
+    descriptionEn: The child supplement route requires receipt of child supplement under section 6a BKGG.
+  - id: education-pass-current-social-assistance
+    description: Die leistungsberechtigte Person erhält laufende Sozialhilfe nach SGB XII.
+    descriptionEn: The beneficiary receives ongoing social assistance under SGB XII.
+  - id: education-pass-current-asylum-benefits
+    description: Die leistungsberechtigte Person erhält laufende Asylbewerberleistungen.
+    descriptionEn: The beneficiary receives ongoing asylum seeker benefits.
+  - id: education-pass-direct-financial-need
+    description: Das Jobcenter prüft bei geringem Einkommen, ob der konkrete Bildungsbedarf bei der Anrechnung von Einkommen und Vermögen ungedeckt bleibt.
+    descriptionEn: The Jobcenter assesses whether low income and available assets leave the specific educational need uncovered.
+    assessmentOnly: true
+  - id: education-pass-child-benefit-entitlement
+    description: Für das Kind muss ein Kindergeldanspruch oder ein gleichgestellter Anspruch nach § 4 BKGG bestehen. Für Kindergeld kommen Bescheid oder aktuelle Zahlbelege infrage.
+    descriptionEn: There must be entitlement to child benefit or an equivalent benefit under section 4 BKGG. An award notice or current proof of payment can evidence child benefit.
+  - id: education-pass-housing-household
+    description: Die Wohngeldstelle prüft, ob die antragstellende Person und das Kind zu berücksichtigende Haushaltsmitglieder sind. Das Kind kann auch allein berücksichtigt sein, wenn die berechtigte Person SGB II oder SGB XII bezieht.
+    descriptionEn: The housing allowance office checks if the applicant and child count as household members. The child can count alone if the claimant receives SGB II or SGB XII benefits.
+    assessmentOnly: true
+  - id: education-pass-child-supplement-household
+    description: Im Kinderzuschlagszweig muss das Kind mit der berechtigten Person in einem Haushalt leben.
+    descriptionEn: For the child supplement route, the child must live in the claimant's household.
+  - id: education-pass-age-and-pay
+    description: Für die hier erfassten Bildungsleistungen nach SGB II und § 6b BKGG ist die Person unter 25 und erhält keine Ausbildungsvergütung.
+    descriptionEn: For the educational benefits covered here under SGB II and section 6b BKGG, the person is under 25 and receives no apprenticeship pay.
+  - id: education-pass-attendance-evidence
+    description: Den Besuch einer allgemein- oder berufsbildenden Schule, einer Kita oder Kindertagespflege nachweisen. Bei erstmaliger Aufnahme zum 1. August können bei fehlendem Schulbesuchsnachweis Aufnahmeschreiben oder Zuweisung dienen. Im Folgeantrag dann Schülerausweis I oder Schulbescheinigung vorlegen.
+    descriptionEn: Provide evidence of attendance at a general or vocational school, daycare or childminding. For a first school admission on 1 August, use an admission or assignment letter if standard evidence is unavailable. Use a student ID I or an attendance certificate on renewal.
+  - id: education-pass-separate-application
+    description: Bei Wohngeld oder Kinderzuschlag den gesonderten BuT-Antrag online oder schriftlich einreichen. Der Antrag kann bei diesem Schritt gestellt werden.
+    descriptionEn: With housing benefit or child supplement, submit a separate BuT application online or in writing. This is part of this step.
+    assessmentOnly: true
+  - id: education-benefit-valid-pass
+    description: Der gültige berlinpass-BuT der Person weist ihre Leistungsberechtigung am Ort der Inanspruchnahme nach.
+    descriptionEn: The person's valid berlinpass-BuT confirms eligibility where they use the benefit.
+  - id: learning-support-school-attendance
+    description: Für Lernförderung muss die Person eine allgemein- oder berufsbildende Schule besuchen.
+    descriptionEn: Learning support is for pupils at a general or vocational school.
+  - id: learning-support-current-benefit-route
+    description: In diesem Weg ist die zuständige Stelle das Jobcenter, das Sozialamt oder die AsylbLG-Leistungsstelle.
+    descriptionEn: This route is for people whose benefits office is the Jobcenter, social welfare office or asylum benefits office.
+  - id: learning-support-bkgg-route
+    description: Dieser Weg gilt für den Rechtskreis Wohngeld oder Kinderzuschlag (§ 6b BKGG).
+    descriptionEn: This route is for the housing benefit or child supplement category (section 6b BKGG).
+  - id: learning-support-separate-attendance-submission
+    description: Im SGB II, SGB XII oder AsylbLG gilt die Vorlage eines Schülerausweises I oder einer Schulbescheinigung bei der Leistungsstelle als gesonderter Lernförderantrag.
+    descriptionEn: Under SGB II, SGB XII or AsylbLG, submitting a student ID I or attendance certificate to the benefits office counts as the separate learning support application.
+  - id: learning-support-essential-goals
+    description: Die Schule prüft, ob Lernförderung für wesentliche Lernziele geeignet und zusätzlich nötig ist und ob die schulischen Möglichkeiten ausgeschöpft sind. Sie prüft dabei auch Fehlzeiten und die Teilnahme an geeigneter schulischer Förderung.
+    descriptionEn: The school assesses whether additional learning support is suitable and needed for essential learning goals, and whether school support has been exhausted. It also considers absences and participation in suitable school support.
+    assessmentOnly: true
+  - id: learning-support-confirmed-need
+    description: Die Schule bestätigt den konkreten Lernförderbedarf und die Förderziele auf dem ausgefüllten Zusatzbogen Schul 401.
+    descriptionEn: The school confirms the specific need for learning support and the goals to target on the completed Schul 401 form.
+  - id: school-lunch-year-seven
+    description: Der hier erfasste BuT-Regelweg für Schulmittagessen gilt ab Jahrgangsstufe 7.
+    descriptionEn: This standard BuT school lunch route applies from year 7.
+  - id: school-lunch-shared-meal
+    description: Die Mittagsverpflegung erfolgt gemeinschaftlich mit warmen Speisen in schulischer Verantwortung.
+    descriptionEn: The pupil takes part in shared hot lunches provided under school responsibility.
+  - id: childcare-center-lunch-participation
+    description: Das Kind nimmt an der gemeinschaftlichen Mittagsverpflegung der Kita teil.
+    descriptionEn: The child takes part in the daycare centre's shared lunches.
+  - id: childminding-lunch-participation
+    description: Das Kind nimmt an der gemeinschaftlichen Mittagsverpflegung in der Kindertagespflege teil.
+    descriptionEn: The child takes part in shared lunches in childminding care.
+  - id: school-day-outing-participation
+    description: Das Kind oder die junge Person nimmt an einem eintägigen Schulausflug teil.
+    descriptionEn: The child or young person is taking part in a one-day school outing.
+  - id: childcare-center-day-outing-participation
+    description: Das Kind nimmt an einem eintägigen Ausflug seiner Kita teil.
+    descriptionEn: The child is taking part in a one-day outing organised by their daycare centre.
+  - id: childminding-day-outing-participation
+    description: Es geht um einen eintägigen Ausflug der Kindertagespflege mit erstattungsfähigen Kosten.
+    descriptionEn: This is a one-day childminding outing with eligible costs.
+  - id: childminding-attendance-evidence
+    description: Bei der Leistungsstelle den Besuch der Kindertagespflege durch Betreuungsvertrag oder Kostenbescheid nachweisen, soweit der Nachweis dort noch nicht vorliegt.
+    descriptionEn: Provide the benefits office with the childminding contract or cost notice as proof of attendance if it does not already hold this evidence.
+  - id: childminding-day-outing-reimbursement-evidence
+    description: Zusammen den von der Tagespflegeperson bestätigten Ausflugsnachweis und einen Nachweis der schon geleisteten Zahlung einreichen.
+    descriptionEn: Submit the childminder's confirmation of the outing together with proof of payment already made.
+  - id: childminding-day-outing-confirmed-evidence
+    description: Bei der Wohngeldstelle den ausgefüllten und von der Kindertagespflege bestätigten Nachweis einreichen.
+    descriptionEn: Submit the completed outing confirmation signed by the childminder to the housing allowance office.
+  - id: childminding-day-outing-bkgg-household
+    description: Die Wohngeldstelle prüft im Wohngeldzweig, wer als Haushaltsmitglied zählt, und im Kinderzuschlagszweig, ob das Kind mit der berechtigten Person zusammenlebt.
+    descriptionEn: The housing allowance office checks eligible household membership for housing benefit and confirms that the child lives with the claimant for child supplement.
+    assessmentOnly: true
+  - id: primary-school-compulsory-age
+    description: Das Kind wird im betreffenden Schuljahr schulpflichtig. Für 2027/2028 betrifft das Geburten vom 1. Oktober 2020 bis 30. September 2021.
+    descriptionEn: The child reaches compulsory school age for the relevant school year. For 2027/2028, this covers births from 1 October 2020 to 30 September 2021.
+  - id: primary-school-enrollment-in-person
+    description: Persönlich an der zuständigen Schule im Einzugsbereich anmelden. Dort wird der Anmeldebogen erstellt und unterschrieben.
+    descriptionEn: Register in person at the assigned catchment school. The form is prepared and signed at the school.
+  - id: primary-school-enrollment-dates
+    description: Die Anmeldung erfolgt im veröffentlichten Anmeldezeitraum. Für 2027/2028 nennt Service Berlin den 5. bis 16. Oktober 2026.
+    descriptionEn: Register during the published application period. Service Berlin lists 5–16 October 2026 for 2027/2028.
+    assessmentOnly: true
+  - id: primary-school-parent-identity
+    description: Die anmeldende Person bringt ihren Personalausweis oder einen Reisepass mit aktueller Meldebescheinigung mit.
+    descriptionEn: The person registering the child brings their national ID card or their passport together with a current registration certificate.
+  - id: primary-school-child-birth-certificate
+    description: Die Geburtsurkunde des anzumeldenden Kindes mitbringen.
+    descriptionEn: Bring the birth certificate of the child being registered.
+  - id: primary-school-early-age
+    description: Für eine vorzeitige Einschulung liegt das Geburtsdatum im veröffentlichten jüngeren Jahrgang. Für 2027/2028 gilt der 1. Oktober 2021 bis 31. März 2022.
+    descriptionEn: For early entry, the child must be in the published younger age group. For 2027/2028 this covers births from 1 October 2021 to 31 March 2022.
+  - id: primary-school-early-language
+    description: Eine vorzeitige Einschulung setzt fehlenden Sprachförderbedarf voraus. Den Sprachstand etwa mit QuaSta oder der Einschätzung nach BeoKiz belegen.
+    descriptionEn: Early entry requires that the child does not need language support. Bring a language assessment such as QuaSta or the BeoKiz assessment.
+  - id: primary-school-early-language-assessment
+    description: Die Schulaufsicht entscheidet über die vorzeitige Aufnahme. Voraussetzung ist, dass kein Sprachförderbedarf vorliegt.
+    descriptionEn: The district school supervisory authority decides on early admission. The child must not need language support.
+    assessmentOnly: true
+
+evidence_lists:
+  - id: childcare-signed-application-evidence
+    description: Der ausgefüllte und von allen Sorgeberechtigten unterschriebene Antrag.
+  - id: childcare-application-with-authorisation
+    description: Antrag mit den vorhandenen Unterschriften und schriftlicher Vollmacht der weiteren sorgeberechtigten Person.
+  - id: childcare-sole-custody-declaration-evidence
+    description: Schriftliche Erklärung über das alleinige Sorgerecht.
+  - id: childcare-sole-custody-certificate-evidence
+    description: Negativbescheinigung zum Sorgerecht.
+  - id: childcare-sole-custody-order-evidence
+    description: Gerichtlicher Beschluss zum alleinigen Sorgerecht.
+  - id: childcare-care-need-employment-evidence
+    description: Aktuelle Arbeitgebernachweise über Erwerbstätigkeit oder Arbeitsaufnahme und konkrete Arbeitszeiten, bei Betreuung durch beide Eltern für beide.
+  - id: childcare-care-need-training-evidence
+    description: Ausbildungs-, Schulungs- oder Studienbescheid.
+  - id: childcare-care-need-internship-evidence
+    description: Praktikumsvertrag.
+  - id: childcare-care-need-self-employment-evidence
+    description: Nachweis der selbstständigen Tätigkeit, etwa durch Finanzamt, Gewerbeanmeldung oder Künstlersozialkasse.
+  - id: childcare-existing-voucher-evidence
+    description: Bereits vorliegender Kita-Gutschein für den Erweiterungsantrag.
+  - id: childcare-foster-care-contract-evidence
+    description: Kopie des Pflegevertrags für ein Pflegekind.
+  - id: childcare-registration-certificate-evidence
+    description: Meldebescheinigung bei einer Auskunftssperre.
+  - id: childcare-center-hour-change-consent-evidence
+    description: Einverständniserklärung der Kita für eine Änderung im laufenden Monat.
+  - id: childcare-redemption-voucher-evidence
+    description: Gültiger Kita-Gutschein.
+  - id: childcare-redemption-welcome-voucher-evidence
+    description: Gültiger Willkommensgutschein.
+  - id: education-childcare-contract-evidence
+    description: Betreuungsvertrag für Kita oder Kindertagespflege.
+  - id: education-childcare-attendance-evidence
+    description: Kita-Bescheinigung über den Besuch der Einrichtung.
+  - id: education-childcare-cost-notice-evidence
+    description: Kostenbescheid für die Betreuung des Kindes.
+  - id: education-school-admission-evidence
+    description: Aufnahmeschreiben für die erstmalige Aufnahme zum 1. August, wenn noch kein üblicher Schulnachweis vorliegt.
+  - id: education-school-assignment-evidence
+    description: Zuweisungsschreiben für die erstmalige Aufnahme zum 1. August, wenn noch kein üblicher Schulnachweis vorliegt.
+  - id: education-benefit-pass-evidence
+    description: Gültiger berlinpass-BuT für die leistungsberechtigte Person.
+  - id: education-social-assistance-notice-evidence
+    description: Aktueller SGB-XII-Bescheid als Nachweis des laufenden Sozialhilfebezugs.
+  - id: education-asylum-benefits-notice-evidence
+    description: Aktueller Bewilligungsbescheid als Nachweis des laufenden AsylbLG-Bezugs.
+  - id: school-learning-support-form-evidence
+    description: Ausgefüllter Zusatzbogen Schul 401 mit von der Schule bestätigtem Lernförderbedarf.
+  - id: childminding-day-outing-confirmed-evidence-list
+    description: Ausgefüllter und von der Kindertagespflege bestätigter Nachweis für den konkreten Ausflug.
+  - id: childminding-day-outing-paid-evidence
+    description: Bestätigung der Kindertagespflege und Nachweis der durch die berechtigte Person geleisteten Vorauszahlung.
+  - id: primary-school-parent-identity-card-evidence
+    description: Personalausweis der anmeldenden Person.
+  - id: primary-school-parent-passport-evidence
+    description: Reisepass der anmeldenden Person zusammen mit ihrer aktuellen Meldebescheinigung.
+  - id: primary-school-child-birth-evidence
+    description: Geburtsurkunde des anzumeldenden Kindes.
+  - id: primary-school-language-level-evidence
+    description: Sprachstandsnachweis des Kindes, etwa QuaSta oder BeoKiz.
+
+document_types:
+  - id: childcare-voucher
+    name: Kita-Gutschein
+    nameEn: Childcare voucher
+    description: Gutschein des Jugendamts mit bewilligtem Umfang öffentlich finanzierter Betreuung.
+  - id: welcome-childcare-voucher
+    name: Willkommensgutschein für die Kindertagesbetreuung
+    nameEn: Welcome childcare voucher
+    description: Automatisch ausgegebener Gutschein im Kita-Chancenjahr, der wie ein Kita-Gutschein eingelöst wird.
+  - id: childcare-voucher-application
+    name: Unterschriebener Antrag auf einen Kita-Gutschein
+    nameEn: Signed childcare voucher application
+    description: Antrag auf Ausstellung oder Erweiterung mit den erforderlichen Angaben und Unterschriften.
+  - id: childcare-custody-authorisation
+    name: Vollmacht der weiteren sorgeberechtigten Person
+    nameEn: Written authorisation from the other holder of parental responsibility
+    description: Schriftliche Vollmacht der sorgeberechtigten Person, die den Kita-Gutschein-Antrag nicht selbst unterschreibt.
+  - id: sole-custody-declaration
+    name: Erklärung über das alleinige Sorgerecht
+    nameEn: Declaration of sole parental responsibility
+    description: Schriftliche Erklärung zur Alleinsorge für den Kita-Gutschein-Antrag.
+  - id: sole-custody-negative-certificate
+    name: Negativbescheinigung zum Sorgerecht
+    nameEn: Negative custody certificate
+    description: Amtlicher Nachweis zum alleinigen Sorgerecht.
+  - id: sole-custody-court-order
+    name: Gerichtsbeschluss zum Sorgerecht
+    nameEn: Court order on parental responsibility
+    description: Gerichtliche Entscheidung, die das alleinige Sorgerecht nachweist.
+  - id: childcare-employer-working-hours-proof
+    name: Arbeitgebernachweise mit konkreten Arbeitszeiten
+    nameEn: Employer evidence of specific working hours
+    description: Aktuelle Bestätigung zur Tätigkeit oder Arbeitsaufnahme mit Arbeitszeiten, gegebenenfalls von beiden betreuenden Eltern.
+  - id: childcare-training-enrollment-notice
+    name: Ausbildungs-, Schulungs- oder Studienbescheid
+    nameEn: Notice of enrolment in training, a course or higher education
+    description: Alternativer Nachweis zur Begründung des Kita-Betreuungsbedarfs.
+  - id: internship-contract
+    name: Praktikumsvertrag
+    nameEn: Internship agreement
+    description: Vertrag zum Praktikum als möglicher Nachweis des Betreuungsbedarfs.
+  - id: childcare-self-employment-proof
+    name: Nachweis der selbstständigen Tätigkeit
+    nameEn: Proof of self-employment
+    description: Zum Beispiel Bescheinigung des Finanzamts, Gewerbeanmeldung oder Beitragsbescheid der Künstlersozialkasse.
+  - id: foster-care-contract
+    name: Pflegevertrag für das Kind
+    nameEn: Foster care contract for the child
+    description: Vertrag für das Pflegeverhältnis eines Kindes.
+  - id: childcare-center-hour-change-consent
+    name: Einverständniserklärung der Kita zur Erhöhung der Betreuungszeit
+    nameEn: Daycare centre consent to increased care hours
+    description: Zustimmung zur Erhöhung der Stunden noch im laufenden Monat.
+  - id: childcare-contract
+    name: Betreuungsvertrag für Kita oder Kindertagespflege
+    nameEn: Daycare or childminding contract
+    description: Von den Sorgeberechtigten und dem Kita-Träger oder bei Kindertagespflege dem Jugendamt geschlossener Vertrag.
+  - id: childcare-attendance-certificate
+    name: Bescheinigung über den Kita-Besuch
+    nameEn: Daycare attendance certificate
+    description: Bescheinigung der Kita über den Besuch der Einrichtung als möglicher Nachweis für den berlinpass-BuT.
+  - id: childcare-cost-notice
+    name: Kostenbeteiligungsbescheid für die Kindertagesbetreuung
+    nameEn: Childcare cost contribution notice
+    description: Bescheid des Jugendamts, in dem der Verpflegungsanteil festgesetzt wird.
+  - id: school-admission-letter
+    name: Aufnahmeschreiben der Schule
+    nameEn: School admission letter
+    description: Bestätigung der aufnehmenden Schule über die erstmalige Aufnahme.
+  - id: berlinpass-education-benefits
+    name: berlinpass-BuT
+    nameEn: berlinpass-BuT education and participation pass
+    description: Befristeter personenbezogener Nachweis der BuT-Leistungsberechtigung, der für den konkreten Zeitraum gültig sein muss.
+  - id: school-learning-support-form
+    name: Bestätigter Zusatzbogen zur Lernförderung (Schul 401)
+    nameEn: School-certified learning support form (Schul 401)
+    description: Ausgefüllter Zusatzbogen mit der schulischen Feststellung des Bedarfs und der zu fördernden Kompetenzen.
+  - id: childminding-day-outing-record
+    name: Bestätigung eines eintägigen Kindertagespflegeausflugs
+    nameEn: Confirmation of a one-day childminding outing
+    description: Von der Tagespflegeperson bestätigter Nachweis mit Datum, Ausflugsziel und erstattungsfähigen Kosten.
+  - id: childminding-day-outing-payment-proof
+    name: Nachweis der Vorauszahlung für den Kindertagespflegeausflug
+    nameEn: Proof of advance payment for the childminding outing
+    description: Beleg der bereits von der berechtigten Person geleisteten Zahlung für den konkreten Ausflug.
+  - id: national-identity-card
+    name: Personalausweis
+    nameEn: National identity card
+    description: Amtlicher Personalausweis für Verfahren, die zwischen Personalausweis und Reisepass unterscheiden.
+  - id: current-registration-certificate
+    name: Aktuelle Meldebescheinigung
+    nameEn: Current certificate of residence registration
+    description: Aktueller Nachweis aus dem Melderegister, der auf Antrag erhältlich ist.
+  - id: school-entry-language-level-report
+    name: Sprachstandsnachweis zur vorzeitigen Einschulung
+    nameEn: Language assessment for early school entry
+    description: Nachweis des Sprachstands, beispielsweise QuaSta-Bogen oder Einschätzung aus dem BeoKiz-Verfahren.
+
+conditions:
+  - id: childcare-berlin-residence
+    question: Wohnen Sie mit dem Kind in Berlin?
+    questionEn: Do you and the child live in Berlin?
+  - id: childcare-all-guardians-consent
+    question: Sind Sie sorgeberechtigt und stimmen alle weiteren Sorgeberechtigten dem Antrag zu?
+    questionEn: Do you hold parental responsibility and do all other holders agree to the application?
+  - id: childcare-no-sole-custody-proof-required
+    question: Können Sie den Antrag ohne einen zusätzlichen Nachweis der Alleinsorge stellen, etwa weil alle Sorgeberechtigten unterschreiben?
+    questionEn: Can you file without further evidence of sole parental responsibility, for example because all holders sign?
+  - id: childcare-starts-at-one-or-later
+    question: Hat das Kind für die gewünschte Betreuung das erste Lebensjahr vollendet?
+    questionEn: Has the child reached their first birthday for the intended period of care?
+  - id: childcare-up-to-seven-hours
+    question: Brauchen Sie täglich höchstens sieben Stunden Betreuung?
+    questionEn: Do you need up to seven hours of childcare per day?
+  - id: childcare-infant-age-range
+    question: Ist das Kind mindestens acht Wochen alt und soll es vor seinem ersten Geburtstag betreut werden?
+    questionEn: Is the child at least eight weeks old, and do they need childcare before their first birthday?
+  - id: childcare-more-than-seven-hours
+    question: Brauchen Sie täglich mehr als sieben Stunden Betreuung?
+    questionEn: Do you need more than seven hours of childcare per day?
+  - id: childcare-need-for-assessment
+    question: Können Sie berufliche, familiäre, soziale oder pädagogische Gründe für den Betreuungsbedarf belegen?
+    questionEn: Can you explain and evidence your need for care based on work, family, social or educational reasons?
+  - id: childcare-voucher-timely-first-application
+    question: Stellen Sie den Erstantrag zwischen neun und zwei Monaten vor dem gewünschten Betreuungsbeginn?
+    questionEn: Are you making the first application between nine and two months before the intended start of care?
+  - id: childcare-not-foster-child
+    question: Stellen Sie den Antrag für ein Kind, das kein Pflegekind ist?
+    questionEn: Are you applying for a child who is not in foster care?
+  - id: childcare-no-disclosure-block
+    question: Kann das Jugendamt Ihre Meldedaten ohne Auskunftssperre abrufen?
+    questionEn: Can the youth welfare office access your registration details without a disclosure block?
+  - id: childcare-increased-hours-needed
+    question: Hat sich Ihr Bedarf geändert, sodass Sie mehr Betreuungsstunden brauchen als bewilligt?
+    questionEn: Has your need changed so that you need more childcare hours than were approved?
+  - id: childcare-no-current-month-center-increase
+    question: Geht es um eine Änderung ab einem späteren Monat oder um Kindertagespflege?
+    questionEn: Does the increase start in a later month, or is it for childminding care?
+  - id: childcare-no-care-by-third-birthday
+    question: Wird das Kind drei Jahre alt, ohne zuvor in einer Kita oder Tagespflege gewesen zu sein?
+    questionEn: Is the child turning three without having attended daycare or childminding?
+  - id: childcare-family-registered-in-berlin
+    question: Leben Sie und das Kind in Berlin und sind Sie dort gemeldet?
+    questionEn: Do you and the child live in Berlin and are you registered there?
+  - id: childcare-center-open-place
+    question: Hat eine öffentlich finanzierte Kita einen freien Platz für Ihr Kind?
+    questionEn: Does a publicly funded daycare centre have a place for your child?
+  - id: childminding-open-place
+    question: Hat eine Kindertagespflegeperson einen freien Platz für Ihr Kind?
+    questionEn: Does a childminder have a place for your child?
+  - id: childcare-center-health-records-ready
+    question: Können Sie vor dem Kita-Start Unbedenklichkeit und Impfberatung ärztlich nachweisen und ab einem Jahr den erforderlichen Masernschutz belegen?
+    questionEn: Can you provide medical clearance and evidence of vaccination counselling before care starts, and the required measles evidence from age one?
+  - id: education-equivalent-child-benefit
+    question: Besteht für das Kind ein Anspruch auf eine dem Kindergeld gleichgestellte Leistung nach § 4 BKGG?
+    questionEn: Is the child covered by entitlement to a benefit equivalent to child benefit under section 4 BKGG?
+  - id: education-housing-household-eligible
+    question: Sind Sie und das Kind beim Wohngeld berücksichtigt, oder ist nur das Kind berücksichtigt und Sie beziehen SGB II oder SGB XII?
+    questionEn: Are you and the child counted for housing benefit, or is only the child counted while you receive SGB II or SGB XII benefits?
+  - id: education-person-age-and-pay
+    question: Ist die Person unter 25 und erhält sie keine Ausbildungsvergütung?
+    questionEn: Is the person under 25 and receiving no apprenticeship pay?
+  - id: education-direct-need-unaffordable
+    question: Reichen Ihr Einkommen und Ihr Vermögen nach Ihrer Einschätzung für den konkreten Bildungsbedarf nicht aus?
+    questionEn: Do you think your income and assets are insufficient to cover the specific educational need?
+  - id: education-separate-application-submitted
+    question: Haben Sie den gesonderten BuT-Antrag bei der Wohngeldstelle eingereicht?
+    questionEn: Have you submitted the separate BuT application to the housing allowance office?
+  - id: learning-support-attends-berlin-school
+    question: Besucht die Person eine allgemein- oder berufsbildende Schule in Berlin?
+    questionEn: Does the person attend a general or vocational school in Berlin?
+  - id: learning-support-pass-b1-or-l
+    question: Läuft die BuT-Prüfung über Jobcenter, Sozialamt oder AsylbLG-Leistungsstelle (B1 oder L auf einem vorhandenen berlinpass-BuT)?
+    questionEn: Is BuT handled by the Jobcenter, social welfare office or asylum benefits office (B1 or L on an existing berlinpass-BuT)?
+  - id: learning-support-pass-b2
+    question: Geht es um Wohngeld oder Kinderzuschlag (B2 auf dem berlinpass-BuT)?
+    questionEn: Is this the housing benefit or child supplement route (B2 on the berlinpass-BuT)?
+  - id: learning-support-school-assesses-need
+    question: Braucht die Person für wesentliche Lernziele mehr Unterstützung, als die vorhandene schulische Förderung leisten kann?
+    questionEn: Does the person need more support for essential learning goals than their school can provide through its existing support?
+  - id: school-lunch-year-seven-or-above
+    question: Besucht die Person die siebte oder eine höhere Jahrgangsstufe?
+    questionEn: Is the person in year 7 or above?
+  - id: school-lunch-shared-hot-meal
+    question: Nimmt die Person am gemeinsamen warmen Mittagessen teil, das ihre Schule organisiert?
+    questionEn: Does the person take part in shared hot lunches organised by their school?
+  - id: childcare-center-shared-lunch
+    question: Nimmt das Kind am gemeinsamen Mittagessen seiner Kita teil?
+    questionEn: Does the child take part in their daycare centre's shared lunches?
+  - id: childminding-shared-lunch
+    question: Nimmt das Kind am gemeinsamen Mittagessen in der Kindertagespflege teil?
+    questionEn: Does the child take part in shared lunches in childminding care?
+  - id: school-one-day-outing
+    question: Nimmt die Person an einem eintägigen Ausflug ihrer Schule teil?
+    questionEn: Is the person taking part in a one-day outing with their school?
+  - id: childcare-center-one-day-outing
+    question: Nimmt das Kind an einem eintägigen Ausflug seiner Kita teil?
+    questionEn: Is the child taking part in a one-day outing with their daycare centre?
+  - id: childminding-one-day-outing
+    question: Geht es um einen eintägigen Ausflug der Kindertagespflege Ihres Kindes?
+    questionEn: Is this a one-day outing organised by your child's childminder?
+  - id: education-bkgg-child-household
+    question: Sind die Haushaltsvoraussetzungen für Wohngeld oder Kinderzuschlag im Fall des Kindes geklärt?
+    questionEn: Have the household conditions for housing benefit or child supplement been established for the child?
+  - id: child-reaches-compulsory-school-age
+    question: Wird das Kind im gewünschten Einschulungsjahr schulpflichtig?
+    questionEn: Will the child reach compulsory school age for the intended school year?
+  - id: primary-school-attend-registration
+    question: Können Sie Ihr Kind persönlich an der zuständigen Schule im Einzugsbereich anmelden?
+    questionEn: Can you register your child in person at the assigned catchment school?
+  - id: primary-school-current-registration-period
+    question: Können Sie das Kind im veröffentlichten Anmeldezeitraum anmelden?
+    questionEn: Can you register the child during the published application period?
+  - id: child-in-early-school-age-range
+    question: Gehört das Kind zu dem jüngeren Jahrgang, für den eine vorzeitige Einschulung möglich ist?
+    questionEn: Is the child in the younger age group eligible to apply for early school entry?
+  - id: child-has-no-language-support-need
+    question: Bestätigt der Sprachstandsnachweis, dass das Kind keine Sprachförderung braucht?
+    questionEn: Does the language assessment confirm that the child does not need language support?
+
+authorities:
+  - id: district-youth-welfare-office
+    name: Bezirkliches Jugendamt
+    nameEn: District youth welfare office
+    url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+    region: Berlin
+  - id: childcare-center-provider
+    name: Kita beziehungsweise Kita-Träger des Kindes
+    nameEn: Child’s daycare centre or its provider
+    url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+    region: Berlin
+  - id: childminder
+    name: Kindertagespflegeperson des Kindes
+    nameEn: Child’s childminder
+    url: https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/
+    region: Berlin
+  - id: school-lunch-provider
+    name: Essensanbieter der Schule
+    nameEn: School meal provider
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/
+    region: Berlin
+  - id: catchment-primary-school
+    name: Öffentliche Grund- oder Gemeinschaftsschule im Einzugsbereich
+    nameEn: Assigned public primary or community school
+    url: https://service.berlin.de/dienstleistung/350804/
+    region: Berlin
+
+relationships:
+  # Leistungen, Anlaufstellen und Ausgaben
+  - {type: HANDLED_BY, from: childcare-voucher-standard, to: district-youth-welfare-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: childcare-voucher-standard, to: berlin-childcare-voucher-portal}
+  - {type: DESCRIBED_BY, from: childcare-voucher-standard, to: berlin-childcare-voucher-guidance}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-berlin-residence}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-custody-consent}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-signed-application}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-sole-custody-proof}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-foster-care}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-disclosure-block}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-age-from-one}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-standard-hours}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-standard, to: childcare-voucher-first-application-timing}
+  - {type: ISSUES, from: childcare-voucher-standard, to: childcare-voucher, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: HANDLED_BY, from: childcare-voucher-infant, to: district-youth-welfare-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: childcare-voucher-infant, to: berlin-childcare-voucher-portal}
+  - {type: DESCRIBED_BY, from: childcare-voucher-infant, to: berlin-childcare-voucher-guidance}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-berlin-residence}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-custody-consent}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-signed-application}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-sole-custody-proof}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-foster-care}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-disclosure-block}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-infant-age}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-care-need}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-infant, to: childcare-voucher-first-application-timing}
+  - {type: ISSUES, from: childcare-voucher-infant, to: childcare-voucher, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: HANDLED_BY, from: childcare-voucher-extended, to: district-youth-welfare-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: childcare-voucher-extended, to: berlin-childcare-voucher-portal}
+  - {type: DESCRIBED_BY, from: childcare-voucher-extended, to: berlin-childcare-voucher-guidance}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-berlin-residence}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-custody-consent}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-signed-application}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-sole-custody-proof}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-foster-care}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-disclosure-block}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-age-from-one}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-higher-hours}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-care-need}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-extended, to: childcare-voucher-first-application-timing}
+  - {type: ISSUES, from: childcare-voucher-extended, to: childcare-voucher, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: ACHIEVES, from: childcare-voucher-increase-hours, to: childcare-place}
+  - {type: HANDLED_BY, from: childcare-voucher-increase-hours, to: district-youth-welfare-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: childcare-voucher-increase-hours, to: berlin-childcare-voucher-portal}
+  - {type: DESCRIBED_BY, from: childcare-voucher-increase-hours, to: berlin-childcare-voucher-guidance}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-berlin-residence}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-custody-consent}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-signed-application}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-sole-custody-proof}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-foster-care}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-disclosure-block}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-existing}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-changed-hours}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-care-need}
+  - {type: HAS_REQUIREMENT, from: childcare-voucher-increase-hours, to: childcare-voucher-current-month-consent}
+  - {type: HANDLED_BY, from: welcome-childcare-voucher-issuance, to: district-youth-welfare-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: welcome-childcare-voucher-issuance, to: berlin-childcare-voucher-guidance}
+  - {type: HAS_REQUIREMENT, from: welcome-childcare-voucher-issuance, to: welcome-childcare-voucher-eligibility}
+  - {type: HAS_REQUIREMENT, from: welcome-childcare-voucher-issuance, to: welcome-childcare-voucher-registration}
+  - {type: ISSUES, from: welcome-childcare-voucher-issuance, to: welcome-childcare-voucher, properties: {sourceId: berlin-childcare-voucher-guidance}}
+  - {type: ACHIEVES, from: childcare-center-contract, to: childcare-place}
+  - {type: HANDLED_BY, from: childcare-center-contract, to: childcare-center-provider, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: childcare-center-contract, to: berlin-childcare-voucher-guidance}
+  - {type: DESCRIBED_BY, from: childcare-center-contract, to: berlin-childcare-voucher-portal}
+  - {type: HAS_REQUIREMENT, from: childcare-center-contract, to: childcare-contract-valid-voucher}
+  - {type: HAS_REQUIREMENT, from: childcare-center-contract, to: childcare-center-vacancy}
+  - {type: HAS_REQUIREMENT, from: childcare-center-contract, to: childcare-center-health-at-start}
+  - {type: ISSUES, from: childcare-center-contract, to: childcare-contract, properties: {sourceId: berlin-childcare-voucher-guidance}}
+  - {type: ACHIEVES, from: childminding-contract, to: childcare-place}
+  - {type: HANDLED_BY, from: childminding-contract, to: district-youth-welfare-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: childminding-contract, to: berlin-childcare-voucher-guidance}
+  - {type: DESCRIBED_BY, from: childminding-contract, to: berlin-childcare-voucher-portal}
+  - {type: HAS_REQUIREMENT, from: childminding-contract, to: childcare-contract-valid-voucher}
+  - {type: HAS_REQUIREMENT, from: childminding-contract, to: childminding-vacancy}
+  - {type: ISSUES, from: childminding-contract, to: childcare-contract, properties: {sourceId: berlin-childcare-voucher-guidance}}
+  - {type: HANDLED_BY, from: childcare-cost-notice-issuance, to: district-youth-welfare-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: childcare-cost-notice-issuance, to: berlin-childcare-voucher-guidance}
+  - {type: DESCRIBED_BY, from: childcare-cost-notice-issuance, to: berlin-education-rules}
+  - {type: HAS_REQUIREMENT, from: childcare-cost-notice-issuance, to: childcare-cost-notice-contract}
+  - {type: ISSUES, from: childcare-cost-notice-issuance, to: childcare-cost-notice, properties: {sourceId: berlin-childcare-voucher-guidance}}
+  - {type: HANDLED_BY, from: berlinpass-education-basic-income, to: jobcenter, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: berlinpass-education-basic-income, to: berlin-education}
+  - {type: DESCRIBED_BY, from: berlinpass-education-basic-income, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: berlinpass-education-basic-income, to: berlin-education-benefit-guidance}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-basic-income, to: education-pass-current-basic-income}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-basic-income, to: education-pass-age-and-pay}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-basic-income, to: education-pass-attendance-evidence}
+  - {type: ISSUES, from: berlinpass-education-basic-income, to: berlinpass-education-benefits, properties: {sourceId: berlin-education-rules}}
+  - {type: HANDLED_BY, from: berlinpass-education-housing-benefit, to: housing-allowance-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: berlinpass-education-housing-benefit, to: berlin-education}
+  - {type: DESCRIBED_BY, from: berlinpass-education-housing-benefit, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: berlinpass-education-housing-benefit, to: bkgg-education}
+  - {type: DESCRIBED_BY, from: berlinpass-education-housing-benefit, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: berlinpass-education-housing-benefit, to: berlin-learning-support-guidance}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-housing-benefit, to: education-pass-current-housing-benefit}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-housing-benefit, to: education-pass-housing-household}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-housing-benefit, to: education-pass-child-benefit-entitlement}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-housing-benefit, to: education-pass-age-and-pay}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-housing-benefit, to: education-pass-attendance-evidence}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-housing-benefit, to: education-pass-separate-application}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-housing-benefit, to: but-housing-identity}
+  - {type: ISSUES, from: berlinpass-education-housing-benefit, to: berlinpass-education-benefits, properties: {sourceId: berlin-education-rules}}
+  - {type: HANDLED_BY, from: berlinpass-education-child-supplement, to: housing-allowance-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: berlinpass-education-child-supplement, to: berlin-education}
+  - {type: DESCRIBED_BY, from: berlinpass-education-child-supplement, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: berlinpass-education-child-supplement, to: bkgg-education}
+  - {type: DESCRIBED_BY, from: berlinpass-education-child-supplement, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: berlinpass-education-child-supplement, to: berlin-learning-support-guidance}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-child-supplement, to: education-pass-current-child-supplement}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-child-supplement, to: education-pass-child-supplement-household}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-child-supplement, to: education-pass-child-benefit-entitlement}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-child-supplement, to: education-pass-age-and-pay}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-child-supplement, to: education-pass-attendance-evidence}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-child-supplement, to: education-pass-separate-application}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-child-supplement, to: but-housing-identity}
+  - {type: ISSUES, from: berlinpass-education-child-supplement, to: berlinpass-education-benefits, properties: {sourceId: berlin-education-rules}}
+  - {type: HANDLED_BY, from: berlinpass-education-social-assistance, to: district-social-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: berlinpass-education-social-assistance, to: berlin-education}
+  - {type: DESCRIBED_BY, from: berlinpass-education-social-assistance, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: berlinpass-education-social-assistance, to: berlin-education-benefit-guidance}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-social-assistance, to: education-pass-current-social-assistance}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-social-assistance, to: education-pass-attendance-evidence}
+  - {type: ISSUES, from: berlinpass-education-social-assistance, to: berlinpass-education-benefits, properties: {sourceId: berlin-education-rules}}
+  - {type: HANDLED_BY, from: berlinpass-education-asylum-benefits, to: berlin-refugee-affairs-office, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: berlinpass-education-asylum-benefits, to: district-social-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: berlinpass-education-asylum-benefits, to: berlin-education}
+  - {type: DESCRIBED_BY, from: berlinpass-education-asylum-benefits, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: berlinpass-education-asylum-benefits, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: berlinpass-education-asylum-benefits, to: berlin-learning-support-guidance}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-asylum-benefits, to: education-pass-current-asylum-benefits}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-asylum-benefits, to: education-pass-attendance-evidence}
+  - {type: ISSUES, from: berlinpass-education-asylum-benefits, to: berlinpass-education-benefits, properties: {sourceId: berlin-education-rules}}
+  - {type: HANDLED_BY, from: berlinpass-education-direct-jobcenter, to: jobcenter, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: berlinpass-education-direct-jobcenter, to: berlin-education}
+  - {type: DESCRIBED_BY, from: berlinpass-education-direct-jobcenter, to: berlin-education-rules}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-direct-jobcenter, to: but-direct-no-current-benefits}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-direct-jobcenter, to: education-pass-direct-financial-need}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-direct-jobcenter, to: education-pass-age-and-pay}
+  - {type: HAS_REQUIREMENT, from: berlinpass-education-direct-jobcenter, to: education-pass-attendance-evidence}
+  - {type: ISSUES, from: berlinpass-education-direct-jobcenter, to: berlinpass-education-benefits, properties: {sourceId: berlin-education-rules}}
+  - {type: HANDLED_BY, from: learning-support-need-confirmation, to: school, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: learning-support-need-confirmation, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: learning-support-need-confirmation, to: berlin-learning-support-guidance}
+  - {type: DESCRIBED_BY, from: learning-support-need-confirmation, to: berlin-learning-support-form}
+  - {type: HAS_REQUIREMENT, from: learning-support-need-confirmation, to: learning-support-school-attendance}
+  - {type: HAS_REQUIREMENT, from: learning-support-need-confirmation, to: learning-support-essential-goals}
+  - {type: ISSUES, from: learning-support-need-confirmation, to: school-learning-support-form, properties: {sourceId: berlin-education-rules}}
+  - {type: ACHIEVES, from: but-learning-support-current-benefits, to: school-learning-support}
+  - {type: HANDLED_BY, from: but-learning-support-current-benefits, to: school, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-learning-support-current-benefits, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-learning-support-current-benefits, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: but-learning-support-current-benefits, to: berlin-learning-support-guidance}
+  - {type: DESCRIBED_BY, from: but-learning-support-current-benefits, to: berlin-learning-support-form}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-current-benefits, to: learning-support-current-benefit-route}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-current-benefits, to: learning-support-school-attendance}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-current-benefits, to: learning-support-separate-attendance-submission}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-current-benefits, to: learning-support-essential-goals}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-current-benefits, to: education-benefit-valid-pass}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-current-benefits, to: learning-support-confirmed-need}
+  - {type: ACHIEVES, from: but-learning-support-housing-supplement, to: school-learning-support}
+  - {type: HANDLED_BY, from: but-learning-support-housing-supplement, to: school, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-learning-support-housing-supplement, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-learning-support-housing-supplement, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: but-learning-support-housing-supplement, to: berlin-learning-support-guidance}
+  - {type: DESCRIBED_BY, from: but-learning-support-housing-supplement, to: berlin-learning-support-form}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-housing-supplement, to: learning-support-bkgg-route}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-housing-supplement, to: learning-support-school-attendance}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-housing-supplement, to: learning-support-essential-goals}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-housing-supplement, to: education-benefit-valid-pass}
+  - {type: HAS_REQUIREMENT, from: but-learning-support-housing-supplement, to: learning-support-confirmed-need}
+  - {type: ACHIEVES, from: but-school-lunch, to: child-lunch-support}
+  - {type: HANDLED_BY, from: but-school-lunch, to: school-lunch-provider, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-school-lunch, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-school-lunch, to: berlin-education-benefit-guidance}
+  - {type: HAS_REQUIREMENT, from: but-school-lunch, to: education-benefit-valid-pass}
+  - {type: HAS_REQUIREMENT, from: but-school-lunch, to: school-lunch-year-seven}
+  - {type: HAS_REQUIREMENT, from: but-school-lunch, to: school-lunch-shared-meal}
+  - {type: ACHIEVES, from: but-childcare-center-lunch, to: child-lunch-support}
+  - {type: HANDLED_BY, from: but-childcare-center-lunch, to: childcare-center-provider, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-childcare-center-lunch, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-childcare-center-lunch, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: but-childcare-center-lunch, to: berlin-childcare-voucher-guidance}
+  - {type: HAS_REQUIREMENT, from: but-childcare-center-lunch, to: education-benefit-valid-pass}
+  - {type: HAS_REQUIREMENT, from: but-childcare-center-lunch, to: childcare-center-lunch-participation}
+  - {type: ACHIEVES, from: but-childminding-lunch, to: child-lunch-support}
+  - {type: HANDLED_BY, from: but-childminding-lunch, to: district-youth-welfare-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-childminding-lunch, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-childminding-lunch, to: berlin-education-benefit-guidance}
+  - {type: HAS_REQUIREMENT, from: but-childminding-lunch, to: education-benefit-valid-pass}
+  - {type: HAS_REQUIREMENT, from: but-childminding-lunch, to: childminding-lunch-participation}
+  - {type: ACHIEVES, from: but-school-day-outing, to: child-outing-support}
+  - {type: HANDLED_BY, from: but-school-day-outing, to: school, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-school-day-outing, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-school-day-outing, to: berlin-education-benefit-guidance}
+  - {type: HAS_REQUIREMENT, from: but-school-day-outing, to: education-benefit-valid-pass}
+  - {type: HAS_REQUIREMENT, from: but-school-day-outing, to: school-day-outing-participation}
+  - {type: ACHIEVES, from: but-childcare-center-day-outing, to: child-outing-support}
+  - {type: HANDLED_BY, from: but-childcare-center-day-outing, to: childcare-center-provider, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-childcare-center-day-outing, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-childcare-center-day-outing, to: berlin-education-benefit-guidance}
+  - {type: HAS_REQUIREMENT, from: but-childcare-center-day-outing, to: education-benefit-valid-pass}
+  - {type: HAS_REQUIREMENT, from: but-childcare-center-day-outing, to: childcare-center-day-outing-participation}
+  - {type: HANDLED_BY, from: childminding-day-outing-confirmation, to: childminder, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: childminding-day-outing-confirmation, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: childminding-day-outing-confirmation, to: berlin-education-benefit-guidance}
+  - {type: HAS_REQUIREMENT, from: childminding-day-outing-confirmation, to: childminding-day-outing-participation}
+  - {type: ISSUES, from: childminding-day-outing-confirmation, to: childminding-day-outing-record, properties: {sourceId: berlin-education-rules}}
+  - {type: ACHIEVES, from: but-childminding-day-outing-basic-income, to: child-outing-support}
+  - {type: HANDLED_BY, from: but-childminding-day-outing-basic-income, to: jobcenter, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-basic-income, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-basic-income, to: berlin-education-benefit-guidance}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-basic-income, to: education-pass-current-basic-income}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-basic-income, to: education-pass-age-and-pay}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-basic-income, to: childminding-day-outing-participation}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-basic-income, to: childminding-attendance-evidence}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-basic-income, to: childminding-day-outing-reimbursement-evidence}
+  - {type: ACHIEVES, from: but-childminding-day-outing-housing-supplement, to: child-outing-support}
+  - {type: HANDLED_BY, from: but-childminding-day-outing-housing-supplement, to: housing-allowance-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-housing-supplement, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-housing-supplement, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-housing-supplement, to: berlin-education}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-housing-supplement, to: bkgg-education}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: but-housing-eligible-benefit}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: childminding-day-outing-bkgg-household}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: education-pass-child-benefit-entitlement}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: education-pass-age-and-pay}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: education-pass-separate-application}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: but-housing-identity}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: childminding-day-outing-participation}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: childminding-attendance-evidence}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-housing-supplement, to: childminding-day-outing-confirmed-evidence}
+  - {type: ACHIEVES, from: but-childminding-day-outing-social-assistance, to: child-outing-support}
+  - {type: HANDLED_BY, from: but-childminding-day-outing-social-assistance, to: district-social-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-social-assistance, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-social-assistance, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-social-assistance, to: berlin-education}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-social-assistance, to: education-pass-current-social-assistance}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-social-assistance, to: childminding-day-outing-participation}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-social-assistance, to: childminding-attendance-evidence}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-social-assistance, to: childminding-day-outing-reimbursement-evidence}
+  - {type: ACHIEVES, from: but-childminding-day-outing-asylum-benefits, to: child-outing-support}
+  - {type: HANDLED_BY, from: but-childminding-day-outing-asylum-benefits, to: berlin-refugee-affairs-office, properties: {region: Berlin}}
+  - {type: HANDLED_BY, from: but-childminding-day-outing-asylum-benefits, to: district-social-office, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-asylum-benefits, to: berlin-education-rules}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-asylum-benefits, to: berlin-education-benefit-guidance}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-asylum-benefits, to: berlin-education}
+  - {type: DESCRIBED_BY, from: but-childminding-day-outing-asylum-benefits, to: berlin-learning-support-guidance}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-asylum-benefits, to: education-pass-current-asylum-benefits}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-asylum-benefits, to: childminding-day-outing-participation}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-asylum-benefits, to: childminding-attendance-evidence}
+  - {type: HAS_REQUIREMENT, from: but-childminding-day-outing-asylum-benefits, to: childminding-day-outing-reimbursement-evidence}
+  - {type: ACHIEVES, from: primary-school-enrollment, to: school-place}
+  - {type: HANDLED_BY, from: primary-school-enrollment, to: catchment-primary-school, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: primary-school-enrollment, to: berlin-primary-school-enrollment}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment, to: primary-school-compulsory-age}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment, to: primary-school-enrollment-in-person}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment, to: primary-school-enrollment-dates}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment, to: primary-school-parent-identity}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment, to: primary-school-child-birth-certificate}
+  - {type: ACHIEVES, from: primary-school-enrollment-early, to: school-place}
+  - {type: HANDLED_BY, from: primary-school-enrollment-early, to: catchment-primary-school, properties: {region: Berlin}}
+  - {type: DESCRIBED_BY, from: primary-school-enrollment-early, to: berlin-primary-school-enrollment}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment-early, to: primary-school-early-age}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment-early, to: primary-school-early-language}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment-early, to: primary-school-early-language-assessment}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment-early, to: primary-school-enrollment-in-person}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment-early, to: primary-school-enrollment-dates}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment-early, to: primary-school-parent-identity}
+  - {type: HAS_REQUIREMENT, from: primary-school-enrollment-early, to: primary-school-child-birth-certificate}
+
+  # Voraussetzungen, Rückfragen und Wortbelege
+  - {type: ASKS, from: childcare-voucher-berlin-residence, to: childcare-berlin-residence}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-berlin-residence
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Zuständig ist grundsätzlich das Jugendamt Ihres Wohnbezirks, auch wenn Ihr Kind eine Kita oder
+        Kindertagespflegestelle in einem anderen Bezirk besuchen soll.
+  - {type: ASKS, from: childcare-voucher-custody-consent, to: childcare-all-guardians-consent}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-custody-consent
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Alle Sorgeberechtigten müssen dem Antrag zustimmen. Falls Sie alleine sorgeberechtigt sind, brauchen
+        Sie keine Zustimmung.
+  - {type: ACCEPTS, from: childcare-voucher-signed-application, to: childcare-signed-application-evidence}
+  - {type: ACCEPTS, from: childcare-voucher-signed-application, to: childcare-application-with-authorisation}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-signed-application
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Schriftliche Vollmacht des sorgeberechtigten Elternteils, der den Antrag nicht unterschrieben hat
+  - {type: ASKS, from: childcare-voucher-sole-custody-proof, to: childcare-no-sole-custody-proof-required}
+  - {type: ACCEPTS, from: childcare-voucher-sole-custody-proof, to: childcare-sole-custody-declaration-evidence}
+  - {type: ACCEPTS, from: childcare-voucher-sole-custody-proof, to: childcare-sole-custody-certificate-evidence}
+  - {type: ACCEPTS, from: childcare-voucher-sole-custody-proof, to: childcare-sole-custody-order-evidence}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-sole-custody-proof
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Das alleinige Sorgerecht kann durch eine Negativbescheinigung oder einen gerichtlichen Beschluss
+        nachgewiesen werden.
+  - {type: ASKS, from: childcare-voucher-age-from-one, to: childcare-starts-at-one-or-later}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-age-from-one
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Ab dem ersten Geburtstag hat Ihr Kind automatisch einen Anspruch auf bis zu 7 Stunden Betreuung am
+        Tag
+  - {type: ASKS, from: childcare-voucher-standard-hours, to: childcare-up-to-seven-hours}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-standard-hours
+    to: berlin-childcare-voucher-guidance
+    properties:
+      quote: >-
+        Ihr Kind hat von seinem ersten Geburtstag an einen Anspruch auf eine Teilzeitförderung, ohne dass
+        der Bedarf geprüft wird. Das entspricht einer Förderung von bis zu sieben Stunden täglich.
+  - {type: ASKS, from: childcare-voucher-infant-age, to: childcare-infant-age-range}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-infant-age
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Im ersten Lebensjahr müssen Sie unabhängig davon, wie viele Betreuungsstunden Sie wünschen, den
+        Bedarf für die Betreuung Ihres Kindes nachweisen.
+  - {type: ASKS, from: childcare-voucher-higher-hours, to: childcare-more-than-seven-hours}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-higher-hours
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Ihr Kind kann auch länger als 7 Stunden am Tag betreut werden.
+  - {type: ASKS, from: childcare-voucher-care-need, to: childcare-need-for-assessment}
+  - {type: ACCEPTS, from: childcare-voucher-care-need, to: childcare-care-need-employment-evidence}
+  - {type: ACCEPTS, from: childcare-voucher-care-need, to: childcare-care-need-training-evidence}
+  - {type: ACCEPTS, from: childcare-voucher-care-need, to: childcare-care-need-internship-evidence}
+  - {type: ACCEPTS, from: childcare-voucher-care-need, to: childcare-care-need-self-employment-evidence}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-care-need
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        wenn sich der Bedarf aus Ihrer Familiensituation ergibt oder die Betreuung aus pädagogischen,
+        sozialen oder familiären Gründen notwendig ist.
+  - {type: ASKS, from: childcare-voucher-first-application-timing, to: childcare-voucher-timely-first-application}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-first-application-timing
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Bitte stellen Sie den Erstantrag frühestens 9 Monate und spätestens 2 Monate, bevor Ihr Kind in die
+        Kita oder Kindertagespflegestelle gehen soll.
+  - {type: ASKS, from: childcare-voucher-foster-care, to: childcare-not-foster-child}
+  - {type: ACCEPTS, from: childcare-voucher-foster-care, to: childcare-foster-care-contract-evidence}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-foster-care
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Falls es sich um ein Pflegekind handelt: Kopie des Pflegevertrages
+  - {type: ASKS, from: childcare-voucher-disclosure-block, to: childcare-no-disclosure-block}
+  - {type: ACCEPTS, from: childcare-voucher-disclosure-block, to: childcare-registration-certificate-evidence}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-disclosure-block
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Falls es sich um ein Pflegekind handelt: Kopie des Pflegevertrages - Bei bestehender
+        Auskunftssperre: Meldebescheinigung
+  - {type: ACCEPTS, from: childcare-voucher-existing, to: childcare-existing-voucher-evidence}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-existing
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Vorliegender Kita-Gutschein (nur bei gewünschter Erweiterung des Betreuungsumfangs nötig)
+  - {type: ASKS, from: childcare-voucher-changed-hours, to: childcare-increased-hours-needed}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-changed-hours
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Wenn sich Ihr Betreuungsbedarf ändert und Ihr Kind länger als ursprünglich bewilligt betreut werden
+        soll, können Sie eine Erweiterung des Betreuungsumfangs beantragen.
+  - {type: ASKS, from: childcare-voucher-current-month-consent, to: childcare-no-current-month-center-increase}
+  - {type: ACCEPTS, from: childcare-voucher-current-month-consent, to: childcare-center-hour-change-consent-evidence}
+  - type: SUPPORTED_BY
+    from: childcare-voucher-current-month-consent
+    to: berlin-childcare-voucher-portal
+    properties:
+      quote: >-
+        Einverständniserklärung der Kita über die Erhöhung der Betreuungszeit wenn die Betreuungszeit im
+        laufenden Monat geändert werden soll
+  - {type: ASKS, from: welcome-childcare-voucher-eligibility, to: childcare-no-care-by-third-birthday}
+  - type: SUPPORTED_BY
+    from: welcome-childcare-voucher-eligibility
+    to: berlin-childcare-voucher-guidance
+    properties:
+      quote: >-
+        Der Willkommensgutschein wird hingegen ohne einen vorherigen Antrag automatisch versendet und
+        geht an alle Familien, deren Kinder bis zur Vollendung des 3. Lebensjahres noch keine
+        Kindertagesbetreuung besucht haben.
+  - {type: ASKS, from: welcome-childcare-voucher-registration, to: childcare-family-registered-in-berlin}
+  - type: SUPPORTED_BY
+    from: welcome-childcare-voucher-registration
+    to: berlin-childcare-voucher-guidance
+    properties:
+      quote: >-
+        Voraussetzung ist dafür in der Regel, dass Sie und Ihr Kind in Berlin leben und dort gemeldet sind.
+  - {type: ACCEPTS, from: childcare-contract-valid-voucher, to: childcare-redemption-voucher-evidence}
+  - {type: ACCEPTS, from: childcare-contract-valid-voucher, to: childcare-redemption-welcome-voucher-evidence}
+  - type: SUPPORTED_BY
+    from: childcare-contract-valid-voucher
+    to: berlin-childcare-voucher-guidance
+    properties:
+      quote: >-
+        Vorab legen Sie Ihrer künftigen Kindertagespflegeperson Ihren Kita- oder Willkommensgutschein vor
+  - {type: ASKS, from: childcare-center-vacancy, to: childcare-center-open-place}
+  - type: SUPPORTED_BY
+    from: childcare-center-vacancy
+    to: berlin-childcare-voucher-guidance
+    properties:
+      quote: >-
+        Sie können den Gutschein in jeder öffentlich finanzierten Kita einlösen, die freie Plätze hat.
+  - {type: ASKS, from: childminding-vacancy, to: childminding-open-place}
+  - type: SUPPORTED_BY
+    from: childminding-vacancy
+    to: berlin-childcare-voucher-guidance
+    properties:
+      quote: >-
+        Haben Sie einen freien Platz in einer Kindertagespflegestelle bzw. bei einer Kindertagespflegeperson
+        gefunden, schließen Sie den Betreuungsvertrag mit dem Jugendamt des Bezirks ab, in dem die
+        Kindertagespflegestelle liegt.
+  - {type: ASKS, from: childcare-center-health-at-start, to: childcare-center-health-records-ready}
+  - type: SUPPORTED_BY
+    from: childcare-center-health-at-start
+    to: berlin-childcare-voucher-guidance
+    properties:
+      quote: >-
+        Außerdem muss vor Betreuungsbeginn eine ärztliche Unbedenklichkeitsbescheinigung sowie ein Nachweis
+        über eine ärztliche Impfberatung vorgelegt werden.
+  - {type: ACCEPTS, from: childcare-cost-notice-contract, to: education-childcare-contract-evidence}
+  - type: SUPPORTED_BY
+    from: childcare-cost-notice-contract
+    to: berlin-childcare-voucher-guidance
+    properties:
+      quote: >-
+        Sobald Sie den Betreuungsvertrag mit der Kita unterschreiben, meldet die Einrichtung dies dem
+        Jugendamt. Sie erhalten daraufhin eine Bestätigung über die Finanzierung.
+  - {type: ACCEPTS, from: education-pass-current-basic-income, to: but-basic-income-benefit-evidence}
+  - type: SUPPORTED_BY
+    from: education-pass-current-basic-income
+    to: berlin-education-rules  # A 4 Abs. 1
+    properties:
+      quote: >-
+        keine Ausbildungsvergütung erhalten und für die Leistungen der Grundsicherung für Arbeitsuchende
+        (SGB II) erbracht werden.
+  - {type: ACCEPTS, from: education-pass-current-housing-benefit, to: but-housing-benefit-evidence}
+  - type: SUPPORTED_BY
+    from: education-pass-current-housing-benefit
+    to: bkgg-education
+    properties:
+      quote: >-
+        im Falle der Bewilligung von Wohngeld sie und das Kind, für das sie Kindergeld beziehen, zu
+        berücksichtigende Haushaltsmitglieder sind.
+  - {type: ACCEPTS, from: education-pass-current-child-supplement, to: but-child-supplement-evidence}
+  - type: SUPPORTED_BY
+    from: education-pass-current-child-supplement
+    to: bkgg-education
+    properties:
+      quote: >-
+        das Kind mit ihnen in einem Haushalt lebt und sie für ein Kind Kinderzuschlag nach § 6a beziehen
+  - {type: ACCEPTS, from: education-pass-current-social-assistance, to: education-social-assistance-notice-evidence}
+  - type: SUPPORTED_BY
+    from: education-pass-current-social-assistance
+    to: berlin-education-rules  # A 4 Abs. 2
+    properties:
+      quote: >-
+        für die Leistungen der Sozialhilfe (SGB XII) oder nach § 2 des Asylbewerberleistungsgesetzes
+        erbracht werden.
+  - {type: ACCEPTS, from: education-pass-current-asylum-benefits, to: education-asylum-benefits-notice-evidence}
+  - type: SUPPORTED_BY
+    from: education-pass-current-asylum-benefits
+    to: berlin-education-benefit-guidance
+    properties:
+      quote: >-
+        Anspruchsberechtigt sind Kinder und Jugendliche aus Familien, die Bürgergeld, Sozialhilfe,
+        Kinderzuschlag, Wohngeld oder Leistungen nach dem Asylbewerberleistungsgesetz bekommen.
+  - {type: ASKS, from: education-pass-direct-financial-need, to: education-direct-need-unaffordable}
+  - type: SUPPORTED_BY
+    from: education-pass-direct-financial-need
+    to: berlin-education-rules  # A 10 Abs. 2
+    properties:
+      quote: >-
+        Ist nach Deckung der vorrangigen Bedarfe für den Lebensunterhalt (Regelbedarf/Regelsatz,
+        Mehrbedarfe, Kosten der Unterkunft) noch weiteres Einkommen und Vermögen vorhanden,
+        deckt das übersteigende Einkommen die Bedarfe für Bildung und Teilhabe in der
+        gesetzlich vorgeschriebenen Reihenfolge
+  - {type: ASKS, from: education-pass-child-benefit-entitlement, to: education-equivalent-child-benefit}
+  - {type: ACCEPTS, from: education-pass-child-benefit-entitlement, to: but-child-benefit-notice-evidence}
+  - {type: ACCEPTS, from: education-pass-child-benefit-entitlement, to: but-child-benefit-payment-evidence}
+  - type: SUPPORTED_BY
+    from: education-pass-child-benefit-entitlement
+    to: bkgg-education
+    properties:
+      quote: >-
+        Anspruch auf Kindergeld oder Anspruch auf andere Leistungen im Sinne von § 4 haben
+  - {type: ASKS, from: education-pass-housing-household, to: education-housing-household-eligible}
+  - type: SUPPORTED_BY
+    from: education-pass-housing-household
+    to: bkgg-education
+    properties:
+      quote: >-
+        wenn das Kind, nicht jedoch die berechtigte Person zu berücksichtigendes Haushaltsmitglied im Sinne
+        von Satz 1 Nummer 2 ist und die berechtigte Person Leistungen nach dem Zweiten oder Zwölften Buch
+        Sozialgesetzbuch bezieht.
+  - {type: ASKS, from: education-pass-child-supplement-household, to: child-in-household}
+  - type: SUPPORTED_BY
+    from: education-pass-child-supplement-household
+    to: bkgg-education
+    properties:
+      quote: >-
+        das Kind mit ihnen in einem Haushalt lebt und sie für ein Kind Kinderzuschlag nach § 6a beziehen
+  - {type: ASKS, from: education-pass-age-and-pay, to: education-person-age-and-pay}
+  - type: SUPPORTED_BY
+    from: education-pass-age-and-pay
+    to: berlin-education-rules  # A 4 Abs. 1
+    properties:
+      quote: >-
+        bis zur Vollendung des 25. Lebensjahres, die eine allgemein- oder berufsbildende Schule oder eine
+        Kindertageseinrichtung besuchen, keine Ausbildungsvergütung erhalten
+  - type: SUPPORTED_BY
+    from: education-pass-age-and-pay
+    to: bkgg-education
+    properties:
+      quote: >-
+        Die Leistungen für Bildung und Teilhabe entsprechen den Leistungen zur Deckung der Bedarfe nach § 28
+        Absatz 2 bis 7 des Zweiten Buches Sozialgesetzbuch. § 28 Absatz 1 Satz 2 des Zweiten Buches
+        Sozialgesetzbuch gilt entsprechend.
+  - {type: ACCEPTS, from: education-pass-attendance-evidence, to: but-school-attendance-certificate-evidence}
+  - {type: ACCEPTS, from: education-pass-attendance-evidence, to: but-student-id-evidence}
+  - {type: ACCEPTS, from: education-pass-attendance-evidence, to: education-school-admission-evidence}
+  - {type: ACCEPTS, from: education-pass-attendance-evidence, to: education-school-assignment-evidence}
+  - {type: ACCEPTS, from: education-pass-attendance-evidence, to: education-childcare-contract-evidence}
+  - {type: ACCEPTS, from: education-pass-attendance-evidence, to: education-childcare-attendance-evidence}
+  - {type: ACCEPTS, from: education-pass-attendance-evidence, to: education-childcare-cost-notice-evidence}
+  - type: SUPPORTED_BY
+    from: education-pass-attendance-evidence
+    to: berlin-education-benefit-guidance
+    properties:
+      quote: >-
+        Um den berlinpass-BuT zu bekommen, müssen eine Bescheinigung über den Kitabesuch/Betreuungsvertrag
+        oder Schulbescheinigung/Schülerausweis bei Ihrer Leistungsstelle eingereicht bzw. vorgelegt werden.
+  - type: SUPPORTED_BY
+    from: education-pass-attendance-evidence
+    to: berlin-education-rules  # A 7 Abs. 1
+    properties:
+      quote: >-
+        gilt der Schulbesuch zum Zeitpunkt der Antragstellung als nachgewiesen, wenn ein entsprechendes
+        Aufnahmeschreiben der Schule oder ein Zuweisungsschreiben des Schulamtes vorgelegt wird.
+  - {type: ASKS, from: education-pass-separate-application, to: education-separate-application-submitted}
+  - type: SUPPORTED_BY
+    from: education-pass-separate-application
+    to: berlin-education
+    properties:
+      quote: >-
+        Ausschließlich Empfänger/innen von Wohngeld und/oder Kinderzuschlag müssen einen Antrag auf
+        Leistungen aus dem Bildungs- und Teilhabepaket stellen.
+  - {type: ACCEPTS, from: education-benefit-valid-pass, to: education-benefit-pass-evidence}
+  - type: SUPPORTED_BY
+    from: education-benefit-valid-pass
+    to: berlin-education-rules  # C 1.2
+    properties:
+      quote: >-
+        Der Nachweis der Hilfebedürftigkeit in Form des berlinpass-BuT (kurz: BuT-pass) ist von den
+        leistungsberechtigten Personen zur Prüfung der weiteren fachlich-rechtlichen Voraussetzungen in der
+        Schule, dem Jugendamt, der Kindertageseinrichtung oder dem Anbieter der gemeinschaftlichen
+        Mittagsverpflegung vorzulegen.
+  - {type: ASKS, from: learning-support-school-attendance, to: learning-support-attends-berlin-school}
+  - type: SUPPORTED_BY
+    from: learning-support-school-attendance
+    to: berlin-learning-support-guidance
+    properties:
+      quote: >-
+        wenn sie nachweislich Schülerinnen und Schüler an einer allgemein- oder berufsbildenden Schule im
+        Land Berlin sind
+  - {type: ASKS, from: learning-support-current-benefit-route, to: learning-support-pass-b1-or-l}
+  - type: SUPPORTED_BY
+    from: learning-support-current-benefit-route
+    to: berlin-education-rules  # C 1.4 Abs. 1
+    properties:
+      quote: >-
+        Über die Abrechnungsmerkmale B1: Leistungsberechtigte nach dem SGB II, B2: Leistungsberechtigte nach
+        § 6b BKGG und L: Leistungsberechtigte nach dem SGB XII / AsylbLG wird die Zugehörigkeit der
+        leistungsberechtigten Person zum jeweiligen Rechtskreis verschlüsselt definiert.
+  - {type: ASKS, from: learning-support-bkgg-route, to: learning-support-pass-b2}
+  - type: SUPPORTED_BY
+    from: learning-support-bkgg-route
+    to: berlin-learning-support-guidance
+    properties:
+      quote: >-
+        Empfängerinnen und Empfänger von Wohngeld oder Kinderzuschlag müssen zuerst einen Antrag auf
+        Leistungen für Bildung und Teilhabe beim zuständigen Wohnungsamt einreichen.
+  - {type: ACCEPTS, from: learning-support-separate-attendance-submission, to: but-school-attendance-certificate-evidence}
+  - {type: ACCEPTS, from: learning-support-separate-attendance-submission, to: but-student-id-evidence}
+  - type: SUPPORTED_BY
+    from: learning-support-separate-attendance-submission
+    to: berlin-education-rules  # A 6 Abs. 2
+    properties:
+      quote: >-
+        Die Leistung für die ergänzende angemessene Lernförderung gilt mit Vorlage eines Nachweises über den
+        Schulbesuch (Schülerausweis I, Schulbescheinigung) als gesondert beantragt.
+  - {type: ASKS, from: learning-support-essential-goals, to: learning-support-school-assesses-need}
+  - type: SUPPORTED_BY
+    from: learning-support-essential-goals
+    to: berlin-learning-support-guidance
+    properties:
+      quote: >-
+        Die BuT-Lernförderung ist geeignet und zusätzlich erforderlich, die wesentlichen Lernziele zu
+        erreichen. Die zusätzlichen schulischen Unterstützungsmöglichkeiten sind ausgeschöpft.
+  - type: SUPPORTED_BY
+    from: learning-support-essential-goals
+    to: berlin-learning-support-form
+    properties:
+      quote: >-
+        Ausschlusskriterien zutreffen und ggf. keine Anzeichen für eine nachhaltige Verhaltensänderung
+        bestehen
+  - {type: ACCEPTS, from: learning-support-confirmed-need, to: school-learning-support-form-evidence}
+  - type: SUPPORTED_BY
+    from: learning-support-confirmed-need
+    to: berlin-education-rules  # C 2.2 Abs. 2
+    properties:
+      quote: >-
+        bestätigt die Schule auf einem entsprechenden Formblatt die Notwendigkeit des ergänzenden
+        Lernförderbedarfs zum Erreichen der wesentlichen Lernziele
+  - {type: ASKS, from: school-lunch-year-seven, to: school-lunch-year-seven-or-above}
+  - type: SUPPORTED_BY
+    from: school-lunch-year-seven
+    to: berlin-education-rules  # C 1.1 Abs. 3
+    properties:
+      quote: >-
+        Die gemeinschaftliche Mittagsverpflegung in Schulen ab der Jahrgangsstufe 7, in
+        Kindertageseinrichtungen und der Kindertagespflege wird nach Vorliegen der fachlichen
+        Voraussetzungen
+  - {type: ASKS, from: school-lunch-shared-meal, to: school-lunch-shared-hot-meal}
+  - type: SUPPORTED_BY
+    from: school-lunch-shared-meal
+    to: berlin-education-rules  # C 2.3 Abs. 3
+    properties:
+      quote: >-
+        gemeinschaftliche Mittagsverpflegung mit Angeboten an warmen Speisen in schulischer Verantwortung
+  - {type: ASKS, from: childcare-center-lunch-participation, to: childcare-center-shared-lunch}
+  - type: SUPPORTED_BY
+    from: childcare-center-lunch-participation
+    to: berlin-education-rules  # C 1.1 Abs. 3
+    properties:
+      quote: >-
+        Die gemeinschaftliche Mittagsverpflegung in Schulen ab der Jahrgangsstufe 7, in
+        Kindertageseinrichtungen und der Kindertagespflege wird nach Vorliegen der fachlichen
+        Voraussetzungen
+  - {type: ASKS, from: childminding-lunch-participation, to: childminding-shared-lunch}
+  - type: SUPPORTED_BY
+    from: childminding-lunch-participation
+    to: berlin-education-rules  # C 1.1 Abs. 3
+    properties:
+      quote: >-
+        Die gemeinschaftliche Mittagsverpflegung in Schulen ab der Jahrgangsstufe 7, in
+        Kindertageseinrichtungen und der Kindertagespflege wird nach Vorliegen der fachlichen
+        Voraussetzungen
+  - {type: ASKS, from: school-day-outing-participation, to: school-one-day-outing}
+  - type: SUPPORTED_BY
+    from: school-day-outing-participation
+    to: berlin-education-rules  # C 1.1 Abs. 1
+    properties:
+      quote: >-
+        Die eintägigen Schulausflüge sowie die eintägigen Ausflüge der Kindertageseinrichtungen werden nach
+        Vorliegen der fachlichen Voraussetzungen
+  - {type: ASKS, from: childcare-center-day-outing-participation, to: childcare-center-one-day-outing}
+  - type: SUPPORTED_BY
+    from: childcare-center-day-outing-participation
+    to: berlin-education-rules  # C 1.1 Abs. 1
+    properties:
+      quote: >-
+        Die eintägigen Schulausflüge sowie die eintägigen Ausflüge der Kindertageseinrichtungen werden nach
+        Vorliegen der fachlichen Voraussetzungen
+  - {type: ASKS, from: childminding-day-outing-participation, to: childminding-one-day-outing}
+  - type: SUPPORTED_BY
+    from: childminding-day-outing-participation
+    to: berlin-education-rules  # C 1.1 Abs. 1
+    properties:
+      quote: >-
+        Abweichend von Satz 1 erfolgt bei eintägigen Ausflügen der Kindertagespflege die Auszahlung der
+        Leistung durch die Leistungsstellen direkt an die leistungsberechtigte Person, wenn die erfolgte
+        Vorauszahlung nachgewiesen wurde
+  - {type: ACCEPTS, from: childminding-attendance-evidence, to: education-childcare-contract-evidence}
+  - {type: ACCEPTS, from: childminding-attendance-evidence, to: education-childcare-cost-notice-evidence}
+  - type: SUPPORTED_BY
+    from: childminding-attendance-evidence
+    to: berlin-education-rules  # A 7 Abs. 2
+    properties:
+      quote: >-
+        ist der Besuch der Kindertageseinrichtungen oder der Kindertagespflege durch Vorlage des
+        Betreuungsvertrags oder des Kostenbescheides nachzuweisen.
+  - {type: ACCEPTS, from: childminding-day-outing-reimbursement-evidence, to: childminding-day-outing-paid-evidence}
+  - type: SUPPORTED_BY
+    from: childminding-day-outing-reimbursement-evidence
+    to: berlin-education-rules  # C 1.1 Abs. 1
+    properties:
+      quote: >-
+        wenn die erfolgte Vorauszahlung nachgewiesen wurde (§ 30 SGB II). Der Nachweis enthält die
+        erforderlichen Angaben über Datum, Ausflugsziel sowie die erstattungsfähigen Kosten der Ausflüge und
+        ist von der Kindertagespflegeperson zu bestätigen.
+  - {type: ACCEPTS, from: childminding-day-outing-confirmed-evidence, to: childminding-day-outing-confirmed-evidence-list}
+  - type: SUPPORTED_BY
+    from: childminding-day-outing-confirmed-evidence
+    to: berlin-education-benefit-guidance
+    properties:
+      quote: >-
+        für Kinder in der Kindertagespflege: Einreichen des ausgefüllten und von der Kindertagespflege
+        bestätigten Nachweises bei der Bewilligungsstelle der Sozialleistungen
+  - {type: ASKS, from: childminding-day-outing-bkgg-household, to: education-bkgg-child-household}
+  - type: SUPPORTED_BY
+    from: childminding-day-outing-bkgg-household
+    to: bkgg-education
+    properties:
+      quote: >-
+        im Falle der Bewilligung von Wohngeld sie und das Kind, für das sie Kindergeld beziehen, zu
+        berücksichtigende Haushaltsmitglieder sind.
+  - {type: ASKS, from: primary-school-compulsory-age, to: child-reaches-compulsory-school-age}
+  - type: SUPPORTED_BY
+    from: primary-school-compulsory-age
+    to: berlin-primary-school-enrollment
+    properties:
+      quote: >-
+        Ihr Kind wurde im Zeitraum vom 01.10.2020 bis 30.09.2021 geboren und ist damit ab dem 01.08.2027
+        schulpflichtig.
+  - {type: ASKS, from: primary-school-enrollment-in-person, to: primary-school-attend-registration}
+  - type: SUPPORTED_BY
+    from: primary-school-enrollment-in-person
+    to: berlin-primary-school-enrollment
+    properties:
+      quote: >-
+        Grundsätzlich melden Sie Ihr Kind immer an der Grundschule oder Gemeinschaftsschule Ihres
+        Einzugsbereichs an.
+  - {type: ASKS, from: primary-school-enrollment-dates, to: primary-school-current-registration-period}
+  - type: SUPPORTED_BY
+    from: primary-school-enrollment-dates
+    to: berlin-primary-school-enrollment
+    properties:
+      quote: >-
+        Vom 05.10. bis 16.10.2026 müssen Sie Ihr Kind in der zuständigen Schule anmelden.
+  - {type: ACCEPTS, from: primary-school-parent-identity, to: primary-school-parent-identity-card-evidence}
+  - {type: ACCEPTS, from: primary-school-parent-identity, to: primary-school-parent-passport-evidence}
+  - type: SUPPORTED_BY
+    from: primary-school-parent-identity
+    to: berlin-primary-school-enrollment
+    properties:
+      quote: >-
+        Bitte bringen Sie Ihren Personalausweis oder Reisepass mit aktueller Meldebescheinigung mit.
+  - {type: ACCEPTS, from: primary-school-child-birth-certificate, to: primary-school-child-birth-evidence}
+  - type: SUPPORTED_BY
+    from: primary-school-child-birth-certificate
+    to: berlin-primary-school-enrollment
+    properties:
+      quote: >-
+        Bitte bringen Sie die Geburtsurkunde Ihres Kindes mit.
+  - {type: ASKS, from: primary-school-early-age, to: child-in-early-school-age-range}
+  - type: SUPPORTED_BY
+    from: primary-school-early-age
+    to: berlin-primary-school-enrollment
+    properties:
+      quote: >-
+        Ihr Kind ist im Zeitraum vom 01.10.2021 bis 31.03.2022 geboren und kann im Schuljahr 2027/2028
+        vorzeitig eingeschult werden.
+  - {type: ACCEPTS, from: primary-school-early-language, to: primary-school-language-level-evidence}
+  - type: SUPPORTED_BY
+    from: primary-school-early-language
+    to: berlin-primary-school-enrollment
+    properties:
+      quote: >-
+        Bitte bringen Sie für den Antrag einen Nachweis über den Sprachstand, zum Beispiel QuaSta-Bogen oder
+        die Einschätzung zum Sprachstand aus dem BeoKiz-Verfahren, mit.
+  - {type: ASKS, from: primary-school-early-language-assessment, to: child-has-no-language-support-need}
+  - type: SUPPORTED_BY
+    from: primary-school-early-language-assessment
+    to: berlin-primary-school-enrollment
+    properties:
+      quote: >-
+        Eine vorzeitige Aufnahme ist möglich, wenn Ihr Kind keinen Sprachförderbedarf hat.
+
+  # Erforderliche Dokumente innerhalb jeder Nachweisalternative
+  - {type: INCLUDES, from: childcare-signed-application-evidence, to: childcare-voucher-application, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-application-with-authorisation, to: childcare-voucher-application, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-application-with-authorisation, to: childcare-custody-authorisation, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-sole-custody-declaration-evidence, to: sole-custody-declaration, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-sole-custody-certificate-evidence, to: sole-custody-negative-certificate, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-sole-custody-order-evidence, to: sole-custody-court-order, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-care-need-employment-evidence, to: childcare-employer-working-hours-proof, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-care-need-training-evidence, to: childcare-training-enrollment-notice, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-care-need-internship-evidence, to: internship-contract, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-care-need-self-employment-evidence, to: childcare-self-employment-proof, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-existing-voucher-evidence, to: childcare-voucher, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-foster-care-contract-evidence, to: foster-care-contract, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-registration-certificate-evidence, to: current-registration-certificate, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-center-hour-change-consent-evidence, to: childcare-center-hour-change-consent, properties: {sourceId: berlin-childcare-voucher-portal}}
+  - {type: INCLUDES, from: childcare-redemption-voucher-evidence, to: childcare-voucher, properties: {sourceId: berlin-childcare-voucher-guidance}}
+  - {type: INCLUDES, from: childcare-redemption-welcome-voucher-evidence, to: welcome-childcare-voucher, properties: {sourceId: berlin-childcare-voucher-guidance}}
+  - {type: INCLUDES, from: education-childcare-contract-evidence, to: childcare-contract, properties: {sourceId: berlin-education-rules}}
+  - {type: INCLUDES, from: education-childcare-attendance-evidence, to: childcare-attendance-certificate, properties: {sourceId: berlin-education-benefit-guidance}}
+  - {type: INCLUDES, from: education-childcare-cost-notice-evidence, to: childcare-cost-notice, properties: {sourceId: berlin-education-rules}}
+  - {type: INCLUDES, from: education-school-admission-evidence, to: school-admission-letter, properties: {sourceId: berlin-education-rules}}
+  - {type: INCLUDES, from: education-school-assignment-evidence, to: school-placement-letter, properties: {sourceId: berlin-education-rules}}
+  - {type: INCLUDES, from: education-social-assistance-notice-evidence, to: social-assistance-notice, properties: {sourceId: berlin-education}}
+  - {type: INCLUDES, from: education-asylum-benefits-notice-evidence, to: asylum-benefits-award-notice, properties: {sourceId: berlin-education}}
+  - {type: INCLUDES, from: education-benefit-pass-evidence, to: berlinpass-education-benefits, properties: {sourceId: berlin-education-rules}}
+  - {type: INCLUDES, from: school-learning-support-form-evidence, to: school-learning-support-form, properties: {sourceId: berlin-learning-support-form}}
+  - {type: INCLUDES, from: childminding-day-outing-confirmed-evidence-list, to: childminding-day-outing-record, properties: {sourceId: berlin-education-benefit-guidance}}
+  - {type: INCLUDES, from: childminding-day-outing-paid-evidence, to: childminding-day-outing-record, properties: {sourceId: berlin-education-rules}}
+  - {type: INCLUDES, from: childminding-day-outing-paid-evidence, to: childminding-day-outing-payment-proof, properties: {sourceId: berlin-education-rules}}
+  - {type: INCLUDES, from: primary-school-parent-identity-card-evidence, to: national-identity-card, properties: {sourceId: berlin-primary-school-enrollment}}
+  - {type: INCLUDES, from: primary-school-parent-passport-evidence, to: id-document, properties: {sourceId: berlin-primary-school-enrollment}}
+  - {type: INCLUDES, from: primary-school-parent-passport-evidence, to: current-registration-certificate, properties: {sourceId: berlin-primary-school-enrollment}}
+  - {type: INCLUDES, from: primary-school-child-birth-evidence, to: birth-certificate, properties: {sourceId: berlin-primary-school-enrollment}}
+  - {type: INCLUDES, from: primary-school-language-level-evidence, to: school-entry-language-level-report, properties: {sourceId: berlin-primary-school-enrollment}}

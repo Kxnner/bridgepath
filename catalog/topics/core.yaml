@@ -1,0 +1,194 @@
+meta: {version: "0.1.0", region: "Berlin", createdAt: 2026-11-21, note: "Quellenbelegte Prüfpfade für die zwei Berliner Demo-Fälle. Nachweise und offene Fragen unterstützen die Planung und die zuständigen Stellen entscheiden über den Einzelfall."}
+
+sources:
+  - id: ba-child-benefit-number
+    title: Begriffserklärung Kindergeldnummer
+    url: https://www.arbeitsagentur.de/lexikon/kindergeldnummer
+    publisher: Bundesagentur für Arbeit · Familienkasse
+    retrievedAt: 2026-11-21
+    section: Vergabe und Fundstellen der Kindergeldnummer
+  - id: berlin-housing
+    title: Wohngeld als Mietzuschuss beantragen
+    url: https://service.berlin.de/dienstleistung/120656/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-21
+    section: Voraussetzungen, erforderliche Unterlagen und Hinweise zur Zuständigkeit
+  - id: sgb-priority
+    title: § 12a SGB II – Vorrangige Leistungen
+    url: https://www.gesetze-im-internet.de/sgb_2/__12a.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 12a Satz 1 und Satz 2 Nr. 2
+  - id: ba-basic-income
+    title: Grundsicherungsgeld – Antrag und Bescheid
+    url: https://www.arbeitsagentur.de/grundsicherung/finanziell-absichern/antrag-bescheid
+    publisher: Bundesagentur für Arbeit
+    retrievedAt: 2026-11-21
+    section: Nachweise für den Antrag und Antwort des Jobcenters
+  - id: sgb-application
+    title: § 37 SGB II – Antragserfordernis
+    url: https://www.gesetze-im-internet.de/sgb_2/__37.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 37 Abs. 1
+  - id: berlin-education-form
+    title: Antrag auf Bildung und Teilhabe für Beziehende von Wohngeld und/oder Kinderzuschlag
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/formulare-eltern/but-antrag-wohngeld-kinderzuschlag.pdf
+    publisher: Land Berlin · Senatsverwaltung für Bildung, Jugend und Familie
+    retrievedAt: 2026-11-21
+    section: Erklärung zu Kindergeld und Kinderzuschlag, Belege und Hinweise zu Klassenfahrten
+  - id: berlin-education-rules
+    title: Ausführungsvorschriften über die Gewährung der Leistungen für Bildung und Teilhabe (AV-BuT)
+    url: https://sozialrecht.berlin.de/kategorie/ausfuehrungsvorschriften/av-but-604137.html
+    publisher: Land Berlin · Senatsverwaltung für Soziales
+    retrievedAt: 2026-11-21
+    section: Nr. 7 – Nachweise und Nr. 9 – Information der Berechtigten und Bescheiderteilung
+  - id: berlin-emergency
+    title: Wichtige Rufnummern
+    url: https://www.berlin.de/bevoelkerungsschutz/service/wichtige-rufnummern/wichtige-rufnummern-1279430.php
+    publisher: Land Berlin · Bevölkerungsschutz
+    retrievedAt: 2026-11-21
+    section: Rufnummern für den Notfall
+  - id: berlin-emergency-hours
+    title: Für die Menschen in Berlin
+    url: https://www.berlin.de/kooperative-leitstelle/fuer-die-menschen/
+    publisher: Land Berlin · Kooperative Leitstelle
+    retrievedAt: 2026-11-21
+    section: Notrufe 112 und 110 rund um die Uhr
+  - id: berlin-crisis-line
+    title: Weitere Krisen- und Notrufnummern für Erwachsene
+    url: https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/weitere-krisen-und-notrufnummern-fuer-erwachsene/
+    publisher: Land Berlin · Landesbeauftragte für psychische Gesundheit
+    retrievedAt: 2026-11-21
+    section: Telefonseelsorge Berlin e.V.
+  - id: berlin-violence-line
+    title: Notfallkontakte
+    url: https://familienportal.berlin.de/notfallkontakte-1
+    publisher: Land Berlin · Berliner Familienportal
+    retrievedAt: 2026-11-21
+    section: Hilfetelefon Gewalt gegen Frauen
+  - id: berlin-welcome
+    title: Migrationsbezogene Sozialberatung am Standort Willkommenszentrum
+    url: https://service.berlin.de/dienstleistung/328520/standort/324104/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-21
+    section: Kontakt und Öffnungszeiten – telefonische Erstberatung
+  - id: berlin-migration
+    title: Beratungsstellen des Berliner Willkommenszentrums
+    url: https://willkommenszentrum.berlin.de/beratungsstellen?page=,6
+    publisher: Land Berlin · Willkommenszentrum
+    retrievedAt: 2026-11-21
+    section: Migrationsberatung für erwachsene Zugewanderte (MBE) Mitte (Moabit) – Kontakt und Öffnungszeiten
+
+document_types:
+  - id: id-document
+    name: Gültiger amtlicher Identitätsnachweis
+    nameEn: Valid official identity document
+    description: Je nach Verfahren etwa Personalausweis oder anerkannter Reisepass; in der Demo Ausweis oder
+      Pass.
+  - id: tax-id-letter
+    name: Mitteilungsschreiben zur steuerlichen Identifikationsnummer
+    nameEn: Tax identification number notification letter
+    description: Schreiben des BZSt mit der IdNr. Für die Demo steht es für die daraus bekannten Steuer-IDs
+      der berechtigten Person und des Kindes.
+  - id: birth-certificate
+    name: Geburtsurkunde
+    nameEn: Birth certificate
+    description: Amtliche Urkunde zur Geburt. Beim Kindergeld für ein im Ausland geborenes Kind kommt auch
+      ein anderer amtlicher Geburtsnachweis in Betracht.
+  - id: child-benefit-payment-proof
+    name: Aktueller Zahlbeleg über Kindergeld
+    nameEn: Current proof of child benefit payment
+    description: Beleg über die tatsächliche Kindergeldzahlung, etwa ein Kontoauszug mit der entsprechenden
+      Gutschrift.
+  - id: income-proof
+    name: Einkommensnachweise
+    nameEn: Proof of income
+    description: Unterlagen zum maßgeblichen Einkommen, etwa Entgeltabrechnungen. Der erforderliche Zeitraum
+      richtet sich nach dem Verfahren.
+  - id: tenancy-agreement
+    name: Miet- oder Untermietvertrag
+    nameEn: Tenancy or subtenancy agreement
+    description: Vertrag über den gemieteten Wohnraum. Bei Änderungen können ergänzende Unterlagen erforderlich
+      sein.
+  - id: rent-payment-proof
+    name: Nachweis der Mietzahlungen
+    nameEn: Proof of rent payments
+    description: Unterlagen zu tatsächlich geleisteten Mietzahlungen, etwa Mietquittungen oder Kontoauszüge
+      mit diesen Zahlungen.
+  - id: bank-statements
+    name: Kontoauszüge
+    nameEn: Bank statements
+    description: Auszüge des bestehenden Kontos. Das Jobcenter nennt für den Antrag die vergangenen drei Monate.
+  - id: housing-benefit-notice
+    name: Wohngeld-Bewilligungsbescheid
+    nameEn: Housing benefit award notice
+    description: Bescheid der Wohngeldstelle, der Wohngeld bewilligt.
+    benefitRole: housing-cost-support-award
+  - id: basic-income-notice
+    name: Grundsicherungsgeld-Bewilligungsbescheid (SGB II)
+    nameEn: Basic income support award notice (SGB II)
+    description: Bescheid des Jobcenters, der Leistungen nach dem SGB II bewilligt. Ältere Bescheide können
+      die Bezeichnung Bürgergeld verwenden.
+    benefitRole: housing-cost-support-award
+  - id: student-id
+    name: Berliner Schülerausweis I
+    nameEn: Berlin student ID I
+    description: Schülerausweis zum Nachweis der Schülereigenschaft.
+  - id: basic-income-contribution-certificate
+    name: SGB-II-Bescheinigung zur Vorlage beim Beitragsservice
+    nameEn: SGB II certificate for the Contribution Service
+    description: Bescheinigung des Jobcenters über den Bezug der SGB-II-Leistung für die Rundfunkbeitragsbefreiung.
+
+authorities:
+  - id: housing-allowance-office
+    name: Bezirkliches Wohnungsamt (Wohngeldstelle)
+    nameEn: District housing allowance office
+    url: https://service.berlin.de/dienstleistung/120656/
+    region: Berlin
+  - id: jobcenter
+    name: Jobcenter im Wohnbezirk
+    nameEn: Jobcentre for the district of residence
+    url: https://www.berlin.de/jobcenter/
+    region: Berlin
+
+contacts:
+  - id: fire-and-rescue-emergency
+    name: Feuerwehr und Rettungsdienst
+    phone: '112'
+    url: https://www.berlin.de/bevoelkerungsschutz/service/wichtige-rufnummern/wichtige-rufnummern-1279430.php
+    kind: emergency
+    crisisKinds: [medical, self_harm, other]
+    hours: Rund um die Uhr
+  - id: police-emergency
+    name: Polizeinotruf
+    phone: '110'
+    url: https://www.berlin.de/bevoelkerungsschutz/service/wichtige-rufnummern/wichtige-rufnummern-1279430.php
+    kind: emergency
+    crisisKinds: [violence, other]
+    hours: Rund um die Uhr
+  - id: telephone-counseling
+    name: TelefonSeelsorge
+    phone: 0800 111 0 111
+    url: https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/weitere-krisen-und-notrufnummern-fuer-erwachsene/
+    kind: counseling
+    crisisKinds: [self_harm]
+    hours: Rund um die Uhr
+  - id: violence-against-women-helpline
+    name: Hilfetelefon „Gewalt gegen Frauen“
+    phone: 116 016
+    url: https://familienportal.berlin.de/notfallkontakte-1
+    kind: counseling
+    crisisKinds: [violence]
+    hours: Rund um die Uhr
+  - id: big-hotline
+    name: BIG-Hotline (Berliner Initiative gegen Gewalt an Frauen)
+    phone: 030 611 03 00
+    url: https://www.berlin.de/sen/frauen/keine-gewalt/haeusliche-gewalt/beratung-und-unterstuetzung/
+    kind: counseling
+    crisisKinds: [violence]
+    hours: Rund um die Uhr
+    quote: Als telefonische Anlaufstelle bietet die BIG-Hotline Beratung, Unterstützung,
+      Vermittlung von freien Schutzunterkünften sowie eine mobile Intervention an.

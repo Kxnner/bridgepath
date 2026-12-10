@@ -1,0 +1,498 @@
+sources:
+  - id: berlin-registration
+    title: Wohnung anmelden
+    url: https://service.berlin.de/dienstleistung/120686/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-21
+    section: Anmeldung vor Ort, erforderliche Unterlagen und Zuständigkeit
+  - id: bmg-move
+    title: § 17 BMG – Anmeldung, Abmeldung
+    url: https://www.gesetze-im-internet.de/bmg/__17.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 17 Abs. 1
+  - id: bmg-confirmation
+    title: § 19 BMG – Mitwirkung des Wohnungsgebers
+    url: https://www.gesetze-im-internet.de/bmg/__19.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 19 Abs. 1 und 2
+  - id: bmg-guidance
+    title: Allgemeine Verwaltungsvorschrift zur Durchführung des Bundesmeldegesetzes
+    url: https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_27092022_VII2201041418.htm
+    publisher: Bundesministerium des Innern und für Heimat
+    retrievedAt: 2026-11-21
+    section: Nr. 19.0 und 19.1
+  - id: bmg-receipt
+    title: § 24 BMG – Datenerhebung, Meldebestätigung
+    url: https://www.gesetze-im-internet.de/bmg/__24.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 24 Abs. 2
+  - id: ao-tax-id
+    title: § 139b AO – Identifikationsnummer
+    url: https://www.gesetze-im-internet.de/ao_1977/__139b.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 139b Abs. 6 und 7
+  - id: bzst-first-id
+    title: Hinweise des BZSt zur Vergabe der steuerlichen Identifikationsnummer an Geflüchtete
+    url: https://www.bzst.de/SharedDocs/Downloads/DE/IdNr/hinweis_idnr_gefluechtete_deutsch.pdf?__blob=publicationFile&v=3
+    publisher: Bundeszentralamt für Steuern
+    retrievedAt: 2026-11-21
+    section: Abschnitt B – Erstvergabe
+  - id: bzst-id
+    title: Steueridentifikationsnummer erhalten
+    url: https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html
+    publisher: Bundeszentralamt für Steuern
+    retrievedAt: 2026-11-21
+    section: Leistungsbeschreibung – automatische Zuteilung bei der ersten Anmeldung
+  - id: berlin-school-route
+    title: Willkommensklassen in Berlin
+    url: https://familienportal.berlin.de/artikel/willkommensklassen-in-berlin
+    publisher: Land Berlin · Berliner Familienportal
+    retrievedAt: 2026-11-21
+    section: Zielgruppe, Schritte zum Schulplatz und Koordinierungsstellen
+  - id: berlin-passport
+    title: Reisepass beantragen
+    url: https://service.berlin.de/dienstleistung/121151/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-21
+    section: Deutsche Staatsangehörigkeit und Ausstellung eines Reisepasses
+  - id: berlin-birth
+    title: Geburtsurkunde beantragen
+    url: https://service.berlin.de/dienstleistung/318960/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-21
+    section: Voraussetzungen und zuständiges Standesamt
+
+goals:
+  - id: register-residence
+    name: Wohnsitz anmelden
+    nameEn: Register my address
+    aliases:
+      - Anmeldung beim Bürgeramt
+      - Wohnung anmelden
+      - Einzug melden
+    description: Eine bezogene Wohnung bei einem Berliner Bürgeramt anmelden.
+  - id: school-place
+    name: Schulplatz finden
+    nameEn: Find a school place
+    aliases:
+      - Kind zur Schule anmelden
+      - Schulplatz für neu zugewanderte Kinder
+      - Willkommensklasse
+    description: Nach dem Zuzug den Schulplatz mit der zuständigen Berliner Stelle klären.
+
+services:
+  - id: residence-registration
+    name: Wohnung anmelden
+    nameEn: Register a residence
+    description: Nach dem tatsächlichen Einzug die Wohnung grundsätzlich binnen zwei Wochen beim Berliner Bürgeramt
+      anmelden. Eine fehlende oder verweigerte Wohnungsgeberbestätigung dort unverzüglich melden und nachreichen.
+    summary: >-
+      Wer in Berlin eine Wohnung bezieht, meldet sie in der Regel innerhalb von zwei Wochen beim
+      Bürgeramt an. Für die Anmeldung vor Ort sind gültige Ausweispapiere und die Bestätigung des
+      Wohnungsgebers vorgesehen. Fehlt die Bestätigung oder wird sie verweigert, melden Sie das
+      unverzüglich und reichen den Nachweis nach.
+    summaryEn: >-
+      After moving into a home in Berlin, you generally have two weeks to register it with the
+      citizens' office. For in-person registration, bring valid identity documents and confirmation
+      from the housing provider. If the confirmation is missing or refused, tell the office
+      immediately and submit it later.
+    url: https://service.berlin.de/dienstleistung/120686/
+    initiatedBy: applicant
+  - id: tax-id-allocation
+    name: Erstmalige Zuteilung der steuerlichen Identifikationsnummer
+    nameEn: Initial allocation of a tax identification number
+    description: Bei der ersten melderechtlichen Erfassung im Zuzugsfall übermittelt die Meldebehörde die Daten.
+      Das BZSt vergibt die IdNr automatisch und sendet das Mitteilungsschreiben an die übermittelte Meldeadresse.
+    summary: >-
+      Bei der ersten Anmeldung in Deutschland leitet die Meldebehörde die Daten an das
+      Bundeszentralamt für Steuern weiter. Das Amt weist die persönliche Steuer-ID automatisch zu
+      und schickt die Mitteilung an die gemeldete Anschrift.
+    summaryEn: >-
+      When you first register an address in Germany, the registration office sends your information
+      to the Federal Central Tax Office. It assigns your personal tax ID automatically and posts it
+      to your registered address.
+    url: https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html
+    initiatedBy: authority
+  - id: school-placement-newcomers
+    name: Schulplatzvermittlung durch die Koordinierungsstelle für Willkommensklassen
+    nameEn: School placement through the welcome-class coordination office
+    description: Bei der Koordinierungsstelle des Wohnbezirks den Schulplatz für ein neu zugewandertes schulpflichtiges
+      Kind mit fehlenden Deutschkenntnissen klären. Vorhandene Personalpapiere, Meldebescheinigung und Zeugnisse
+      mitbringen. Nach der Zuweisung erfolgt die Anmeldung direkt an der Schule.
+    summary: >-
+      Für neu zugewanderte schulpflichtige Kinder mit geringen Deutschkenntnissen vermittelt die
+      Koordinierungsstelle des Berliner Wohnbezirks einen Schulplatz. Nehmen Sie vorhandene
+      Ausweise, die Meldebescheinigung und bisherige Zeugnisse mit. Nach der Zuweisung melden Sie
+      das Kind an der Schule an.
+    summaryEn: >-
+      The local Berlin district coordination office arranges places for newly arrived children of
+      compulsory school age with limited German. Bring any available identity papers, registration
+      certificate and school records. Once assigned a place, enrol the child at the school.
+    url: https://familienportal.berlin.de/artikel/willkommensklassen-in-berlin
+    initiatedBy: applicant
+  - id: housing-provider-confirmation-issuance
+    name: Einzug durch den Wohnungsgeber bestätigen lassen
+    nameEn: Obtain confirmation of move-in from the housing provider
+    description: Den tatsächlichen Einzug vom Wohnungsgeber bestätigen lassen. Bei Untermiete ist der Hauptmieter
+      Wohnungsgeber.
+    summary: >-
+      Bitten Sie den Wohnungsgeber um eine Bestätigung des tatsächlichen Einzugs für die Anmeldung.
+      Bei einer Untermiete stellt die Person, die Ihnen die Wohnung untervermietet, die Bestätigung
+      aus.
+    summaryEn: >-
+      Ask your housing provider to confirm that you moved in so you can register your address. If
+      you sublet, the person subletting the home to you provides the confirmation.
+    url: https://www.gesetze-im-internet.de/bmg/__19.html
+    initiatedBy: applicant
+  - id: identity-document-issuance
+    name: Deutschen Reisepass beantragen
+    nameEn: Apply for a German passport
+    description: Belegter Ausstellungsweg für einen deutschen Reisepass bei deutscher Staatsangehörigkeit.
+      Bei ausländischen Ausweisen ist das jeweilige Ausstellungsverfahren zu klären.
+    summary: >-
+      Wer die deutsche Staatsangehörigkeit hat, kann beim Berliner Bürgeramt einen deutschen
+      Reisepass beantragen.
+    summaryEn: >-
+      German citizens can apply for a German passport at a Berlin citizens' office.
+    url: https://service.berlin.de/dienstleistung/121151/
+    initiatedBy: applicant
+  - id: birth-certificate-issuance
+    name: Geburtsurkunde beantragen
+    nameEn: Request a birth certificate
+    description: Für eine in Berlin beurkundete Geburt eine Urkunde beim Standesamt anfordern, das den Geburtseintrag
+      führt.
+    summary: >-
+      Eine Geburtsurkunde für eine bereits in Berlin beurkundete Geburt können Sie bei dem
+      Standesamt anfordern, das den Geburtseintrag führt.
+    summaryEn: >-
+      For a birth already registered in Berlin, request a birth certificate from the registry office
+      that holds the birth record.
+    url: https://service.berlin.de/dienstleistung/318960/
+    initiatedBy: applicant
+
+requirements:
+  - id: registration-after-moving
+    description: Die Anmeldepflicht setzt den tatsächlichen Einzug voraus. Die Anmeldung ist grundsätzlich
+      innerhalb von zwei Wochen nach dem Einzug fällig.
+    descriptionEn: The registration duty starts on moving in. Registration is generally due within two weeks
+      of moving in.
+  - id: registration-identity
+    description: Für die Anmeldung vor Ort die gültigen Identitätspapiere der umziehenden Personen im Original
+      vorlegen.
+    descriptionEn: For in-person registration, show the valid original identity papers of the people moving
+      in.
+  - id: registration-housing-confirmation
+    description: Die Wohnungsgeberbestätigung vorlegen. Fehlt sie oder wird sie verweigert, dies der Meldebehörde
+      unverzüglich mitteilen und die Bestätigung nachreichen. Bei Untermiete bestätigt der Hauptmieter den
+      Einzug.
+    descriptionEn: Provide the housing provider’s confirmation. If it is missing or refused, notify the registration
+      office without delay and submit the confirmation later. For a sublet the principal tenant confirms the
+      move.
+  - id: tax-id-initial-registration
+    description: Im Zuzugsfall stößt die erstmalige Erfassung im Melderegister die Datenübermittlung an das
+      BZSt an. Für den Graphen belegt die Meldebestätigung diesen Schritt.
+    descriptionEn: After arrival, initial entry in the residents’ register triggers transfer of data to the
+      Federal Central Tax Office. The registration confirmation represents this step in the graph.
+  - id: passport-german-citizenship
+    description: Der abgebildete Reisepass ist der deutsche Reisepass für Personen mit deutscher Staatsangehörigkeit.
+    descriptionEn: This route covers the German passport for German citizens.
+  - id: birth-certificate-berlin-register
+    description: Der Berliner Ausstellungsweg setzt einen Geburtseintrag beim zuständigen Standesamt voraus.
+    descriptionEn: The Berlin route requires a birth registration at the responsible registry office.
+
+evidence_lists:
+  - id: registration-id-evidence
+    description: Gültiges amtliches Identitätspapier für die Anmeldung vor Ort
+  - id: registration-housing-evidence
+    description: Wohnungsgeberbestätigung, bei Fehlen oder Verweigerung nachreichbar
+  - id: tax-id-registration-evidence
+    description: Amtliche Bestätigung als Beleg der Erstanmeldung im Zuzugsfall
+
+document_types:
+  - id: housing-provider-confirmation
+    name: Wohnungsgeberbestätigung
+    nameEn: Housing provider’s confirmation
+    description: Bestätigung des tatsächlichen Einzugs durch den Wohnungsgeber.
+  - id: registration-certificate
+    name: Amtliche Meldebestätigung
+    nameEn: Official confirmation of registration
+    description: Bestätigung der Anmeldung nach § 24 Abs. 2 BMG. Im Zuzugsfall dient sie im Graphen als Beleg
+      der erfolgten Erstanmeldung.
+  - id: school-placement-letter
+    name: Zuweisungsschreiben des Schulamtes
+    nameEn: School placement letter
+    description: Mitteilung des Schulamtes über die zugewiesene Schule.
+
+conditions:
+  - id: residence-moved-in
+    question: Sind Sie bereits in die Wohnung eingezogen?
+    questionEn: Have you already moved into the home?
+  - id: german-citizenship
+    question: Haben Sie die deutsche Staatsangehörigkeit?
+    questionEn: Do you hold German citizenship?
+  - id: birth-recorded-in-berlin
+    question: Wurde die Geburt bei einem Berliner Standesamt beurkundet?
+    questionEn: Was the birth recorded at a Berlin civil registry office?
+
+authorities:
+  - id: citizens-office
+    name: Berliner Bürgeramt
+    nameEn: Berlin citizens’ office
+    url: https://service.berlin.de/dienstleistung/120686/
+    region: Berlin
+  - id: federal-central-tax-office
+    name: Bundeszentralamt für Steuern (BZSt)
+    nameEn: Federal Central Tax Office
+    url: https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html
+    region: Berlin
+  - id: district-school-coordination
+    name: Bezirkliche Koordinierungsstelle für Willkommensklassen
+    nameEn: District coordination office for welcome classes
+    url: https://familienportal.berlin.de/artikel/willkommensklassen-in-berlin
+    region: Berlin
+  - id: housing-provider
+    name: Wohnungsgeber (bei Untermiete der Hauptmieter)
+    nameEn: Housing provider (principal tenant for a sublet)
+    url: https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_27092022_VII2201041418.htm
+    region: Berlin
+  - id: registry-office
+    name: Standesamt des Geburtenregisters
+    nameEn: Civil registry office holding the birth register
+    url: https://service.berlin.de/dienstleistung/318960/
+    region: Berlin
+
+relationships:
+  - type: ACHIEVES
+    from: residence-registration
+    to: register-residence
+    properties: {}
+  - type: HANDLED_BY
+    from: residence-registration
+    to: citizens-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: residence-registration
+    to: berlin-registration
+    properties: {}
+  - type: DESCRIBED_BY
+    from: residence-registration
+    to: bmg-move
+    properties: {}
+  - type: DESCRIBED_BY
+    from: residence-registration
+    to: bmg-confirmation
+    properties: {}
+  - type: DESCRIBED_BY
+    from: residence-registration
+    to: bmg-guidance
+    properties: {}
+  - type: DESCRIBED_BY
+    from: residence-registration
+    to: bmg-receipt
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: residence-registration
+    to: registration-after-moving
+    properties: {}
+  - type: ASKS
+    from: registration-after-moving
+    to: residence-moved-in
+    properties: {}
+  - type: SUPPORTED_BY
+    from: registration-after-moving
+    to: bmg-move
+    properties:
+      quote: innerhalb von zwei Wochen nach dem Einzug bei der Meldebehörde anzumelden
+  - type: HAS_REQUIREMENT
+    from: residence-registration
+    to: registration-identity
+    properties: {}
+  - type: ACCEPTS
+    from: registration-identity
+    to: registration-id-evidence
+    properties: {}
+  - type: INCLUDES
+    from: registration-id-evidence
+    to: id-document
+    properties: {}
+  - type: SUPPORTED_BY
+    from: registration-identity
+    to: berlin-registration
+    properties:
+      quote: 'Für die Anmeldung vor Ort: gültiger Personalausweis oder Reisepass'
+  - type: HAS_REQUIREMENT
+    from: residence-registration
+    to: registration-housing-confirmation
+    properties: {}
+  - type: ACCEPTS
+    from: registration-housing-confirmation
+    to: registration-housing-evidence
+    properties: {}
+  - type: INCLUDES
+    from: registration-housing-evidence
+    to: housing-provider-confirmation
+    properties:
+      canSubmitLater: true
+      sourceId: bmg-guidance
+  - type: SUPPORTED_BY
+    from: registration-housing-confirmation
+    to: bmg-guidance
+    properties:
+      quote: ist die Anmeldung trotzdem entgegenzunehmen und die Bestätigung nachzureichen
+  - type: SUPPORTED_BY
+    from: registration-housing-confirmation
+    to: bmg-confirmation
+    properties:
+      quote: so hat die meldepflichtige Person dies der Meldebehörde unverzüglich mitzuteilen
+  - type: ISSUES
+    from: residence-registration
+    to: registration-certificate
+    properties:
+      sourceId: bmg-receipt
+  - type: HANDLED_BY
+    from: tax-id-allocation
+    to: federal-central-tax-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: tax-id-allocation
+    to: bzst-id
+    properties: {}
+  - type: DESCRIBED_BY
+    from: tax-id-allocation
+    to: ao-tax-id
+    properties: {}
+  - type: DESCRIBED_BY
+    from: tax-id-allocation
+    to: bzst-first-id
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: tax-id-allocation
+    to: tax-id-initial-registration
+    properties: {}
+  - type: ACCEPTS
+    from: tax-id-initial-registration
+    to: tax-id-registration-evidence
+    properties: {}
+  - type: INCLUDES
+    from: tax-id-registration-evidence
+    to: registration-certificate
+    properties: {}
+  - type: SUPPORTED_BY
+    from: tax-id-initial-registration
+    to: bzst-id
+    properties:
+      quote: bei der ersten Anmeldung in Deutschland automatisch eine Steueridentifikationsnummer zugeteilt
+  - type: SUPPORTED_BY
+    from: tax-id-initial-registration
+    to: ao-tax-id
+    properties:
+      quote: Zum Zwecke der erstmaligen Zuteilung der Identifikationsnummer übermitteln die Meldebehörden
+  - type: ISSUES
+    from: tax-id-allocation
+    to: tax-id-letter
+    properties:
+      sourceId: bzst-first-id
+  - type: ACHIEVES
+    from: school-placement-newcomers
+    to: school-place
+    properties: {}
+  - type: HANDLED_BY
+    from: school-placement-newcomers
+    to: district-school-coordination
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: school-placement-newcomers
+    to: berlin-school-route
+    properties: {}
+  - type: DESCRIBED_BY
+    from: school-placement-newcomers
+    to: berlin-education-rules
+    properties: {}
+  - type: ISSUES
+    from: school-placement-newcomers
+    to: school-placement-letter
+    properties:
+      sourceId: berlin-education-rules
+  - type: HANDLED_BY
+    from: housing-provider-confirmation-issuance
+    to: housing-provider
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: housing-provider-confirmation-issuance
+    to: bmg-confirmation
+    properties: {}
+  - type: DESCRIBED_BY
+    from: housing-provider-confirmation-issuance
+    to: bmg-guidance
+    properties: {}
+  - type: ISSUES
+    from: housing-provider-confirmation-issuance
+    to: housing-provider-confirmation
+    properties:
+      sourceId: bmg-guidance
+  - type: HANDLED_BY
+    from: identity-document-issuance
+    to: citizens-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: identity-document-issuance
+    to: berlin-passport
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: identity-document-issuance
+    to: passport-german-citizenship
+    properties: {}
+  - type: ASKS
+    from: passport-german-citizenship
+    to: german-citizenship
+    properties: {}
+  - type: SUPPORTED_BY
+    from: passport-german-citizenship
+    to: berlin-passport
+    properties:
+      quote: Deutsche Staatsangehörigkeit
+  - type: ISSUES
+    from: identity-document-issuance
+    to: id-document
+    properties:
+      sourceId: berlin-passport
+  - type: HANDLED_BY
+    from: birth-certificate-issuance
+    to: registry-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: birth-certificate-issuance
+    to: berlin-birth
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: birth-certificate-issuance
+    to: birth-certificate-berlin-register
+    properties: {}
+  - type: ASKS
+    from: birth-certificate-berlin-register
+    to: birth-recorded-in-berlin
+    properties: {}
+  - type: SUPPORTED_BY
+    from: birth-certificate-berlin-register
+    to: berlin-birth
+    properties:
+      quote: Die Geburt wurde bei dem Standesamt, in dessen Bezirk die Person geboren wurde, bereits beurkundet.
+  - type: ISSUES
+    from: birth-certificate-issuance
+    to: birth-certificate
+    properties:
+      sourceId: berlin-birth

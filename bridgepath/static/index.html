@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161b26" media="(prefers-color-scheme: dark)">
+  <title>BridgePath</title>
+  <link rel="preload" href="/static/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- The stylesheet ID tells Cytoscape its container CSS is already supplied. -->
+  <link rel="stylesheet" href="/static/style.css" id="__________cytoscape_stylesheet">
+  <script defer src="/static/vendor/cytoscape.min.js"></script>
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conversation" data-text="skip">Skip to conversation</a>
+  <header class="site-header">
+    <div class="brand" dir="ltr" translate="no">
+      <svg class="mark" viewBox="0 0 32 20" aria-hidden="true" focusable="false">
+        <path d="M5 15 H14 L19 5 H27" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="5" cy="15" r="3.5"/><circle cx="27" cy="5" r="3.5"/>
+      </svg>
+      BridgePath
+    </div>
+    <div class="header-actions">
+      <div class="language">
+        <label for="language" class="visually-hidden" data-text="language">Language</label>
+        <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+          <circle cx="10" cy="10" r="7.25"/><path d="M2.75 10h14.5M10 2.75c2 2.1 3 4.5 3 7.25s-1 5.15-3 7.25c-2-2.1-3-4.5-3-7.25s1-5.15 3-7.25z"/>
+        </svg>
+        <select id="language">
+          <option value="de" lang="de">Deutsch</option>
+          <option value="en" lang="en" selected>English</option>
+          <option value="ar" lang="ar" dir="rtl">العربية</option>
+        </select>
+      </div>
+      <button id="close" class="quiet" type="button" data-text="close" hidden>Close case</button>
+      <button id="delete" class="quiet" type="button" data-text="delete" hidden>Delete case</button>
+      <button id="help" class="danger" type="button" aria-expanded="false" aria-controls="emergency" data-text="help">Urgent help</button>
+    </div>
+  </header>
+
+  <section id="emergency" class="crisis" aria-labelledby="emergency-title" hidden>
+    <h2 id="emergency-title" data-text="emergency">Emergency help in Germany</h2>
+    <p data-text="emergencyIntro">If you’re in immediate danger, call now. Both numbers are available 24/7.</p>
+    <ul class="contacts">
+      <li><a href="tel:112"><bdi dir="ltr">112</bdi> <span data-text="rescue">Fire and medical emergencies</span></a></li>
+      <li><a href="tel:110"><bdi dir="ltr">110</bdi> <span data-text="police">Police emergencies</span></a></li>
+    </ul>
+  </section>
+
+  <main class="workspace">
+    <section class="card chat" aria-labelledby="chat-title">
+      <div class="card-head">
+        <h1 id="chat-title" data-text="chat">Conversation</h1>
+        <span id="mode" class="mode" data-text="catalog">Berlin assistance catalog</span>
+      </div>
+
+      <div class="conversation-area">
+        <div id="conversation">
+          <p id="viewer-mode" class="data-path" role="status" data-text="viewerMode" hidden></p>
+          <div id="welcome">
+            <div class="intro">
+              <h2 data-text="welcome">Find your next step</h2>
+              <p data-text="purpose">Get help navigating family benefits, housing and settling in Berlin.</p>
+            </div>
+
+            <form id="start" autocomplete="off">
+              <div class="data-path">
+                <h3 data-text="data">Where your data goes</h3>
+                <p id="model" role="status" data-text="modelLoading">Checking where the model runs…</p>
+                <button id="model-retry" type="button" data-text="retry" hidden>Try again</button>
+                <p data-text="storage">The chat is held in memory. When saving is on, confirmed case details are stored unencrypted on this device. Use Delete case at any time to remove them.</p>
+              </div>
+              <label class="save">
+                <input id="save" name="save" type="checkbox" checked>
+                <span data-text="saveCase">Save case on this device</span>
+              </label>
+              <button class="primary" data-text="start" disabled>Start a case</button>
+            </form>
+
+            <form id="reopen" autocomplete="off">
+              <label for="case-input" data-text="reopen">Continue with a saved case ID</label>
+              <div class="row">
+                <input id="case-input" name="case_id" dir="auto" translate="no" required pattern="[A-Za-z0-9_\-]{1,128}" spellcheck="false" autocomplete="off">
+                <button data-text="open" disabled>Open</button>
+              </div>
+            </form>
+          </div>
+          <div id="messages" role="log" aria-labelledby="chat-title" hidden></div>
+        </div>
+        <button id="latest" type="button" data-text="latest" hidden>Latest message ↓</button>
+      </div>
+
+      <div class="composer">
+        <a id="plan-jump" class="plan-jump" href="#map" hidden></a>
+        <p id="status" role="status"></p>
+        <form id="send" hidden autocomplete="off">
+          <label for="message" class="visually-hidden" data-text="message">Your message</label>
+          <div class="field">
+            <textarea id="message" name="message" dir="auto" rows="1" required disabled data-placeholder="messageHint"></textarea>
+            <button class="primary icon-button" id="send-button">
+              <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                <path d="M3.5 10h12M10.5 5l5 5-5 5"/>
+              </svg>
+              <span class="visually-hidden" data-text="send">Send</span>
+            </button>
+          </div>
+        </form>
+      </div>
+      <div class="case-id" id="case-id" hidden>
+        <span data-text="caseId">Case ID</span> <code dir="ltr" translate="no"></code>
+        <button id="copy" class="quiet" type="button" data-text="copy">Copy</button>
+      </div>
+    </section>
+
+    <section id="map" class="plan-side" aria-labelledby="graph-heading" tabindex="-1">
+      <div id="result" class="card result" hidden></div>
+      <div class="plan-head">
+        <div class="row">
+          <h2 id="graph-heading" data-text="graph">Your plan</h2>
+          <p id="new-nodes" role="status"></p>
+        </div>
+        <div class="row" id="graph-actions" hidden>
+          <span id="views-label" class="visually-hidden" data-text="views">View</span>
+          <div class="views" id="views" role="tablist" aria-labelledby="views-label">
+            <button id="tab-steps" type="button" role="tab" aria-selected="true" aria-controls="steps" data-view="steps" data-text="viewSteps">Steps</button>
+            <button id="tab-plan" type="button" role="tab" aria-selected="false" aria-controls="network" tabindex="-1" data-view="plan" data-text="viewPlan">Plan</button>
+            <button id="tab-graph" type="button" role="tab" aria-selected="false" aria-controls="network" tabindex="-1" data-view="graph" data-text="viewGraph">Graph</button>
+          </div>
+          <button id="scope" class="quiet canvas-only" type="button" data-text="full">Full graph</button>
+          <button id="fit" class="quiet canvas-only" type="button" data-text="fit">Fit view</button>
+          <button id="query-toggle" class="quiet" type="button" data-text="showQuery" aria-expanded="false" aria-controls="query-panel">Show query</button>
+        </div>
+      </div>
+
+      <div class="card plan-body">
+        <p id="preview-note" class="preview-note" role="status"></p>
+        <div id="steps" role="tabpanel" aria-labelledby="tab-steps" hidden></div>
+        <div class="network" id="network" role="tabpanel" aria-labelledby="tab-plan" hidden>
+          <div id="graph" aria-hidden="true"></div>
+          <div id="explore" hidden>
+            <button id="explore-start" type="button" data-text="explore">Move and zoom the map</button>
+          </div>
+          <button id="explore-done" type="button" data-text="exploreDone" hidden>Done, scroll the page</button>
+          <div id="legend"></div>
+        </div>
+        <div id="empty">
+          <div>
+            <ol class="chain" aria-hidden="true">
+              <li data-text="laneGoal">Goal</li>
+              <li data-text="laneService">Service</li>
+              <li data-text="laneEvidence">Proof</li>
+              <li data-text="laneDocument">Document</li>
+            </ol>
+            <h3 data-text="graphEmpty">Your case takes shape here</h3>
+            <p data-text="graphHint">Goals, services and documents appear as you confirm case updates.</p>
+          </div>
+        </div>
+        <div id="graph-info" hidden>
+          <div id="details" aria-live="polite"></div>
+          <details id="node-list">
+            <summary data-text="nodeList">Browse graph nodes</summary>
+            <ul id="nodes"></ul>
+          </details>
+        </div>
+        <section id="query-panel" hidden aria-labelledby="query-title">
+          <h3 id="query-title" data-text="queryTitle">How Relate computes this plan</h3>
+          <p data-text="queryIntro">The plan is one Cypher query over the public catalog and your private case graph, both in a local Relate store.</p>
+          <p id="query-timing"></p>
+          <pre translate="no"><code id="query-cypher"></code></pre>
+          <div id="query-cli-row">
+            <p data-text="queryCli">Run the same query on your saved case with the Relate CLI, even while this page is open:</p>
+            <code id="query-cli" dir="ltr" translate="no"></code>
+            <button id="query-copy" type="button" data-text="copy">Copy</button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer data-text="footer">AI guidance for Berlin. Verify next steps with the responsible office.</footer>
+</body>
+</html>

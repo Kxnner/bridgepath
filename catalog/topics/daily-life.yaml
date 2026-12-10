@@ -1,0 +1,502 @@
+sources:
+  - id: berlin-ticket-info
+    title: Berechtigung zur Nutzung des Berlin-Ticket S
+    url: https://service.berlin.de/dienstleistung/121742/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-21
+    section: Voraussetzungen und erforderliche Unterlagen
+  - id: berlin-ticket-faq
+    title: Fragen und Antworten zur Nutzung des Berlin-Ticket S
+    url: https://www.berlin.de/sen/soziales/soziale-sicherung/bn-berlin-ticket-s/bn-berlin-ticket-s-faq-1268079.php
+    publisher: Land Berlin · Senatsverwaltung für Soziales
+    retrievedAt: 2026-11-21
+    section: Berechtigte und Nachweise zur Nutzung bis zum 1. Mai 2027
+  - id: bvg-ticket-sales
+    title: Berlin-Ticket S bei der BVG
+    url: https://www.bvg.de/de/abos-und-tickets/alle-tickets/zeitkarten/berlin-ticket-s
+    publisher: Berliner Verkehrsbetriebe (BVG)
+    retrievedAt: 2026-11-21
+    section: Ticketkauf über
+  - id: contribution-exemption
+    title: Empfänger von Sozialleistungen
+    url: https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen/empfaenger-von-sozialleistungen
+    publisher: ARD ZDF Deutschlandradio Beitragsservice
+    retrievedAt: 2026-11-21
+    section: Befreiungsgrund 403 c, Härtefälle, Antrag und erforderliche Nachweise
+  - id: contribution-decision
+    title: Rundfunkbeitrag – Wer kann sich befreien lassen und wer erhält eine Ermäßigung?
+    url: https://www.rundfunkbeitrag.de/presse-und-aktuelles/presse/rundfunkbeitrag-wer-kann-sich-befreien-lassen-und-wer-erhaelt-eine-ermaessigung
+    publisher: ARD ZDF Deutschlandradio Beitragsservice
+    retrievedAt: 2026-11-21
+    section: Befreiung von der Rundfunkbeitragspflicht – schriftliche Bestätigung
+  - id: zkg-account
+    title: § 31 ZKG – Anspruch auf Abschluss eines Basiskontovertrags
+    url: https://www.gesetze-im-internet.de/zkg/__31.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 31 Abs. 1 und 2
+  - id: zkg-form
+    title: Anlage 3 ZKG – Antrag auf Abschluss eines Basiskontovertrags
+    url: https://www.gesetze-im-internet.de/zkg/anlage_3.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: Nr. 1 und 2 – Antrag und Angaben zur Person
+  - id: zkg-existing-account
+    title: § 35 ZKG – Vorhandenes Zahlungskonto
+    url: https://www.gesetze-im-internet.de/zkg/__35.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 35 Abs. 1 und 2
+  - id: gwg-address
+    title: § 11 GwG – Identifizierung
+    url: https://www.gesetze-im-internet.de/gwg_2017/__11.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 11 Abs. 4 Nr. 1 Buchst. e
+  - id: gwg-identity
+    title: § 12 GwG – Überprüfung von Angaben zum Zweck der Identifizierung
+    url: https://www.gesetze-im-internet.de/gwg_2017/__12.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 12 Abs. 1 Satz 1 Nr. 1 und 5
+  - id: bank-identity-rules
+    title: Zahlungskonto-Identitätsprüfungsverordnung
+    url: https://www.gesetze-im-internet.de/zidpr_fv/BJNR618800016.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 1 Abs. 1
+  - id: bank-statement-law
+    title: Art. 248 § 10 EGBGB – Vereinbarung über die Form der Unterrichtung
+    url: https://www.gesetze-im-internet.de/bgbeg/art_248__10.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: Art. 248 § 10 Satz 2 – mindestens monatliche Unterrichtung
+
+goals:
+  - id: open-bank-account
+    name: Bankkonto eröffnen
+    nameEn: Open a bank account
+    aliases:
+      - Girokonto eröffnen
+      - Basiskonto beantragen
+    description: Ein Zahlungskonto mit grundlegenden Funktionen eröffnen.
+  - id: cheaper-transport
+    name: Günstiger mit Bus und Bahn fahren
+    nameEn: Pay less for public transport
+    aliases:
+      - Berlin-Ticket S
+      - Sozialticket
+    description: Mit dem Berliner Sozialticket vergünstigt den öffentlichen Nahverkehr nutzen.
+  - id: broadcast-fee-exemption
+    name: Vom Rundfunkbeitrag befreien lassen
+    nameEn: Get a broadcasting licence fee exemption
+    aliases:
+      - Rundfunkbeitragsbefreiung
+      - GEZ-Befreiung
+    description: Beim Beitragsservice eine Befreiung von der Rundfunkbeitragspflicht beantragen.
+
+services:
+  - id: berlin-ticket-s
+    name: Berlin-Ticket S
+    nameEn: Berlin Ticket S
+    description: Vergünstigtes Ticket für Berechtigte, etwa beim Bezug von Wohngeld oder SGB-II-Leistungen.
+      Für die Nutzung vollständigen Namen auf dem Ticket eintragen und den gültigen Berechtigungs- und Identitätsnachweis
+      mitführen. Die modellierten Nachweise gelten nach der Übergangsregelung bis zum 1. Mai 2027.
+    summary: >-
+      Das Berlin-Ticket S ist ein ermäßigtes Ticket etwa für Menschen mit Wohngeld oder
+      Grundsicherungsgeld. Tragen Sie den vollständigen Namen auf das Ticket ein und führen Sie bei
+      der Fahrt einen gültigen Berechtigungs- und Identitätsnachweis mit. Welche Nachweise aktuell
+      gelten, steht in der Berliner FAQ.
+    summaryEn: >-
+      The Berlin-Ticket S is a discounted ticket available, for example, to recipients of housing
+      benefit or basic income support. Put your full name on the ticket and carry valid proof of
+      eligibility and identity when travelling. Berlin's FAQ lists the evidence currently accepted.
+    url: https://service.berlin.de/dienstleistung/121742/
+    initiatedBy: applicant
+  - id: broadcast-fee-exemption-service
+    name: Befreiung von der Rundfunkbeitragspflicht
+    nameEn: Broadcasting licence fee exemption
+    description: Befreiung beim Beitragsservice beantragen. Der Katalog erfasst den Weg über bewilligtes Grundsicherungsgeld
+      nach dem SGB II. Der Nachweis muss Name, Leistung und Leistungszeitraum erkennen lassen.
+    summary: >-
+      Wenn Sie Grundsicherungsgeld nach dem SGB II erhalten, können Sie beim Beitragsservice eine
+      Befreiung vom Rundfunkbeitrag beantragen. Fügen Sie eine lesbare Kopie des Bescheids oder eine
+      Behördenbescheinigung bei, aus der Name, Leistung und Bezugszeitraum hervorgehen.
+    summaryEn: >-
+      If you receive basic income support under SGB II, you can apply to the broadcasting
+      contribution service for an exemption. Include a legible copy of the decision or an official
+      certificate showing your name, the benefit and the period it covers.
+    url: https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen/empfaenger-von-sozialleistungen
+    initiatedBy: applicant
+  - id: basic-account
+    name: Basiskonto
+    nameEn: Basic payment account
+    description: Basiskontovertrag bei einer Bank beantragen, die Zahlungskonten für Verbraucher anbietet.
+      Der Zugang umfasst auch berechtigte Menschen ohne festen Wohnsitz, Asylsuchende und Personen, die nicht
+      abgeschoben werden können. Ohne festen Wohnsitz kann unter den Voraussetzungen des GwG eine erreichbare
+      Postanschrift genügen. Ein bereits nutzbares Zahlungskonto in Deutschland kann ein Ablehnungsgrund sein.
+    summary: >-
+      Ein Basiskonto beantragen Sie bei einer Bank, die Zahlungskonten für Verbraucher anbietet. Die
+      Bank prüft die Identität. Der Zugang steht unter anderem auch Asylsuchenden und Menschen ohne
+      festen Wohnsitz offen. Ein bereits nutzbares Zahlungskonto in Deutschland kann ein
+      Ablehnungsgrund sein.
+    summaryEn: >-
+      Apply for a basic account at a bank that offers consumer payment accounts. The bank checks
+      your identity. Asylum seekers and people without a fixed address are among those who may
+      apply. An existing usable payment account in Germany can be grounds for refusal.
+    url: https://www.gesetze-im-internet.de/zkg/__31.html
+    initiatedBy: applicant
+  - id: account-statement-issuance
+    name: Kontoauszüge erhalten
+    nameEn: Obtain bank statements
+    description: Zahlungsvorgänge anhand der Unterrichtung durch das kontoführende Institut belegen. Die verfügbaren
+      Auszüge des bestehenden Kontos können einschlägige Zahlungen dokumentieren.
+    summary: >-
+      Kontoauszüge des eigenen Kreditinstituts zeigen Zahlungsvorgänge und können etwa beim Wohngeld
+      oder beim Jobcenter als Beleg dienen. Verwenden Sie die Auszüge für den geforderten Zeitraum.
+    summaryEn: >-
+      Statements from your bank show transactions and can serve as evidence for a housing benefit
+      claim or an application to the Jobcenter. Use statements covering the period requested.
+    url: https://www.gesetze-im-internet.de/bgbeg/art_248__10.html
+    initiatedBy: authority
+
+requirements:
+  - id: berlin-ticket-residence
+    description: Für die erfassten Ticketpfade ist der Hauptwohnsitz Berlin maßgeblich. Wer keinen festen Wohnsitz
+      hat, kann bei Leistungsbezug vom Land Berlin berechtigt sein.
+    descriptionEn: For the ticket routes modelled here, the main residence must be in Berlin. People without
+      a fixed address can qualify if they receive benefits from the State of Berlin.
+  - id: berlin-ticket-benefit
+    description: Bis zum 1. Mai 2027 genügt für die beiden Demo-Pfade der gültige Wohngeld- oder SGB-II-Leistungsbescheid.
+      Beim Wohngeld sind berücksichtigte Haushaltsmitglieder mitberechtigt. Weitere Nachweiswege stehen in
+      der Berliner FAQ.
+    descriptionEn: Until 1 May 2027, a valid housing benefit or SGB II award notice suffices for the two demo
+      routes. Household members counted for housing benefit also qualify. Other forms of evidence are described
+      in the Berlin FAQ.
+  - id: berlin-ticket-identity
+    description: Bei der Fahrt einen gültigen amtlichen Identitätsnachweis zum personalisierten Ticket und
+      zum Berechtigungsnachweis mitführen. Unter 16 Jahren kann laut ServicePortal der Schülerausweis verwendet
+      werden.
+    descriptionEn: Carry a valid official identity document together with the personalised ticket and eligibility
+      evidence. A student ID can be used by those under 16 according to Berlin's service portal.
+  - id: broadcast-basic-income-evidence
+    description: Für den SGB-II-Befreiungsgrund dem Antrag eine lesbare Kopie des Bewilligungsbescheids beifügen.
+      Der Beitragsservice akzeptiert auch eine geeignete Behördenbescheinigung.
+    descriptionEn: For the SGB II exemption ground, include a legible copy of the award notice with the application.
+      The Contribution Service also accepts suitable certification from the authority.
+  - id: basic-account-identity
+    description: Die Bank muss die Identität prüfen. Für die Demo ist ein gültiger amtlicher Ausweis mit Lichtbild
+      vorgesehen. Je nach Fall kommen weitere gesetzlich zugelassene Identitätsnachweise in Betracht.
+    descriptionEn: The bank must verify identity. For the demo, use a valid official photo ID. Other legally
+      permitted forms of identification may be appropriate depending on the case.
+
+evidence_lists:
+  - id: berlin-ticket-housing-evidence
+    description: Gültiger Wohngeldbescheid
+  - id: berlin-ticket-basic-income-evidence
+    description: Gültiger SGB-II-Bewilligungsbescheid
+  - id: berlin-ticket-id-evidence
+    description: Gültiger amtlicher Identitätsnachweis für die Nutzung
+  - id: berlin-ticket-student-id-evidence
+    description: Schülerausweis für die fahrende Person unter 16 Jahren
+  - id: broadcast-basic-income-notice-evidence
+    description: Kopie des SGB-II-Bewilligungsbescheids
+  - id: broadcast-basic-income-certificate-evidence
+    description: Lesbare Kopie der SGB-II-Bescheinigung des Jobcenters für den Beitragsservice
+  - id: basic-account-identity-evidence
+    description: Gültiger amtlicher Lichtbildausweis, etwa anerkannter Reisepass
+
+document_types:
+  - id: broadcast-exemption-confirmation
+    name: Bestätigung der Rundfunkbeitragsbefreiung
+    nameEn: Broadcasting licence fee exemption confirmation
+    description: Schriftliche Bestätigung über die gewährte Befreiung.
+  - id: basic-account-agreement
+    name: Basiskontovertrag
+    nameEn: Basic payment account agreement
+    description: Vertrag zwischen der Bank und der berechtigten Person über das Basiskonto.
+  - id: berlin-social-ticket
+    name: Personalisiertes Berlin-Ticket S
+    nameEn: Personalised Berlin Ticket S
+    description: Fahrausweis mit vollständigem Vor- und Nachnamen für die Nutzung mit den vorgeschriebenen
+      Nachweisen.
+
+conditions:
+  - id: ticket-passenger-under-16
+    question: Ist die Person, die mit dem Berlin-Ticket S fährt, jünger als 16 Jahre?
+    questionEn: Is the person travelling with the Berlin Ticket S under 16 years old?
+  - id: ticket-berlin-residence
+    question: Haben Sie Ihren Hauptwohnsitz in Berlin oder beziehen Sie ohne festen Wohnsitz Leistungen vom
+      Land Berlin?
+    questionEn: Is your main residence in Berlin, or do you receive benefits from the State of Berlin without
+      a fixed address?
+
+authorities:
+  - id: bank
+    name: Zahlungskonten anbietendes Kreditinstitut
+    nameEn: Bank offering payment accounts
+    url: https://www.gesetze-im-internet.de/zkg/__31.html
+    region: Berlin
+  - id: broadcast-contribution-service
+    name: ARD ZDF Deutschlandradio Beitragsservice
+    nameEn: ARD ZDF Deutschlandradio Contribution Service
+    url: https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen/empfaenger-von-sozialleistungen
+    region: Berlin
+  - id: berlin-transport-operator
+    name: Berliner Verkehrsbetriebe (BVG)
+    nameEn: Berlin public transport operator (BVG)
+    url: https://www.bvg.de/de/abos-und-tickets/alle-tickets/zeitkarten/berlin-ticket-s
+    region: Berlin
+
+relationships:
+  - type: ACHIEVES
+    from: berlin-ticket-s
+    to: cheaper-transport
+    properties: {}
+  - type: HANDLED_BY
+    from: berlin-ticket-s
+    to: berlin-transport-operator
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: berlin-ticket-s
+    to: berlin-ticket-info
+    properties: {}
+  - type: DESCRIBED_BY
+    from: berlin-ticket-s
+    to: berlin-ticket-faq
+    properties: {}
+  - type: DESCRIBED_BY
+    from: berlin-ticket-s
+    to: bvg-ticket-sales
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: berlin-ticket-s
+    to: berlin-ticket-residence
+    properties: {}
+  - type: ASKS
+    from: berlin-ticket-residence
+    to: ticket-berlin-residence
+    properties: {}
+  - type: SUPPORTED_BY
+    from: berlin-ticket-residence
+    to: berlin-ticket-info
+    properties:
+      quote: Hauptwohnsitz in Berlin oder Sie haben keinen festen Wohnsitz
+  - type: HAS_REQUIREMENT
+    from: berlin-ticket-s
+    to: berlin-ticket-benefit
+    properties: {}
+  - type: ACCEPTS
+    from: berlin-ticket-benefit
+    to: berlin-ticket-housing-evidence
+    properties: {}
+  - type: INCLUDES
+    from: berlin-ticket-housing-evidence
+    to: housing-benefit-notice
+    properties: {}
+  - type: ACCEPTS
+    from: berlin-ticket-benefit
+    to: berlin-ticket-basic-income-evidence
+    properties: {}
+  - type: INCLUDES
+    from: berlin-ticket-basic-income-evidence
+    to: basic-income-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: berlin-ticket-benefit
+    to: berlin-ticket-info
+    properties:
+      quote: Arbeitslosengeld II bzw. Sozialgeld (Hartz IV, Bürgergeld)
+  - type: SUPPORTED_BY
+    from: berlin-ticket-benefit
+    to: berlin-ticket-faq
+    properties:
+      quote: ein Leistungsbescheid einer Berliner Leistungsbehörde
+  - type: HAS_REQUIREMENT
+    from: berlin-ticket-s
+    to: berlin-ticket-identity
+    properties: {}
+  - type: ACCEPTS
+    from: berlin-ticket-identity
+    to: berlin-ticket-id-evidence
+    properties: {}
+  - type: INCLUDES
+    from: berlin-ticket-id-evidence
+    to: id-document
+    properties: {}
+  - type: SUPPORTED_BY
+    from: berlin-ticket-identity
+    to: berlin-ticket-info
+    properties:
+      quote: einen anderen amtlichen Identifikationsnachweis mit Passfoto
+  - type: ISSUES
+    from: berlin-ticket-s
+    to: berlin-social-ticket
+    properties:
+      sourceId: berlin-ticket-faq
+  - type: ACCEPTS
+    from: berlin-ticket-identity
+    to: berlin-ticket-student-id-evidence
+    properties:
+      whenYes: ticket-passenger-under-16
+  - type: ASKS
+    from: berlin-ticket-identity
+    to: ticket-passenger-under-16
+    properties: {}
+  - type: INCLUDES
+    from: berlin-ticket-student-id-evidence
+    to: student-id
+    properties: {}
+  - type: ACHIEVES
+    from: broadcast-fee-exemption-service
+    to: broadcast-fee-exemption
+    properties: {}
+  - type: HANDLED_BY
+    from: broadcast-fee-exemption-service
+    to: broadcast-contribution-service
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: broadcast-fee-exemption-service
+    to: contribution-exemption
+    properties: {}
+  - type: DESCRIBED_BY
+    from: broadcast-fee-exemption-service
+    to: contribution-decision
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: broadcast-fee-exemption-service
+    to: broadcast-basic-income-evidence
+    properties: {}
+  - type: ACCEPTS
+    from: broadcast-basic-income-evidence
+    to: broadcast-basic-income-notice-evidence
+    properties: {}
+  - type: INCLUDES
+    from: broadcast-basic-income-notice-evidence
+    to: basic-income-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: broadcast-basic-income-evidence
+    to: contribution-exemption
+    properties:
+      quote: >-
+        Grundsicherungsgeld (früher Bürgergeld) einschließlich Leistungen nach § 22 Sozialgesetzbuch
+        (SGB) II
+  - type: ISSUES
+    from: broadcast-fee-exemption-service
+    to: broadcast-exemption-confirmation
+    properties:
+      sourceId: contribution-decision
+  - type: SUPPORTED_BY
+    from: broadcast-basic-income-evidence
+    to: contribution-decision
+    properties:
+      quote: Kopie des entsprechenden Nachweises
+  - type: ACCEPTS
+    from: broadcast-basic-income-evidence
+    to: broadcast-basic-income-certificate-evidence
+    properties: {}
+  - type: INCLUDES
+    from: broadcast-basic-income-certificate-evidence
+    to: basic-income-contribution-certificate
+    properties: {}
+  - type: ACHIEVES
+    from: basic-account
+    to: open-bank-account
+    properties: {}
+  - type: HANDLED_BY
+    from: basic-account
+    to: bank
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: basic-account
+    to: zkg-account
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-account
+    to: zkg-form
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-account
+    to: gwg-address
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-account
+    to: gwg-identity
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-account
+    to: bank-identity-rules
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-account
+    to: zkg-existing-account
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: basic-account
+    to: basic-account-identity
+    properties: {}
+  - type: ACCEPTS
+    from: basic-account-identity
+    to: basic-account-identity-evidence
+    properties: {}
+  - type: INCLUDES
+    from: basic-account-identity-evidence
+    to: id-document
+    properties: {}
+  - type: SUPPORTED_BY
+    from: basic-account-identity
+    to: gwg-identity
+    properties:
+      quote: eines gültigen amtlichen Ausweises, der ein Lichtbild des Inhabers enthält
+  - type: ISSUES
+    from: basic-account
+    to: basic-account-agreement
+    properties:
+      sourceId: zkg-account
+  - type: HANDLED_BY
+    from: account-statement-issuance
+    to: bank
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: account-statement-issuance
+    to: bank-statement-law
+    properties: {}
+  - type: DESCRIBED_BY
+    from: account-statement-issuance
+    to: ba-basic-income
+    properties: {}
+  - type: DESCRIBED_BY
+    from: account-statement-issuance
+    to: berlin-housing
+    properties: {}
+  - type: DESCRIBED_BY
+    from: account-statement-issuance
+    to: berlin-education-form
+    properties: {}
+  - type: ISSUES
+    from: account-statement-issuance
+    to: bank-statements
+    properties:
+      sourceId: bank-statement-law
+  - type: ISSUES
+    from: account-statement-issuance
+    to: rent-payment-proof
+    properties:
+      sourceId: berlin-housing
+  - type: ISSUES
+    from: account-statement-issuance
+    to: child-benefit-payment-proof
+    properties:
+      sourceId: ba-child-benefit-number

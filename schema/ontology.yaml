@@ -1,0 +1,296 @@
+schema: https://neo4j.com/docs/ontology-graph-spec/1.1.0/schema.json
+version: "0.1.0"
+id: bridgepath
+name: BridgePath
+description: Berlin public services catalog with local cases and document-based evidence routes.
+nodes:
+  CatalogItem:
+    label: CatalogItem
+    description: Shared label for public catalog entries.
+    aliases: [Katalogeintrag, Catalog entry]
+    properties:
+      id: &id {type: STRING, description: Stable unique domain ID in kebab case., must_exist: true, unique: true, key: true}
+  Goal:
+    labels: {identifier: Goal, implied: [CatalogItem]}
+    description: The person's goal in plain language.
+    aliases: [Ziel, Objective]
+    properties:
+      id: *id
+      name: &name {type: STRING, description: German name., must_exist: true}
+      nameEn: &nameEn {type: STRING, description: English name., must_exist: true}
+      aliases: {type: "LIST<STRING>", description: Search terms and synonyms for the goal., must_exist: true}
+      description: &description {type: STRING, description: German description., must_exist: true}
+      topic: &topic {type: STRING, description: Catalog topic filename without its extension., must_exist: false}
+  Service:
+    labels: {identifier: Service, implied: [CatalogItem]}
+    description: Public service or documented procedural step.
+    aliases: [Leistung, PublicService]
+    properties:
+      id: *id
+      name: *name
+      nameEn: *nameEn
+      description: *description
+      summary: {type: STRING, description: German summary of the linked sources. Required in the curated catalog.}
+      summaryEn: {type: STRING, description: English summary. Required in the curated catalog.}
+      url: &url {type: STRING, description: Link to the responsible authority or published information., must_exist: true}
+      leikaKey: {type: STRING, description: Identifier in the public administration service catalog (Leistungskatalog)., must_exist: false}
+      initiatedBy: {type: STRING, description: Who initiates the step., must_exist: true, one_of: [applicant, authority]}
+      topic: *topic
+  Requirement:
+    labels: {identifier: Requirement, implied: [CatalogItem]}
+    description: Individual requirement. All requirements for a service apply together.
+    aliases: [Voraussetzung, Anforderung]
+    properties:
+      id: *id
+      description: *description
+      descriptionEn: {type: STRING, description: English description., must_exist: true}
+      assessmentOnly: {type: BOOLEAN, description: The authority assesses this requirement. The application can start in the meantime.}
+  EvidenceTypeList:
+    labels: {identifier: EvidenceTypeList, implied: [CatalogItem]}
+    description: One accepted alternative. Every document in the list is required for that alternative.
+    aliases: [Nachweisliste, Evidence alternative]
+    properties:
+      id: *id
+      description: *description
+  DocumentType:
+    labels: {identifier: DocumentType, implied: [CatalogItem]}
+    description: Type of document accepted as evidence.
+    aliases: [Dokumenttyp, EvidenceType]
+    properties:
+      id: *id
+      name: *name
+      nameEn: *nameEn
+      description: *description
+      benefitRole: {type: STRING, description: Shared role for documents that can replace one another in a case.}
+  Condition:
+    labels: {identifier: Condition, implied: [CatalogItem]}
+    description: Condition resolved by asking a question.
+    aliases: [Bedingung, Eligibility question]
+    properties:
+      id: *id
+      question: {type: STRING, description: German question text., must_exist: true}
+      questionEn: {type: STRING, description: English question text., must_exist: true}
+  Authority:
+    labels: {identifier: Authority, implied: [CatalogItem]}
+    description: Authority responsible for a service or issuance route.
+    aliases: [Zuständige Stelle, PublicOrganisation]
+    properties:
+      id: *id
+      name: *name
+      nameEn: *nameEn
+      url: *url
+      region: &region {type: STRING, description: Geographic scope., must_exist: true}
+  Contact:
+    labels: {identifier: Contact, implied: [CatalogItem]}
+    description: Emergency or counseling contact.
+    aliases: [Kontakt, Helpline]
+    properties:
+      id: *id
+      name: *name
+      phone: {type: STRING, description: Telephone number including area code., must_exist: true}
+      url: *url
+      kind: {type: STRING, description: Type of contact., must_exist: true, one_of: [emergency, counseling]}
+      hours: {type: STRING, description: Availability and consultation hours., must_exist: true}
+      crisisKinds: {type: "LIST<STRING>", description: Crisis categories routed to this contact.}
+      quote: {type: STRING, description: Verbatim evidence from the specified contact page.}
+  Source:
+    labels: {identifier: Source, implied: [CatalogItem]}
+    description: Published evidence, such as legislation or an official website.
+    aliases: [Quelle, Provenance]
+    properties:
+      id: *id
+      title: {type: STRING, description: Publication title., must_exist: true}
+      url: *url
+      publisher: {type: STRING, description: Publisher., must_exist: true}
+      retrievedAt: {type: DATE, description: Source retrieval date., must_exist: true}
+      section: {type: STRING, description: Location within the publication., must_exist: true}
+  CatalogMeta:
+    labels: {identifier: CatalogMeta, implied: [CatalogItem]}
+    description: Catalog version stamp.
+    aliases: [Katalogstand, Catalog metadata]
+    properties:
+      id: *id
+      version: {type: STRING, description: Curated catalog version., must_exist: true}
+      region: *region
+      builtAt: {type: DATE, description: Catalog build date in UTC., must_exist: true}
+      contentHash: {type: STRING, description: SHA-256 of the canonical JSON for all nodes and edges. This identifies the catalog contents., must_exist: true}
+  Case:
+    label: Case
+    description: Local case for a family or individual.
+    aliases: [Fall, Household case]
+    properties:
+      caseId: {type: STRING, description: Stable local case ID., must_exist: true, unique: true, key: true}
+      createdAt: {type: ZONED DATETIME, description: Case creation timestamp., must_exist: true}
+      language: {type: STRING, description: Preferred language for the case., must_exist: true}
+  Answer:
+    label: Answer
+    description: Local versioned answer to a condition.
+    aliases: [Antwort, Recorded response]
+    properties:
+      answerId: {type: STRING, description: Stable local answer ID., must_exist: true, unique: true, key: true}
+      value: {type: STRING, description: Recorded value., must_exist: true, one_of: ["yes", "no", "unknown"]}
+      recordedAt: &recordedAt {type: ZONED DATETIME, description: Recording timestamp., must_exist: true}
+      closedAt: {type: ZONED DATETIME, description: Timestamp when a correction superseded this record., must_exist: false}
+  Fact:
+    label: Fact
+    description: Versioned fact recording whether a document is held.
+    properties:
+      factId: {type: STRING, description: Stable local fact ID., must_exist: true, unique: true, key: true}
+      kind: {type: STRING, description: Fact type., must_exist: true, one_of: [holds]}
+      documentTypeId: {type: STRING, description: Domain ID of the document type., must_exist: true}
+      value: {type: BOOLEAN, description: The document is held., must_exist: true}
+      recordedAt: *recordedAt
+      closedAt: {type: ZONED DATETIME, description: Timestamp when this record was superseded.}
+relationships:
+  ACHIEVES:
+    type: ACHIEVES
+    from: {node: Service}
+    to: {node: Goal, min_count: 1}
+    description: A service achieves a goal.
+    aliases: [erfüllt Ziel, achieves goal]
+  HAS_REQUIREMENT:
+    type: HAS_REQUIREMENT
+    from: {node: Service}
+    to: {node: Requirement, min_count: 1}
+    description: The requirement applies to the service.
+    aliases: [setzt voraus, requires]
+  ACCEPTS:
+    type: ACCEPTS
+    from: {node: Requirement}
+    to: {node: EvidenceTypeList, min_count: 1}
+    description: An evidence list is one accepted alternative for a requirement.
+    aliases: [akzeptiert Alternative, accepts evidence]
+    properties:
+      whenYes: {type: STRING, description: ID of a condition linked by ASKS. The list applies only when the answer is yes.}
+  INCLUDES:
+    type: INCLUDES
+    from: {node: EvidenceTypeList, min_count: 1}
+    to: {node: DocumentType}
+    description: A document belongs to an evidence list.
+    aliases: [enthält Nachweis, contains document]
+    properties:
+      canSubmitLater: {type: BOOLEAN, description: The document can be submitted after the process starts.}
+      sourceId: &sourceId {type: STRING, description: Domain ID of the supporting Source node.}
+  ASKS:
+    type: ASKS
+    from: {node: Requirement}
+    to: {node: Condition, min_count: 1}
+    description: A question establishes the requirement or whether an evidence list applies.
+    aliases: [erfragt, asks about]
+  ISSUES:
+    type: ISSUES
+    from: {node: Service}
+    to: {node: DocumentType}
+    description: The service issues the document.
+    aliases: [stellt aus, produces document]
+    properties:
+      sourceId: {<<: *sourceId, must_exist: true}
+  HANDLED_BY:
+    type: HANDLED_BY
+    from: {node: Service, min_count: 1}
+    to: {node: Authority}
+    description: The authority is responsible for the service.
+    aliases: [zuständig, handled by]
+    properties:
+      region: *region
+  EXCLUDES:
+    type: EXCLUDES
+    from: {node: Service}
+    to: {node: Service}
+    description: Guidance on a possible exclusion between services.
+    aliases: [schließt aus, exclusion]
+    properties:
+      note: &note {type: STRING, description: Guidance with conditions and exceptions., must_exist: true}
+      sourceId: {<<: *sourceId, must_exist: true}
+  HAS_PRIORITY_OVER:
+    type: HAS_PRIORITY_OVER
+    from: {node: Service}
+    to: {node: Service}
+    description: Guidance on which service to assess first.
+    aliases: [hat Vorrang, priority]
+    properties:
+      note: *note
+      sourceId: {<<: *sourceId, must_exist: true}
+  SUPPORTED_BY:
+    type: SUPPORTED_BY
+    from: {node: Requirement, min_count: 1}
+    to: {node: Source}
+    description: The source supports the requirement.
+    aliases: [belegt durch, supported by]
+    properties:
+      quote: {type: STRING, description: Short quotation from the source., must_exist: true}
+  DESCRIBED_BY:
+    type: DESCRIBED_BY
+    from: {node: Service, min_count: 1}
+    to: {node: Source}
+    description: The source describes the service or its procedure.
+    aliases: [beschrieben durch, documented in]
+    properties:
+      quote: {type: STRING, description: Short verbatim quotation from the source.}
+  ADVICE_FROM:
+    type: ADVICE_FROM
+    from: {node: Requirement}
+    to: {node: Contact}
+    description: The contact advises on the unresolved requirement.
+    aliases: [Beratung bei, advice from]
+  HAS_GOAL:
+    type: HAS_GOAL
+    from: {node: Case}
+    to: {node: Goal}
+    description: The case pursues the goal.
+    aliases: [verfolgt Ziel, pursues goal]
+    properties:
+      since: &since {type: ZONED DATETIME, description: Timestamp from which the relationship applies., must_exist: true}
+  HOLDS:
+    type: HOLDS
+    from: {node: Case}
+    to: {node: DocumentType}
+    description: The case holds the document.
+    aliases: [hat Dokument, holds evidence]
+    properties:
+      since: *since
+      recordedAt: *recordedAt
+  STARTED:
+    type: STARTED
+    from: {node: Case}
+    to: {node: Service}
+    description: The case has started the step.
+    aliases: [begonnen, in progress]
+    properties:
+      at: &at {type: ZONED DATETIME, description: Event timestamp., must_exist: true}
+  COMPLETED:
+    type: COMPLETED
+    from: {node: Case}
+    to: {node: Service}
+    description: The case has completed the step.
+    aliases: [erledigt, completed]
+    properties:
+      at: *at
+  GAVE:
+    type: GAVE
+    from: {node: Case}
+    to: {node: Answer, count: 1}
+    description: The answer belongs to the case.
+    aliases: [gab Antwort, recorded response]
+  ANSWERS:
+    type: ANSWERS
+    from: {node: Answer, count: 1}
+    to: {node: Condition}
+    description: An answer resolves its associated condition.
+    aliases: [beantwortet, answers question]
+  SUPERSEDES:
+    type: SUPERSEDES
+    from: {node: Answer, max_count: 1}
+    to: {node: Answer, max_count: 1}
+    description: The new answer corrects an earlier answer to the same condition in the same case.
+    aliases: [ersetzt, corrects]
+  HAS_FACT:
+    type: HAS_FACT
+    from: {node: Case}
+    to: {node: Fact, count: 1}
+    description: The fact belongs to the case.
+  FACT_SUPERSEDES:
+    type: SUPERSEDES
+    from: {node: Fact}
+    to: {node: Fact}
+    description: The new document fact supersedes an earlier fact in the same case.

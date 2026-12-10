@@ -1,0 +1,1071 @@
+sources:
+  - id: estg-eligible
+    title: § 62 EStG – Anspruchsberechtigte
+    url: https://www.gesetze-im-internet.de/estg/__62.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 62 Abs. 1 Sätze 2 und 3 sowie Abs. 2
+  - id: estg-child
+    title: § 63 EStG – Kinder
+    url: https://www.gesetze-im-internet.de/estg/__63.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 63 Abs. 1 Sätze 3 und 4
+  - id: estg-decision
+    title: § 70 EStG – Festsetzung und Zahlung des Kindergeldes
+    url: https://www.gesetze-im-internet.de/estg/__70.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 70 Abs. 1 Satz 1
+  - id: ba-child-benefit-proof
+    title: Nachweise und Bescheinigungen für Kindergeld
+    url: https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld/nachweise-einreichen
+    publisher: Bundesagentur für Arbeit · Familienkasse
+    retrievedAt: 2026-11-21
+    section: Nachweise für Kinder unter 18 Jahren
+  - id: ba-child-benefit-form
+    title: Antrag auf Kindergeld (KG 1)
+    url: https://www.arbeitsagentur.de/datei/kg1-antrag-kindergeld_ba017202.pdf
+    publisher: Bundesagentur für Arbeit · Familienkasse
+    retrievedAt: 2026-11-21
+    section: Seite 1 des Antrags und Hinweise zu Punkt 1 und 2
+  - id: ba-family-office
+    title: Familienkasse Berlin-Brandenburg
+    url: https://www.arbeitsagentur.de/vor-ort/familienkasse/familienkasse-berlin-brandenburg-berlin.html
+    publisher: Bundesagentur für Arbeit · Familienkasse
+    retrievedAt: 2026-11-21
+    section: Kindergeld und Kinderzuschlag sowie Sonderzuständigkeiten
+  - id: bkgg-supplement
+    title: § 6a BKGG – Kinderzuschlag
+    url: https://www.gesetze-im-internet.de/bkgg_1996/__6a.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 6a Abs. 1, 1a und 8
+  - id: ba-supplement-form
+    title: Antrag auf Kinderzuschlag (KiZ 1)
+    url: https://www.arbeitsagentur.de/datei/kiz1-antrag_ba036540.pdf
+    publisher: Bundesagentur für Arbeit · Familienkasse
+    retrievedAt: 2026-11-21
+    section: Antragskopf – Kindergeldnummer und Einreichung bei der Familienkasse
+  - id: ba-supplement-annex
+    title: Anlage Antragsteller(in) und Partner(in) zum Antrag auf Kinderzuschlag (KiZ 1-AnA)
+    url: https://www.arbeitsagentur.de/datei/kiz1-ana_ba034980.pdf
+    publisher: Bundesagentur für Arbeit · Familienkasse
+    retrievedAt: 2026-11-21
+    section: Seite 1 – andere Geldleistung und Wohnkosten zur Miete
+  - id: ba-supplement-notes
+    title: Hinweisblatt zum Antrag auf Kinderzuschlag (KiZ 1-H)
+    url: https://www.arbeitsagentur.de/datei/kiz1-hinweise_ba045000.pdf
+    publisher: Bundesagentur für Arbeit · Familienkasse
+    retrievedAt: 2026-11-21
+    section: Seite 2 – Bescheid, Seite 3 Nr. 5 – Wohnkosten, Seite 4 Nr. 8 – Einnahmen
+  - id: sgb-trip
+    title: § 28 SGB II – Bedarfe für Bildung und Teilhabe
+    url: https://www.gesetze-im-internet.de/sgb_2/__28.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 28 Abs. 1 und 2
+  - id: bkgg-education
+    title: § 6b BKGG – Leistungen für Bildung und Teilhabe
+    url: https://www.gesetze-im-internet.de/bkgg_1996/__6b.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-21
+    section: § 6b Abs. 1 und 2
+  - id: berlin-education
+    title: Leistungen nach dem Bildungs- und Teilhabepaket beantragen
+    url: https://service.berlin.de/dienstleistung/324466/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-21
+    section: Erforderliche Unterlagen, berlinpass-BuT und Hinweise zur Zuständigkeit
+  - id: berlin-trip-guide
+    title: Merkblatt zur Kostenübernahme von mehrtägigen Schülerfahrten
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/fachinfo-schule/but-merkblatt-klassenfahrt.pdf?ts=1707289712
+    publisher: Land Berlin · Senatsverwaltung für Bildung, Jugend und Familie
+    retrievedAt: 2026-11-22
+    section: Abschnitte 1 bis 4 – Zuständigkeit, Anträge und Schul 174
+  - id: berlin-school-attendance
+    title: Schulbescheinigung und berlinpass
+    url: https://www.berlin.de/jobcenter-neukoelln/arbeitsvermittlung/unter-25-jahre/schulbescheinigung-und-berlinpass/
+    publisher: Land Berlin · Jobcenter Berlin Neukölln
+    retrievedAt: 2026-11-21
+    section: Schulbescheinigung – Schulsekretariat
+  - id: berlin-student-id
+    title: Ausführungsvorschriften über Schülerausweise
+    url: https://www.berlin.de/sen/bildung/schule/rechtsvorschriften/mdb-sen-bildung-rechtsvorschriften-av_schuelerausweise.pdf?ts=1681454461
+    publisher: Land Berlin · Senatsverwaltung für Bildung
+    retrievedAt: 2026-11-21
+    section: Nr. 1 Abs. 1 und Nr. 3 Abs. 1
+
+goals:
+  - id: school-trip-support
+    name: Unterstützung für die Klassenfahrt bekommen
+    nameEn: Get help with school trip costs
+    aliases:
+      - Klassenfahrt bezahlen
+      - Kostenübernahme für Klassenfahrt
+      - Bildung und Teilhabe für Klassenfahrt
+    description: Übernahme der Kosten einer mehrtägigen Klassenfahrt im Rahmen der schulrechtlichen Bestimmungen.
+  - id: child-benefit-goal
+    name: Kindergeld erhalten
+    nameEn: Receive child benefit
+    aliases:
+      - Kindergeld beantragen
+      - Familienkasse
+    description: Kindergeld für ein minderjähriges Kind bei der Familienkasse beantragen und erhalten.
+
+services:
+  - id: child-benefit
+    name: Kindergeld
+    nameEn: Child benefit
+    description: Kindergeld nach dem EStG bei der Familienkasse beantragen. Erfasst ist der Demo-Fall eines
+      minderjährigen, im Ausland geborenen Kindes. Für die Prüfung die Steuer-IDs der berechtigten Person und
+      des Kindes mitteilen, soweit im Fall erforderlich. Das Papierformular kann bei noch nicht vergebener
+      IdNr eingereicht werden.
+    summary: >-
+      Kindergeld nach dem EStG beantragen Sie bei der Familienkasse. Bei einem im Ausland geborenen
+      Kind legen Sie eine Kopie der Geburtsurkunde oder einen anderen amtlichen Geburtsnachweis bei.
+      Im Papierantrag tragen Sie die bereits vergebenen Steuer-IDs ein. Aufenthaltsbezogene
+      Voraussetzungen prüft die Familienkasse.
+    summaryEn: >-
+      Apply for child benefit under the Income Tax Act through the Family Benefits Office. For a
+      child born abroad, include a copy of the birth certificate or another official record of the
+      birth. Enter any tax IDs already assigned on the paper form. The office checks
+      residence-related conditions.
+    url: https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld/nachweise-einreichen
+    initiatedBy: applicant
+  - id: child-supplement
+    name: Kinderzuschlag
+    nameEn: Child supplement
+    description: Die Familienkasse prüft den Kinderzuschlag unter anderem anhand der Haushaltsverhältnisse,
+      des Kindergeldanspruchs, des Einkommens und der Wohnkosten. Bei der Bedarfsprüfung kann voraussichtliches
+      Wohngeld berücksichtigt werden.
+    summary: >-
+      Kinderzuschlag können Eltern bei der Familienkasse für unverheiratete oder nicht verpartnerte
+      Kinder unter 25 im eigenen Haushalt beantragen. Die Familienkasse prüft unter anderem den
+      Kindergeldanspruch, die Wohnkosten und das Einkommen der sechs Monate vor Beginn des
+      Bewilligungszeitraums.
+    summaryEn: >-
+      Parents can apply to the Family Benefits Office for the supplementary child allowance for
+      children under 25 in their household who are neither married nor in a registered civil
+      partnership. The office checks child benefit entitlement, housing costs and income in the six
+      months before the award period starts.
+    url: https://www.arbeitsagentur.de/datei/kiz1-antrag_ba036540.pdf
+    initiatedBy: applicant
+  - id: but-school-trip-housing-supplement
+    name: Bildung und Teilhabe – mehrtägige Klassenfahrt bei Wohngeld oder Kinderzuschlag
+    nameEn: Education and participation – multi-day school trip with housing benefit or child supplement
+    description: Kostenübernahme für eine mehrtägige Klassenfahrt gesondert bei der Wohngeldstelle des Wohnbezirks
+      beantragen. Bei Wohngeld zählt die Berücksichtigung im Haushalt nach § 6b BKGG. Bei Kinderzuschlag muss
+      das Kind im Haushalt leben. Der Kindergeldanspruch oder ein gleichgestellter Anspruch wird zusätzlich
+      geprüft. Der Bildungsbedarf gilt für Schülerinnen und Schüler unter 25 Jahren ohne Ausbildungsvergütung.
+    summary: >-
+      Für eine mehrtägige Klassenfahrt stellen Familien mit Wohngeld oder Kinderzuschlag einen
+      gesonderten Antrag bei der Wohngeldstelle ihres Wohnbezirks. Die Schule bestätigt die Fahrt
+      auf dem Formular Schul 174. Die Wohngeldstelle prüft unter anderem den Kindergeldanspruch oder
+      eine gleichgestellte Leistung und die Zugehörigkeit zum Haushalt.
+    summaryEn: >-
+      Families receiving housing benefit or the supplementary child allowance apply separately to
+      their district housing benefit office for help with a multi-day school trip. The school
+      confirms the trip on form Schul 174. The office checks household membership and entitlement to
+      child benefit or an equivalent payment, among other factors.
+    url: https://service.berlin.de/dienstleistung/324466/
+    initiatedBy: applicant
+  - id: but-school-trip-basic-income
+    name: Bildung und Teilhabe – mehrtägige Klassenfahrt bei Grundsicherungsgeld
+    nameEn: Education and participation – multi-day school trip with basic income support
+    description: Bei laufendem Grundsicherungsgeld den konkreten Klassenfahrtbedarf beim Jobcenter mit dem
+      von der Schule bestätigten Vordruck Schul 174 nachweisen. Der SGB-II-Antrag umfasst die Klassenfahrt
+      dem Grunde nach. Der Bildungsbedarf gilt für Schülerinnen und Schüler unter 25 Jahren ohne Ausbildungsvergütung.
+    summary: >-
+      Bei laufendem Grundsicherungsgeld melden Sie die Kosten einer mehrtägigen Klassenfahrt beim
+      Jobcenter. Der Grundantrag deckt diese Leistung bereits dem Grunde nach ab. Reichen Sie für
+      die konkrete Fahrt den von der Schule bestätigten Vordruck Schul 174 ein.
+    summaryEn: >-
+      If you already receive basic income support, submit the costs of a multi-day school trip to
+      the Jobcenter. The main application already covers this type of assistance. Submit form Schul
+      174, confirmed by the school, as evidence for the particular trip.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/fachinfo-schule/but-merkblatt-klassenfahrt.pdf?ts=1707289712
+    initiatedBy: applicant
+  - id: but-school-trip-direct-jobcenter
+    name: Bildung und Teilhabe – direkte Klassenfahrtprüfung ohne laufenden Leistungsbezug
+    nameEn: Education and participation – direct school trip assessment without ongoing benefits
+    description: Familien ohne laufenden Bezug der im Berliner Merkblatt genannten Leistungen können
+      sich bei geringem Einkommen direkt an das Jobcenter ihres Wohnbezirks wenden. Das Jobcenter
+      prüft, ob die Familie die konkreten Fahrtkosten ganz oder teilweise selbst decken kann.
+      Für die mehrtägige Fahrt dient der von der Schule bestätigte Vordruck Schul 174 als Nachweis.
+    summary: >-
+      Familien mit wenig Einkommen ohne laufenden Bezug von Grundsicherungsgeld, Sozialhilfe,
+      Wohngeld, Kinderzuschlag oder Asylbewerberleistungen wenden sich an das Jobcenter im
+      Wohnbezirk. Das Jobcenter prüft, ob sie die Kosten ganz oder teilweise selbst tragen können.
+      Die Schule belegt die Fahrt und die Kosten mit Schul 174.
+    summaryEn: >-
+      Low-income families receiving none of basic income support, social assistance, housing
+      benefit, supplementary child allowance or asylum seeker benefits can contact their district
+      Jobcenter. It checks how much of the trip they can afford. The school confirms the trip and
+      costs on form Schul 174.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/fachinfo-schule/but-merkblatt-klassenfahrt.pdf?ts=1707289712
+    initiatedBy: applicant
+  - id: school-trip-confirmation-issuance
+    name: Schulnachweis zur Klassenfahrt (Schul 174) ausfüllen lassen
+    nameEn: Have the school certify the school trip (Schul 174)
+    description: Die fahrtenleitende Lehrkraft bestätigt die Angaben zur mehrtägigen und genehmigten Schülerfahrt
+      auf dem Vordruck Schul 174.
+    summary: >-
+      Für den Antrag auf Übernahme der Kosten einer mehrtägigen Klassenfahrt gibt es den Vordruck
+      Schul 174. Die fahrtenleitende Lehrkraft bestätigt darauf die Angaben zur Fahrt und die
+      Genehmigung durch die Schulleitung.
+    summaryEn: >-
+      Form Schul 174 is used to apply for help with the cost of a multi-day school trip. The teacher
+      leading the trip confirms the details and the school management's approval on the form.
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/fachinfo-schule/but-merkblatt-klassenfahrt.pdf?ts=1707289712
+    initiatedBy: applicant
+  - id: school-attendance-evidence-issuance
+    name: Schulbescheinigung oder Schülerausweis erhalten
+    nameEn: Obtain a school attendance certificate or student ID
+    description: Die Schulbescheinigung beim Schulsekretariat anfordern. Für Schülerinnen und Schüler der allgemeinbildenden
+      Schule kommt als Nachweis auch der Schülerausweis I infrage.
+    summary: >-
+      Wenn Sie einen Nachweis über den Schulbesuch benötigen, fragen Sie im Schulsekretariat nach
+      einer Schulbescheinigung. Für Kinder und Jugendliche an allgemeinbildenden Schulen kommt auch
+      der Schülerausweis I als Nachweis infrage.
+    summaryEn: >-
+      If you need proof of school attendance, ask the school office for a certificate. A
+      Schülerausweis I school ID is also an option for pupils at general education schools.
+    url: https://www.berlin.de/jobcenter-neukoelln/arbeitsvermittlung/unter-25-jahre/schulbescheinigung-und-berlinpass/
+    initiatedBy: applicant
+
+requirements:
+  - id: child-benefit-tax-identification
+    description: Für die Prüfung der Festsetzung sind regelmäßig die IdNr der berechtigten Person und des Kindes
+      mitzuteilen. Im Papierformular die Nummer soweit vergeben eintragen. Ist das Kind in Deutschland nicht
+      steuerpflichtig, ist eine andere geeignete Identifizierung möglich.
+    descriptionEn: For assessment, normally provide the tax IDs of the entitled person and the child. Enter
+      the number on the paper form if already allocated. Other suitable identification is possible if the child
+      is not subject to German tax law.
+  - id: child-benefit-birth-abroad
+    description: Für das im Ausland geborene Kind eine Kopie der ausländischen Geburtsurkunde vorlegen. Die
+      Familienkasse akzeptiert auch andere amtliche Dokumente, die die Geburt bescheinigen.
+    descriptionEn: For the child born abroad, provide a copy of the foreign birth certificate. The Family Benefits
+      Office also accepts other official documents certifying the birth.
+  - id: child-benefit-residence-status
+    description: Für die Anspruchsprüfung klären, ob der Aufenthaltsstatus nach § 62 EStG die Voraussetzungen
+      erfüllt. Bei Beratungsbedarf kann die Familie sich an die Migrationsberatung wenden.
+    descriptionEn: Clarify whether the residence status meets the requirements of section 62 of the Income
+      Tax Act. The family may seek migration advice.
+    assessmentOnly: true
+  - id: child-supplement-child-household
+    description: Das Kind muss im Haushalt leben, unter 25 Jahre alt und unverheiratet oder nicht verpartnert
+      sein. Die Frage im Graphen erfasst den gemeinsamen Haushalt.
+    descriptionEn: The child must live in the household, be under 25 and be unmarried or not in a registered
+      civil partnership. The graph question covers the shared household.
+  - id: child-supplement-child-benefit
+    description: Ein Kindergeldanspruch oder ein Anspruch auf eine nach § 4 BKGG gleichgestellte Leistung ist
+      erforderlich. Das KiZ-Formular fragt nach der Kindergeldnummer. Im Standardpfad belegt der Festsetzungsbescheid
+      die Bewilligung und enthält die Nummer; die Nummer kann auch einem Zahlbeleg entnommen werden.
+    descriptionEn: Entitlement to child benefit or an equivalent benefit under section 4 of the Federal Child
+      Benefit Act is required. The application asks for the child benefit number. In the standard path the
+      award notice establishes the award and contains the number; payment records can also supply the number.
+  - id: child-supplement-income
+    description: Die Familienkasse prüft das Einkommen der maßgeblichen sechs Monate vor Beginn des Bewilligungszeitraums.
+      Für den Erstantrag sind das regelmäßig die sechs Monate vor der Antragstellung.
+    descriptionEn: The Family Benefits Office assesses income in the six months before the award period starts.
+      For an initial claim, these are generally the six months before application.
+  - id: child-supplement-rent
+    description: Bei Miete die laufenden Wohnkosten für den Antragsmonat belegen. Der Mietvertrag ist ein Nachweis
+      für den Demo-Pfad. Bei Abweichungen oder älteren Verträgen können Mietbescheinigung und weitere Belege
+      erforderlich sein.
+    descriptionEn: Tenants must document current housing costs for the application month. The lease is one
+      form of evidence in the demo. A rent certificate and further evidence may be needed if the information
+      differs or the lease is older.
+  - id: but-housing-eligible-benefit
+    description: Für den Wohnungsamt-Pfad einen Wohngeld- oder Kinderzuschlagsbescheid vorlegen. Im Wohngeldpfad
+      ist die Berücksichtigung im Haushalt nach § 6b Abs. 1 BKGG maßgeblich. Im KiZ-Pfad muss das Kind im Haushalt
+      leben.
+    descriptionEn: For the housing office route, provide either a housing benefit or child supplement award
+      notice. The housing benefit route depends on eligible household membership under section 6b(1). The child
+      supplement route requires the child to live in the household.
+  - id: but-housing-child-benefit
+    description: Für das Kind muss zusätzlich ein Kindergeldanspruch oder ein Anspruch auf eine gleichgestellte
+      Leistung nach § 4 BKGG bestehen. Im Kindergeldpfad akzeptiert das Berliner Formular einen Bescheid oder
+      aktuelle Zahlbelege.
+    descriptionEn: There must also be entitlement to child benefit or an equivalent benefit under section 4
+      of the Federal Child Benefit Act. For the child benefit route, the Berlin form accepts an award notice
+      or current proof of payment.
+  - id: but-housing-identity
+    description: Für den gesonderten Berliner BuT-Antrag einen gültigen Identitätsnachweis vorlegen, beispielsweise
+      Ausweis oder Reisepass.
+    descriptionEn: For the separate Berlin education and participation application, submit valid identity evidence,
+      such as an ID card or passport.
+  - id: but-housing-trip-confirmation
+    description: Den von der Schule bestätigten Nachweis Schul 174 zur mehrtägigen Klassenfahrt einreichen.
+    descriptionEn: Submit form Schul 174 certified by the school for the multi-day school trip.
+  - id: but-housing-school-attendance
+    description: Für den gesonderten Antrag zum Schulkind nennt das Berliner Formular Schulbescheinigung oder
+      Schülerausweis als Nachweis des Schulbesuchs.
+    descriptionEn: For the separate application for a schoolchild, the Berlin form lists a school attendance
+      certificate or student ID as proof of schooling.
+  - id: but-basic-income-entitlement
+    description: Für diesen Demo-Pfad muss ein SGB-II-Leistungsbezug vorliegen. Der Grundsicherungsgeld-Bescheid
+      weist den Bezug im Fall aus; beim Jobcenter ist er keine zusätzliche Anlage zum Klassenfahrtnachweis.
+    descriptionEn: This demo route covers current SGB II benefit recipients. The SGB II award notice records
+      receipt in the case model; it is not an extra attachment to the school trip form at the Jobcentre.
+  - id: but-basic-income-trip-confirmation
+    description: Beim Jobcenter den konkreten Bedarf durch den von der Schule bestätigten Vordruck Schul 174
+      nachweisen. Die Klassenfahrt ist im SGB-II-Antrag dem Grunde nach enthalten.
+    descriptionEn: Give the Jobcentre form Schul 174 certified by the school to substantiate the specific need.
+      The SGB II application already covers the trip in principle.
+  - id: but-direct-no-current-benefits
+    description: Dieser Prüfweg gilt für Familien ohne laufenden Bezug von SGB-II-Leistungen,
+      Sozialhilfe, Kinderzuschlag, Wohngeld oder Leistungen nach dem Asylbewerberleistungsgesetz.
+    descriptionEn: This assessment route is for families not currently receiving SGB II benefits,
+      social assistance, child supplement, housing benefit or asylum seeker benefits.
+  - id: but-direct-financial-need
+    description: Das Jobcenter prüft, ob das anrechenbare Einkommen und Vermögen nach Deckung des
+      Lebensunterhalts für den konkreten Klassenfahrtbedarf ausreichen.
+    descriptionEn: The Jobcentre assesses whether the applicable income and assets remaining after
+      covering living costs can cover the specific school trip costs.
+    assessmentOnly: true
+  - id: but-direct-trip-confirmation
+    description: Die fahrtenleitende Lehrkraft bestätigt die mehrtägige, von der Schule genehmigte
+      Fahrt und den konkreten Bedarf auf Schul 174.
+    descriptionEn: The teacher leading the multi-day trip certifies the school-approved trip and
+      its specific costs on form Schul 174.
+  - id: but-direct-student-status
+    description: Der Bildungsbedarf gilt für Schülerinnen und Schüler unter 25 Jahren an einer
+      allgemein- oder berufsbildenden Schule ohne Ausbildungsvergütung.
+    descriptionEn: The education provision applies to students under 25 attending a general or
+      vocational school without apprenticeship pay.
+    assessmentOnly: true
+
+evidence_lists:
+  - id: child-benefit-tax-evidence
+    description: Bekannte IdNr der berechtigten Person und des Kindes, im Demo-Fall aus den BZSt-Schreiben
+  - id: child-benefit-birth-evidence
+    description: Geburtsurkunde des im Ausland geborenen Kindes
+  - id: supplement-child-benefit-notice-evidence
+    description: Kindergeld-Festsetzungsbescheid mit Kindergeldnummer
+  - id: supplement-child-benefit-payment-evidence
+    description: Kindergeld-Zahlbeleg mit Kindergeldnummer im Verwendungszweck
+  - id: supplement-income-evidence
+    description: Einkommensnachweise für den KiZ-Bemessungszeitraum
+  - id: supplement-rent-evidence
+    description: Aktueller Mietvertrag mit zutreffenden Wohnkosten
+  - id: but-housing-benefit-evidence
+    description: Wohngeldbescheid für den maßgeblichen Zeitraum
+  - id: but-child-supplement-evidence
+    description: Kinderzuschlagsbescheid für den maßgeblichen Zeitraum
+  - id: but-child-benefit-notice-evidence
+    description: Kindergeld-Festsetzungsbescheid
+  - id: but-child-benefit-payment-evidence
+    description: Aktueller Kindergeld-Zahlbeleg
+  - id: but-housing-identity-evidence
+    description: Amtlicher Identitätsnachweis für den BuT-Antrag
+  - id: but-housing-trip-evidence
+    description: Von der Schule bestätigter Nachweis Schul 174
+  - id: but-school-attendance-certificate-evidence
+    description: Schulbescheinigung des Kindes
+  - id: but-student-id-evidence
+    description: Schülerausweis I des Kindes
+  - id: but-basic-income-benefit-evidence
+    description: Vorliegender SGB-II-Bewilligungsbescheid als Beleg für den Pfad
+  - id: but-basic-income-trip-evidence
+    description: Von der Schule bestätigter Nachweis Schul 174
+
+document_types:
+  - id: child-benefit-notice
+    name: Kindergeld-Festsetzungsbescheid
+    nameEn: Child benefit award notice
+    description: Bescheid der Familienkasse über die Festsetzung von Kindergeld. Die Kindergeldnummer ist auch
+      anderen Schreiben der Familienkasse oder dem Verwendungszweck der Auszahlung zu entnehmen.
+  - id: child-supplement-notice
+    name: Kinderzuschlags-Bewilligungsbescheid
+    nameEn: Child supplement award notice
+    description: Bescheid der Familienkasse, der Kinderzuschlag bewilligt.
+  - id: school-trip-confirmation
+    name: Schulnachweis über die mehrtägige Klassenfahrt (Schul 174)
+    nameEn: School confirmation of the multi-day school trip (Schul 174)
+    description: Von der fahrtenleitenden Lehrkraft bestätigter Vordruck zu Fahrt, Kosten und Fälligkeit.
+  - id: school-trip-support-notice
+    name: Bewilligung der BuT-Kostenübernahme für die Klassenfahrt
+    nameEn: School trip cost award notice
+    description: Gesonderte Entscheidung der zuständigen Leistungsstelle über den nachgewiesenen Klassenfahrtbedarf.
+  - id: school-attendance-certificate
+    name: Schulbescheinigung
+    nameEn: School attendance certificate
+    description: Bestätigung der Schule, dass das Kind dort angemeldet ist.
+
+conditions:
+  - id: but-no-current-benefits
+    question: Beziehen Sie derzeit weder Grundsicherungsgeld, Sozialhilfe, Kinderzuschlag,
+      Wohngeld noch Leistungen nach dem Asylbewerberleistungsgesetz?
+    questionEn: Are you currently receiving none of these benefits (SGB II, social assistance,
+      child supplement, housing benefit or asylum seeker benefits)?
+  - id: but-trip-costs-unaffordable
+    question: Reicht Ihr Einkommen nach Ihrer Einschätzung nicht für die gesamten Fahrtkosten?
+    questionEn: Do you think your income is insufficient to cover the full trip costs?
+  - id: but-student-under-25
+    question: Ist die Person unter 25, besucht eine allgemein- oder berufsbildende Schule und
+      erhält keine Ausbildungsvergütung?
+    questionEn: Is the student under 25, attending a general or vocational school and receiving
+      no apprenticeship pay?
+  - id: residence-status-clear
+    question: Ist geklärt, welcher Aufenthaltsstatus für Ihren Kindergeldanspruch maßgeblich ist?
+    questionEn: Has it been clarified which residence status applies to your child benefit claim?
+  - id: child-in-household
+    question: Lebt das Kind in Ihrem Haushalt?
+    questionEn: Does the child live in your household?
+
+authorities:
+  - id: family-benefits-office
+    name: Familienkasse Berlin-Brandenburg
+    nameEn: Berlin-Brandenburg Family Benefits Office
+    url: https://www.arbeitsagentur.de/vor-ort/familienkasse/familienkasse-berlin-brandenburg-berlin.html
+    region: Berlin
+  - id: school
+    name: Schule des Kindes
+    nameEn: Child’s school
+    url: https://www.berlin.de/sen/bjf/hilfe-und-unterstuetzung/bildungspaket/fachinfo-schule/but-merkblatt-klassenfahrt.pdf?ts=1707289712
+    region: Berlin
+
+contacts:
+  - id: berlin-welcome-center
+    name: Willkommenszentrum Berlin
+    phone: 030 901723-172
+    url: https://service.berlin.de/dienstleistung/328520/standort/324104/
+    kind: counseling
+    hours: Telefonische Erstberatung montags und freitags 11–13 Uhr
+  - id: adult-migration-counseling
+    name: Migrationsberatung für erwachsene Zugewanderte (MBE), Mitte (Moabit)
+    phone: 030 243 524 07
+    url: https://willkommenszentrum.berlin.de/beratungsstellen?page=,6
+    kind: counseling
+    hours: Nach Terminvereinbarung oder offene Sprechstunde dienstags 9–12 Uhr
+
+relationships:
+  - type: ACHIEVES
+    from: child-benefit
+    to: child-benefit-goal
+    properties: {}
+  - type: HANDLED_BY
+    from: child-benefit
+    to: family-benefits-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: child-benefit
+    to: ba-child-benefit-proof
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-benefit
+    to: ba-family-office
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-benefit
+    to: ba-child-benefit-form
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-benefit
+    to: estg-eligible
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-benefit
+    to: estg-child
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-benefit
+    to: estg-decision
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: child-benefit
+    to: child-benefit-tax-identification
+    properties: {}
+  - type: ACCEPTS
+    from: child-benefit-tax-identification
+    to: child-benefit-tax-evidence
+    properties: {}
+  - type: INCLUDES
+    from: child-benefit-tax-evidence
+    to: tax-id-letter
+    properties:
+      canSubmitLater: true
+      sourceId: ba-child-benefit-form
+  - type: SUPPORTED_BY
+    from: child-benefit-tax-identification
+    to: estg-eligible
+    properties:
+      quote: durch die an ihn vergebene Identifikationsnummer
+  - type: SUPPORTED_BY
+    from: child-benefit-tax-identification
+    to: estg-child
+    properties:
+      quote: Voraussetzung für die Berücksichtigung ist die Identifizierung des Kindes
+  - type: SUPPORTED_BY
+    from: child-benefit-tax-identification
+    to: ba-child-benefit-form
+    properties:
+      quote: >-
+        Steuerliche Identifikationsnummer der antragstellenden Person (soweit vergeben, zwingend
+        auszufüllen)
+  - type: HAS_REQUIREMENT
+    from: child-benefit
+    to: child-benefit-birth-abroad
+    properties: {}
+  - type: ACCEPTS
+    from: child-benefit-birth-abroad
+    to: child-benefit-birth-evidence
+    properties: {}
+  - type: INCLUDES
+    from: child-benefit-birth-evidence
+    to: birth-certificate
+    properties: {}
+  - type: SUPPORTED_BY
+    from: child-benefit-birth-abroad
+    to: ba-child-benefit-proof
+    properties:
+      quote: Bitte legen Sie eine Kopie der ausländischen Geburtsurkunde vor.
+  - type: HAS_REQUIREMENT
+    from: child-benefit
+    to: child-benefit-residence-status
+    properties: {}
+  - type: ASKS
+    from: child-benefit-residence-status
+    to: residence-status-clear
+    properties: {}
+  - type: SUPPORTED_BY
+    from: child-benefit-residence-status
+    to: estg-eligible
+    properties:
+      quote: Ein nicht freizügigkeitsberechtigter Ausländer erhält Kindergeld nur, wenn er
+  - type: ADVICE_FROM
+    from: child-benefit-residence-status
+    to: berlin-welcome-center
+    properties: {}
+  - type: ADVICE_FROM
+    from: child-benefit-residence-status
+    to: adult-migration-counseling
+    properties: {}
+  - type: ISSUES
+    from: child-benefit
+    to: child-benefit-notice
+    properties:
+      sourceId: estg-decision
+  - type: HANDLED_BY
+    from: child-supplement
+    to: family-benefits-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: child-supplement
+    to: ba-supplement-form
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-supplement
+    to: ba-family-office
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-supplement
+    to: bkgg-supplement
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-supplement
+    to: ba-supplement-annex
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-supplement
+    to: ba-supplement-notes
+    properties: {}
+  - type: DESCRIBED_BY
+    from: child-supplement
+    to: ba-child-benefit-number
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: child-supplement
+    to: child-supplement-child-household
+    properties: {}
+  - type: ASKS
+    from: child-supplement-child-household
+    to: child-in-household
+    properties: {}
+  - type: SUPPORTED_BY
+    from: child-supplement-child-household
+    to: bkgg-supplement
+    properties:
+      quote: >-
+        für in ihrem Haushalt lebende unverheiratete oder nicht verpartnerte Kinder, die noch nicht
+        das 25. Lebensjahr vollendet haben
+  - type: HAS_REQUIREMENT
+    from: child-supplement
+    to: child-supplement-child-benefit
+    properties: {}
+  - type: ACCEPTS
+    from: child-supplement-child-benefit
+    to: supplement-child-benefit-notice-evidence
+    properties: {}
+  - type: INCLUDES
+    from: supplement-child-benefit-notice-evidence
+    to: child-benefit-notice
+    properties: {}
+  - type: ACCEPTS
+    from: child-supplement-child-benefit
+    to: supplement-child-benefit-payment-evidence
+    properties: {}
+  - type: INCLUDES
+    from: supplement-child-benefit-payment-evidence
+    to: child-benefit-payment-proof
+    properties: {}
+  - type: SUPPORTED_BY
+    from: child-supplement-child-benefit
+    to: bkgg-supplement
+    properties:
+      quote: Anspruch auf Kindergeld oder Anspruch auf andere Leistungen im Sinne von § 4
+  - type: SUPPORTED_BY
+    from: child-supplement-child-benefit
+    to: ba-supplement-form
+    properties:
+      quote: >-
+        Sie oder Ihr(e) Partner(in) müssen für dieses Kind Kindergeld beziehen.
+  - type: SUPPORTED_BY
+    from: child-supplement-child-benefit
+    to: ba-child-benefit-number
+    properties:
+      quote: Die Kindergeldnummer ist in jedem Schreiben von der Familienkasse zu finden
+  - type: SUPPORTED_BY
+    from: child-supplement-child-benefit
+    to: ba-supplement-annex
+    properties:
+      quote: >-
+        erhalte für mein(e) Kind(er) anstatt Kindergeld eine Geldleistung von einer Stelle außerhalb
+        von Deutschland oder habe diese beantragt.
+  - type: HAS_REQUIREMENT
+    from: child-supplement
+    to: child-supplement-income
+    properties: {}
+  - type: ACCEPTS
+    from: child-supplement-income
+    to: supplement-income-evidence
+    properties: {}
+  - type: INCLUDES
+    from: supplement-income-evidence
+    to: income-proof
+    properties: {}
+  - type: SUPPORTED_BY
+    from: child-supplement-income
+    to: ba-supplement-notes
+    properties:
+      quote: Bitte fügen Sie entsprechende Nachweise über die Einnahmen
+  - type: SUPPORTED_BY
+    from: child-supplement-income
+    to: bkgg-supplement
+    properties:
+      quote: >-
+        Für die Ermittlung des monatlich zu berücksichtigenden Einkommens ist der Durchschnitt des
+        Einkommens aus den sechs Monaten vor Beginn des Bewilligungszeitraums maßgeblich.
+  - type: HAS_REQUIREMENT
+    from: child-supplement
+    to: child-supplement-rent
+    properties: {}
+  - type: ACCEPTS
+    from: child-supplement-rent
+    to: supplement-rent-evidence
+    properties: {}
+  - type: INCLUDES
+    from: supplement-rent-evidence
+    to: tenancy-agreement
+    properties: {}
+  - type: SUPPORTED_BY
+    from: child-supplement-rent
+    to: ba-supplement-annex
+    properties:
+      quote: Mietvertrag bzw. aktuelle Mietbescheinigung bei Abweichungen zum Mietvertrag
+  - type: SUPPORTED_BY
+    from: child-supplement-rent
+    to: ba-supplement-notes
+    properties:
+      quote: >-
+        Wohnen Sie zur Miete, weisen Sie bitte Ihre derzeit aktuellen monatlichen Wohnkosten im
+        Monat der Antragstellung nach.
+  - type: ISSUES
+    from: child-supplement
+    to: child-supplement-notice
+    properties:
+      sourceId: ba-supplement-notes
+  - type: HAS_PRIORITY_OVER
+    from: child-supplement
+    to: basic-income-support
+    properties:
+      note: Kinderzuschlag vorrangig prüfen, wenn er allein oder zusammen mit Wohngeld die Hilfebedürftigkeit
+        aller Mitglieder der Bedarfsgemeinschaft für mindestens drei zusammenhängende Monate beseitigt. Die
+        zuständige Stelle prüft den Einzelfall.
+      sourceId: sgb-priority
+  - type: ACHIEVES
+    from: but-school-trip-housing-supplement
+    to: school-trip-support
+    properties: {}
+  - type: HANDLED_BY
+    from: but-school-trip-housing-supplement
+    to: housing-allowance-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: but-school-trip-housing-supplement
+    to: berlin-education
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-housing-supplement
+    to: berlin-trip-guide
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-housing-supplement
+    to: bkgg-education
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-housing-supplement
+    to: berlin-education-form
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-housing-supplement
+    to: berlin-education-rules
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-housing-supplement
+    to: sgb-trip
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-housing-supplement
+    to: but-housing-eligible-benefit
+    properties: {}
+  - type: ACCEPTS
+    from: but-housing-eligible-benefit
+    to: but-housing-benefit-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-housing-benefit-evidence
+    to: housing-benefit-notice
+    properties: {}
+  - type: ACCEPTS
+    from: but-housing-eligible-benefit
+    to: but-child-supplement-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-child-supplement-evidence
+    to: child-supplement-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-housing-eligible-benefit
+    to: berlin-education
+    properties:
+      quote: >-
+        Antrag auf Leistungen nach dem Bildungs- und Teilhabepaket (nur notwendig für
+        Empfänger/innen von Wohngeld und/oder Kinderzuschlag)
+  - type: SUPPORTED_BY
+    from: but-housing-eligible-benefit
+    to: berlin-trip-guide
+    properties:
+      quote: >-
+        Familien, die Wohngeld oder Kinderzuschlag erhalten, müssen noch einen gesonderten Antrag
+        auf BuT-Leistungen stellen.
+  - type: SUPPORTED_BY
+    from: but-housing-eligible-benefit
+    to: bkgg-education
+    properties:
+      quote: >-
+        im Falle der Bewilligung von Wohngeld sie und das Kind, für das sie Kindergeld beziehen, zu
+        berücksichtigende Haushaltsmitglieder sind.
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-housing-supplement
+    to: but-housing-child-benefit
+    properties: {}
+  - type: ACCEPTS
+    from: but-housing-child-benefit
+    to: but-child-benefit-notice-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-child-benefit-notice-evidence
+    to: child-benefit-notice
+    properties: {}
+  - type: ACCEPTS
+    from: but-housing-child-benefit
+    to: but-child-benefit-payment-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-child-benefit-payment-evidence
+    to: child-benefit-payment-proof
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-housing-child-benefit
+    to: bkgg-education
+    properties:
+      quote: Anspruch auf Kindergeld oder Anspruch auf andere Leistungen im Sinne von § 4
+  - type: SUPPORTED_BY
+    from: but-housing-child-benefit
+    to: berlin-education-form
+    properties:
+      quote: Für Kindergeldzahlungen können auch aktuelle Zahlbelege eingereicht werden.
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-housing-supplement
+    to: but-housing-identity
+    properties: {}
+  - type: ACCEPTS
+    from: but-housing-identity
+    to: but-housing-identity-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-housing-identity-evidence
+    to: id-document
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-housing-identity
+    to: berlin-education
+    properties:
+      quote: >-
+        gültiger Identitätsnachweis z.B. Personalausweis, (Reise) Pass, gegebenenfalls
+        Meldebestätigung
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-housing-supplement
+    to: but-housing-trip-confirmation
+    properties: {}
+  - type: ACCEPTS
+    from: but-housing-trip-confirmation
+    to: but-housing-trip-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-housing-trip-evidence
+    to: school-trip-confirmation
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-housing-trip-confirmation
+    to: berlin-education-form
+    properties:
+      quote: ausgefüllten und unterschriebenen Nachweisbogen
+  - type: SUPPORTED_BY
+    from: but-housing-trip-confirmation
+    to: berlin-education
+    properties:
+      quote: von der Kita/Kindertagespflege bzw. Schule bestätigter Nachweis
+  - type: ISSUES
+    from: but-school-trip-housing-supplement
+    to: school-trip-support-notice
+    properties:
+      sourceId: berlin-education-rules
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-housing-supplement
+    to: but-housing-school-attendance
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-housing-school-attendance
+    to: berlin-education-form
+    properties:
+      quote: Schulbescheinigung, Schülerausweis einreichen.
+  - type: ACCEPTS
+    from: but-housing-school-attendance
+    to: but-school-attendance-certificate-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-school-attendance-certificate-evidence
+    to: school-attendance-certificate
+    properties: {}
+  - type: ACCEPTS
+    from: but-housing-school-attendance
+    to: but-student-id-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-student-id-evidence
+    to: student-id
+    properties: {}
+  - type: ACHIEVES
+    from: but-school-trip-basic-income
+    to: school-trip-support
+    properties: {}
+  - type: HANDLED_BY
+    from: but-school-trip-basic-income
+    to: jobcenter
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: but-school-trip-basic-income
+    to: berlin-trip-guide
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-basic-income
+    to: sgb-trip
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-basic-income
+    to: sgb-application
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-basic-income
+    to: berlin-education-rules
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-basic-income
+    to: but-basic-income-entitlement
+    properties: {}
+  - type: ACCEPTS
+    from: but-basic-income-entitlement
+    to: but-basic-income-benefit-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-basic-income-benefit-evidence
+    to: basic-income-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-basic-income-entitlement
+    to: berlin-trip-guide
+    properties:
+      quote: >-
+        Die Leistungen aus dem Bildungspaket erhalten die Familien im Regelfall von der Stelle, die
+        bisher schon die Sozialleistungen gewährt oder bei der sie bisher schon Leistungen beantragt
+        haben.
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-basic-income
+    to: but-basic-income-trip-confirmation
+    properties: {}
+  - type: ACCEPTS
+    from: but-basic-income-trip-confirmation
+    to: but-basic-income-trip-evidence
+    properties: {}
+  - type: INCLUDES
+    from: but-basic-income-trip-evidence
+    to: school-trip-confirmation
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-basic-income-trip-confirmation
+    to: sgb-trip
+    properties:
+      quote: mehrtägige Klassenfahrten im Rahmen der schulrechtlichen Bestimmungen
+  - type: SUPPORTED_BY
+    from: but-basic-income-trip-confirmation
+    to: berlin-trip-guide
+    properties:
+      quote: >-
+        Schul 174 (Anlage 5) - wird den Leistungsberechtigten von den Schulen und den
+        Leistungsträgern zur Verfügung gestellt.
+  - type: ISSUES
+    from: but-school-trip-basic-income
+    to: school-trip-support-notice
+    properties:
+      sourceId: berlin-education-rules
+  - type: ACHIEVES
+    from: but-school-trip-direct-jobcenter
+    to: school-trip-support
+    properties: {}
+  - type: HANDLED_BY
+    from: but-school-trip-direct-jobcenter
+    to: jobcenter
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: but-school-trip-direct-jobcenter
+    to: berlin-trip-guide
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-direct-jobcenter
+    to: berlin-education-rules
+    properties: {}
+  - type: DESCRIBED_BY
+    from: but-school-trip-direct-jobcenter
+    to: sgb-trip
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-direct-jobcenter
+    to: but-direct-no-current-benefits
+    properties: {}
+  - type: ASKS
+    from: but-direct-no-current-benefits
+    to: but-no-current-benefits
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-direct-no-current-benefits
+    to: berlin-trip-guide
+    properties:
+      quote: die aktuell keine der genannten Leistungen beziehen
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-direct-jobcenter
+    to: but-direct-financial-need
+    properties: {}
+  - type: ASKS
+    from: but-direct-financial-need
+    to: but-trip-costs-unaffordable
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-direct-financial-need
+    to: berlin-trip-guide
+    properties:
+      quote: dass sie die Bedarfe nicht oder nur in Teilen selbst decken können
+  - type: SUPPORTED_BY
+    from: but-direct-financial-need
+    to: berlin-education-rules
+    properties:
+      quote: nach Deckung der vorrangigen Bedarfe für den Lebensunterhalt
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-direct-jobcenter
+    to: but-direct-trip-confirmation
+    properties: {}
+  - type: ACCEPTS
+    from: but-direct-trip-confirmation
+    to: but-basic-income-trip-evidence
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-direct-trip-confirmation
+    to: berlin-trip-guide
+    properties:
+      quote: >-
+        Die Lehrkraft bestätigt außerdem, dass es sich um eine von der Schulleiterin/ vom
+        Schulleiter genehmigte Schülerfahrt
+  - type: HAS_REQUIREMENT
+    from: but-school-trip-direct-jobcenter
+    to: but-direct-student-status
+    properties: {}
+  - type: ASKS
+    from: but-direct-student-status
+    to: but-student-under-25
+    properties: {}
+  - type: SUPPORTED_BY
+    from: but-direct-student-status
+    to: sgb-trip
+    properties:
+      quote: eine allgemein- oder berufsbildende Schule besuchen und keine Ausbildungsvergütung erhalten
+  - type: HANDLED_BY
+    from: school-trip-confirmation-issuance
+    to: school
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: school-trip-confirmation-issuance
+    to: berlin-trip-guide
+    properties: {}
+  - type: ISSUES
+    from: school-trip-confirmation-issuance
+    to: school-trip-confirmation
+    properties:
+      sourceId: berlin-trip-guide
+  - type: HANDLED_BY
+    from: school-attendance-evidence-issuance
+    to: school
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: school-attendance-evidence-issuance
+    to: berlin-school-attendance
+    properties: {}
+  - type: DESCRIBED_BY
+    from: school-attendance-evidence-issuance
+    to: berlin-student-id
+    properties: {}
+  - type: ISSUES
+    from: school-attendance-evidence-issuance
+    to: school-attendance-certificate
+    properties:
+      sourceId: berlin-school-attendance
+  - type: ISSUES
+    from: school-attendance-evidence-issuance
+    to: student-id
+    properties:
+      sourceId: berlin-student-id

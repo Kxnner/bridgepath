@@ -1,0 +1,952 @@
+sources:
+  - id: on-call-service-info
+    title: Über den ärztlichen Bereitschaftsdienst
+    url: https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php
+    publisher: Kassenärztliche Bundesvereinigung · 116117.de
+    retrievedAt: 2026-11-22
+    section: Medizinische Hilfe in der Nacht, am Wochenende und an Feiertagen; Abgrenzung zur 112
+  - id: kbv-patient-service
+    title: Der Patientenservice 116117
+    url: https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117
+    publisher: Kassenärztliche Bundesvereinigung (KBV)
+    retrievedAt: 2026-11-22
+    section: Bereitschaftsdienst, Terminservicestellen und Vermittlungscode
+  - id: kbv-appointment-services
+    title: Terminservicestellen vermitteln rund zwei Millionen Termine
+    url: https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/02-05/terminservicestellen-vermitteln-rund-zwei-millionen-termine-gassen-warnt-vor-populistischer-debatte
+    publisher: Kassenärztliche Bundesvereinigung (KBV)
+    retrievedAt: 2026-11-22
+    section: Überweisung mit Vermittlungscode und Ausnahmen
+  - id: appointment-service-portal
+    title: 116117 Terminservice – Arzttermine für gesetzlich Versicherte online buchen
+    url: https://www.116117-termine.de/
+    publisher: Kassenärztliche Bundesvereinigung · 116117 Terminservice
+    retrievedAt: 2026-11-22
+    section: Seitentitel – Zielgruppe gesetzlich Versicherte
+  - id: sgb5-appointments
+    title: § 75 SGB V – Inhalt und Umfang der Sicherstellung
+    url: https://www.gesetze-im-internet.de/sgb_5/__75.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 75 Abs. 1a – Terminservicestellen
+  - id: berlin-health-on-call
+    title: Notdienste und Notfallnummern
+    url: https://www.berlin.de/sen/gesundheit/gesundheitswesen/notdienste/
+    publisher: Land Berlin · Senatsverwaltung für Gesundheit
+    retrievedAt: 2026-11-22
+    section: Notrufe (112) und Notdienste – Kassenärztlicher Bereitschaftsdienst 116117
+  - id: sgb5-insured
+    title: § 5 SGB V – Versicherungspflicht
+    url: https://www.gesetze-im-internet.de/sgb_5/__5.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 5 Abs. 1 Nr. 2a und Nr. 13
+  - id: sgb5-insurer-choice
+    title: § 175 SGB V – Ausübung des Wahlrechts
+    url: https://www.gesetze-im-internet.de/sgb_5/__175.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 175 Abs. 1 Sätze 1 und 2
+  - id: sgb5-health-card
+    title: § 291 SGB V – Elektronische Gesundheitskarte
+    url: https://www.gesetze-im-internet.de/sgb_5/__291.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 291 Abs. 1
+  - id: bmg-health-card
+    title: Elektronische Gesundheitskarte (eGK)
+    url: https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/egk
+    publisher: Bundesministerium für Gesundheit
+    retrievedAt: 2026-11-22
+    section: Lichtbild und Nutzung der zuletzt zugeschickten Karte
+  - id: ba-health-insurance
+    title: 'Grundsicherungsgeld: Kosten für Gesundheit und Versicherung'
+    url: https://www.arbeitsagentur.de/grundsicherung/finanziell-absichern/gesundheit-versicherung
+    publisher: Bundesagentur für Arbeit
+    retrievedAt: 2026-11-22
+    section: Kranken- und Pflegeversicherung beim Grundsicherungsgeld
+  - id: berlin-uninsured
+    title: Menschen ohne Krankenversicherung
+    url: https://www.berlin.de/sen/gesundheit/gesundheitswesen/menschen-ohne-krankenversicherung/
+    publisher: Land Berlin · Senatsverwaltung für Gesundheit
+    retrievedAt: 2026-11-22
+    section: Clearingstelle für nicht krankenversicherte Menschen
+  - id: clearing-office-info
+    title: Clearingstelle – Beratung
+    url: https://www.berliner-stadtmission.de/clearingstelle
+    publisher: Berliner Stadtmission (gefördert vom Land Berlin)
+    retrievedAt: 2026-11-22
+    section: Willkommenstext – Zielgruppe
+  - id: clearing-office-contact
+    title: Clearingstelle – Öffnungszeiten und Kontakt
+    url: https://www.berliner-stadtmission.de/clearingstelle/oeffnungszeiten-und-kontakt
+    publisher: Berliner Stadtmission (gefördert vom Land Berlin)
+    retrievedAt: 2026-11-22
+    section: Offene Sprechstunde, telefonische Erreichbarkeit und Adresse
+  - id: sgb5-copay
+    title: § 62 SGB V – Belastungsgrenze
+    url: https://www.gesetze-im-internet.de/sgb_5/__62.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 62 Abs. 1 Sätze 1 und 2, Abs. 2 Satz 6, Abs. 3 Satz 1
+  - id: vz-copay-exemption
+    title: 'Zuzahlungen: Die Regeln für eine Befreiung bei der Krankenkasse'
+    url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zuzahlungen-die-regeln-fuer-eine-befreiung-bei-der-krankenkasse-11108
+    publisher: Verbraucherzentrale Bundesverband
+    retrievedAt: 2026-11-22
+    section: Antrag, Einkommensnachweise, Original-Quittungen und Befreiungsbescheid (Stand 17.12.2025)
+  - id: bmg-copay-limit
+    title: Belastungsgrenze
+    url: https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/b/belastungsgrenze
+    publisher: Bundesministerium für Gesundheit
+    retrievedAt: 2026-11-22
+    section: Quittungen sammeln und Befreiungsbescheid (Stand 13.04.2026)
+  - id: berlin-crisis-service-info
+    title: Hilfen für Erwachsene
+    url: https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/hilfen-fuer-erwachsene/
+    publisher: Land Berlin · Landesbeauftragte für psychische Gesundheit
+    retrievedAt: 2026-11-22
+    section: Berliner Krisendienst – Kontakt und Öffnungszeiten
+  - id: berlin-crisis-service-site
+    title: Berliner Krisendienst – Wege aus der Krise
+    url: https://www.berliner-krisendienst.de/
+    publisher: Berliner Krisendienst (gefördert vom Land Berlin)
+    retrievedAt: 2026-11-22
+    section: Startseite – Angebot
+
+goals:
+  - id: doctor-after-hours
+    name: Ärztliche Hilfe außerhalb der Sprechzeiten
+    nameEn: See a doctor when practices are closed
+    aliases:
+      - Arzt am Wochenende
+      - Arzt nachts
+      - Bereitschaftsdienst
+      - '116117'
+      - krank aber kein Notfall
+    description: Bei akuten, aber nicht lebensbedrohlichen Beschwerden nachts, am Wochenende oder an Feiertagen
+      ärztliche Hilfe bekommen. Bei Lebensgefahr gilt immer die 112.
+  - id: specialist-appointment
+    name: Facharzttermin bekommen
+    nameEn: Get a specialist appointment
+    aliases:
+      - Termin beim Facharzt
+      - Terminservicestelle
+      - Vermittlungscode
+      - Überweisung
+    description: Über die Terminservicestelle (116117) einen Termin bei einer Fachärztin oder einem Facharzt
+      vermitteln lassen.
+  - id: health-insurance-coverage
+    name: Krankenversichert sein
+    nameEn: Get health insurance coverage
+    aliases:
+      - keine Krankenversicherung
+      - Krankenkasse
+      - Versicherungsstatus unklar
+      - Gesundheitskarte
+    description: Ohne oder mit ungeklärter Krankenversicherung den Weg in die Krankenversicherung finden und
+      eine Gesundheitskarte erhalten.
+  - id: co-payment-exemption
+    name: Von Zuzahlungen befreien lassen
+    nameEn: Get exempted from health co-payments
+    aliases:
+      - Zuzahlungsbefreiung
+      - Belastungsgrenze
+      - Rezeptgebühr
+    description: Bei der Krankenkasse die Befreiung von weiteren gesetzlichen Zuzahlungen für das laufende
+      Kalenderjahr beantragen.
+  - id: mental-health-crisis-support
+    name: Hilfe in einer seelischen Krise
+    nameEn: Get help in a mental health crisis
+    aliases:
+      - psychische Krise
+      - Krisendienst
+      - seelische Not
+    description: Schnelle, kostenlose Unterstützung in einer psychosozialen Krise in Berlin finden. Bei akuter
+      Lebensgefahr gilt die 112.
+
+services:
+  - id: medical-on-call-service
+    name: Ärztlicher Bereitschaftsdienst (116117)
+    nameEn: Medical on-call service (116117)
+    description: Bundesweite Nummer 116117 ohne Vorwahl für Beschwerden, die nicht bis zur nächsten Sprechstunde
+      warten können, wenn die Praxen geschlossen sind. Bei Bedarf kommt auch eine Ärztin oder ein Arzt nach
+      Hause. In lebensbedrohlichen Fällen den Rettungsdienst unter 112 rufen.
+    summary: >-
+      Der ärztliche Bereitschaftsdienst hilft bei dringenden Beschwerden außerhalb der Sprechzeiten.
+      Er ist bundesweit unter 116117 erreichbar und kann bei Bedarf einen Hausbesuch veranlassen.
+      Bei Lebensgefahr wählen Sie 112.
+    summaryEn: >-
+      The medical on-call service helps with urgent problems outside office hours. Call 116117
+      anywhere in Germany. The service can arrange a home visit if needed. In a life-threatening
+      emergency, call 112.
+    url: https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php
+    initiatedBy: applicant
+  - id: specialist-appointment-referral
+    name: Terminvermittlung zum Facharzt mit Überweisung und Vermittlungscode
+    nameEn: Specialist appointment booking with referral and placement code
+    description: Die Terminservicestelle der Kassenärztlichen Vereinigung vermittelt gesetzlich Versicherten
+      Facharzttermine, telefonisch über 116117, online oder per App. Für die meisten Fachrichtungen ist eine
+      Überweisung mit Vermittlungscode nötig. Das Gesetz sieht eine Wartezeit von höchstens vier Wochen vor.
+    summary: >-
+      Gesetzlich Versicherte können über die Terminservicestelle einen Facharzttermin vermitteln
+      lassen, telefonisch unter 116117, online oder per App. Für die meisten Fachrichtungen brauchen
+      Sie eine Überweisung mit Vermittlungscode.
+    summaryEn: >-
+      People with statutory health insurance can use the appointment service to arrange a specialist
+      visit by calling 116117, going online or using the app. Most specialties require a referral
+      with a booking code.
+    url: https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117
+    initiatedBy: applicant
+  - id: appointment-without-referral
+    name: Terminvermittlung ohne Überweisung
+    nameEn: Appointment booking without referral
+    description: Für Termine bei Haus-, Kinder- und Jugend-, Augen- und Frauenärzten sowie für ein psychotherapeutisches
+      Erstgespräch vermittelt die Terminservicestelle ohne Überweisung mit Vermittlungscode.
+    summary: >-
+      Gesetzlich Versicherte können über die Terminservicestelle auch ohne Überweisung Termine bei
+      Haus-, Kinder- und Jugend-, Augen- und Frauenärzten sowie für ein erstes psychotherapeutisches
+      Gespräch vereinbaren.
+    summaryEn: >-
+      People with statutory health insurance can use the appointment service without a referral to
+      book a GP, paediatrician, ophthalmologist, gynaecologist or an initial psychotherapy
+      consultation.
+    url: https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/02-05/terminservicestellen-vermitteln-rund-zwei-millionen-termine-gassen-warnt-vor-populistischer-debatte
+    initiatedBy: applicant
+  - id: referral-code-issuance
+    name: Überweisung mit Vermittlungscode erhalten
+    nameEn: Obtain a referral with placement code
+    description: Die behandelnde Praxis, meist die Hausarztpraxis, stellt die Überweisung aus. Wird ein dringender
+      Termin benötigt, druckt sie den Vermittlungscode für die Terminservicestelle auf die Überweisung.
+    summary: >-
+      Wenn Sie für einen dringenden Facharzttermin einen Vermittlungscode brauchen, fragen Sie in
+      Ihrer behandelnden Praxis nach einer Überweisung mit Code. Damit kann die Terminservicestelle
+      einen Termin vermitteln.
+    summaryEn: >-
+      If you need a booking code for an urgent specialist visit, ask your treating practice for a
+      referral with the code. The appointment service can use it to arrange an appointment.
+    url: https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117
+    initiatedBy: applicant
+  - id: uninsured-clearing-counseling
+    name: Beratung der Clearingstelle für nicht krankenversicherte Menschen
+    nameEn: Counselling at the clearing office for people without health insurance
+    description: Die vom Land Berlin geförderte Clearingstelle der Berliner Stadtmission berät Menschen in Berlin
+      ohne oder ohne ausreichende Krankenversicherung und hilft, in eine Krankenversicherung aufgenommen zu
+      werden. Sie bietet keine medizinische Behandlung an. Bei medizinischen Notfällen direkt in die Rettungsstelle
+      eines Krankenhauses gehen.
+    summary: >-
+      Die Clearingstelle der Berliner Stadtmission hilft Menschen in Berlin mit fehlender oder
+      unzureichender Krankenversicherung, ihren Versicherungsstatus zu klären und Zugang zu einer
+      Krankenversicherung zu finden.
+    summaryEn: >-
+      The Berlin City Mission's clearing office helps people in Berlin with no or insufficient
+      health insurance check their insurance status and find coverage.
+    url: https://www.berliner-stadtmission.de/clearingstelle
+    initiatedBy: applicant
+  - id: statutory-health-insurance-membership
+    name: Mitgliedschaft in einer gesetzlichen Krankenkasse
+    nameEn: Membership in a statutory health insurance fund
+    description: Die Wahl der Krankenkasse wird gegenüber der gewählten Kasse erklärt. Ob und auf welcher Grundlage
+      Versicherungspflicht besteht, etwa beim Bezug von Grundsicherungsgeld oder als Auffangversicherung,
+      prüft die Krankenkasse. Sie stellt jeder versicherten Person eine elektronische Gesundheitskarte aus.
+    summary: >-
+      Wenden Sie sich für eine Mitgliedschaft an die gewählte gesetzliche Krankenkasse. Sie prüft,
+      welcher Versicherungsgrund vorliegt, etwa der Bezug von Grundsicherungsgeld. Versicherte
+      erhalten von ihrer Krankenkasse eine elektronische Gesundheitskarte.
+    summaryEn: >-
+      Contact the statutory health insurer you wish to join. It checks the basis for coverage, such
+      as receipt of basic income support. The insurer issues an electronic health card to members.
+    url: https://www.gesetze-im-internet.de/sgb_5/__175.html
+    initiatedBy: applicant
+  - id: co-payment-exemption-service
+    name: Befreiung von Zuzahlungen (Belastungsgrenze)
+    nameEn: Exemption from co-payments (annual limit)
+    description: Wer im Kalenderjahr Zuzahlungen über der Belastungsgrenze leistet, beantragt bei der Krankenkasse
+      mit Einkommensnachweisen und Original-Quittungen die Befreiung für den Rest des Jahres. Für chronisch
+      Kranke gilt eine niedrigere Grenze mit ärztlicher Bescheinigung. Beim Bezug von Grundsicherungsgeld zählt
+      nur der Regelbedarf. Die Befreiung gilt nur für ein Kalenderjahr. Die Kasse berechnet die Grenze.
+    summary: >-
+      Wenn Ihre gesetzlichen Zuzahlungen die persönliche Belastungsgrenze für das Kalenderjahr
+      erreichen, können Sie sich bei Ihrer Krankenkasse für den Rest des Jahres befreien lassen.
+      Legen Sie Originalquittungen und Einkommensnachweise vor. Die Kasse berechnet die Grenze und
+      prüft, ob bei einer chronischen Erkrankung die niedrigere Grenze gilt.
+    summaryEn: >-
+      When your statutory co-payments reach your personal limit for the calendar year, you can apply
+      to your insurer for exemption for the rest of the year. Submit original receipts and proof of
+      income. The insurer calculates the limit and checks whether the lower threshold for chronic
+      illness applies.
+    url: https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zuzahlungen-die-regeln-fuer-eine-befreiung-bei-der-krankenkasse-11108
+    initiatedBy: applicant
+  - id: co-payment-receipt-issuance
+    name: Quittungen über Zuzahlungen sammeln
+    nameEn: Collect co-payment receipts
+    description: Bei jeder gesetzlichen Zuzahlung, etwa in der Apotheke, eine Quittung geben lassen und aufbewahren.
+      Die Krankenkasse meldet das Erreichen der Belastungsgrenze nicht von selbst.
+    summary: >-
+      Lassen Sie sich gesetzliche Zuzahlungen, zum Beispiel in der Apotheke, quittieren. Bewahren
+      Sie die Belege auf, damit Sie die Zahlungen des Kalenderjahrs für eine Befreiung bei der
+      Krankenkasse nachweisen können.
+    summaryEn: >-
+      Ask for a receipt whenever you make a statutory co-payment, for example at a pharmacy. Keep
+      the receipts to document the year's payments if you apply to your insurer for exemption.
+    url: https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/b/belastungsgrenze
+    initiatedBy: applicant
+  - id: berlin-crisis-service
+    name: Berliner Krisendienst
+    nameEn: Berlin crisis service
+    description: Telefonische oder persönliche Hilfe bei psychosozialen Krisen bis hin zu akuten psychiatrischen
+      Notsituationen, auch für Angehörige. Ohne Voranmeldung, kostenlos und auf Wunsch anonym.
+    summary: >-
+      Der Berliner Krisendienst bietet Menschen in psychosozialen oder psychiatrischen Krisen sowie
+      Angehörigen kurzfristig telefonische und persönliche Hilfe. Die Beratung ist ohne Voranmeldung
+      kostenlos und auf Wunsch anonym.
+    summaryEn: >-
+      Berlin's crisis service offers prompt support by phone or in person for people in psychosocial
+      or psychiatric crises and for relatives. Support is free, available without an appointment and
+      anonymous on request.
+    url: https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/hilfen-fuer-erwachsene/
+    initiatedBy: applicant
+
+requirements:
+  - id: on-call-not-life-threatening
+    description: Der Bereitschaftsdienst ist für Beschwerden ohne Lebensgefahr. In lebensbedrohlichen Fällen
+      sofort den Rettungsdienst unter 112 rufen.
+    descriptionEn: The on-call service is for conditions that are not life-threatening. In life-threatening
+      cases call the emergency service on 112 immediately.
+  - id: on-call-cannot-wait
+    description: Die eigene Praxis ist geschlossen und die Behandlung kann nicht bis zur nächsten Sprechstunde
+      warten.
+    descriptionEn: Your own practice is closed and treatment cannot wait until the next opening hours.
+  - id: appointment-statutory-insured
+    description: Die Terminservicestellen vermitteln Termine für gesetzlich Versicherte. Ist der Versicherungsstatus
+      unklar, hilft die Clearingstelle.
+    descriptionEn: Appointment service centres book appointments for people with statutory health insurance.
+      If your insurance status is unclear, the clearing office can help.
+  - id: appointment-referral-code
+    description: Für die Vermittlung eines Facharzttermins ist in der Regel eine Überweisung mit Vermittlungscode
+      erforderlich.
+    descriptionEn: Booking a specialist appointment generally requires a referral with a placement code.
+  - id: appointment-specialty-exempt
+    description: Ohne Überweisung vermittelt werden Termine bei Haus-, Kinder- und Jugend-, Augen- und Frauenärzten
+      sowie ein psychotherapeutisches Erstgespräch.
+    descriptionEn: Appointments with GPs, paediatricians, ophthalmologists and gynaecologists, and an initial
+      psychotherapy consultation, are booked without a referral.
+  - id: clearing-uninsured-in-berlin
+    description: Die Clearingstelle berät Menschen, die in Berlin leben und keine oder keine ausreichende Krankenversicherung
+      haben.
+    descriptionEn: The clearing office advises people living in Berlin who have no or insufficient health insurance.
+  - id: membership-declaration
+    description: Die Wahl der gesetzlichen Krankenkasse wird gegenüber der gewählten Kasse erklärt. Diese darf
+      die Mitgliedschaft nicht ablehnen, wenn ein Wahlrecht besteht.
+    descriptionEn: The choice of statutory health insurance fund is declared to the chosen fund. It may not
+      refuse membership where a right to choose exists.
+  - id: membership-insurance-ground
+    description: Die Krankenkasse prüft den Versicherungsgrund. Beim Bezug von Grundsicherungsgeld besteht
+      in der Regel Versicherungspflicht, der Bescheid belegt den Bezug. Ohne anderweitige Absicherung im Krankheitsfall
+      kann die Auffangversicherungspflicht greifen. Bei Unklarheit berät die Clearingstelle.
+    descriptionEn: The fund checks the basis for insurance. Receiving basic income support generally creates
+      compulsory insurance; the award notice documents receipt. Without other cover for illness, the fallback
+      insurance obligation may apply. The clearing office advises if this is unclear.
+    assessmentOnly: true
+  - id: copay-receipts
+    description: Dem Antrag die Original-Quittungen über die im Kalenderjahr geleisteten gesetzlichen Zuzahlungen
+      beifügen.
+    descriptionEn: Attach the original receipts for statutory co-payments made in the calendar year.
+  - id: copay-income
+    description: Einkommensnachweise des Haushalts beifügen. Beim Bezug von Grundsicherungsgeld ist nur der
+      Regelbedarf maßgeblich, den der Bewilligungsbescheid belegt.
+    descriptionEn: Attach proof of household income. For recipients of basic income support only the standard
+      rate counts, which the award notice documents.
+  - id: crisis-psychosocial
+    description: Der Krisendienst hilft Menschen in psychosozialen Krisen bis hin zu akuten psychiatrischen
+      Notsituationen. Bei akuter Lebensgefahr 112 rufen.
+    descriptionEn: The crisis service helps people in psychosocial crises up to acute psychiatric emergencies.
+      In acute danger to life call 112.
+
+evidence_lists:
+  - id: appointment-referral-code-evidence
+    description: Überweisung mit Vermittlungscode der behandelnden Praxis
+  - id: membership-basic-income-evidence
+    description: SGB-II-Bewilligungsbescheid als Beleg des Grundsicherungsgeldbezugs
+  - id: copay-receipts-evidence
+    description: Original-Quittungen über geleistete gesetzliche Zuzahlungen
+  - id: copay-income-proof-evidence
+    description: Einkommensnachweise, etwa Gehaltsbescheinigungen
+  - id: copay-basic-income-evidence
+    description: SGB-II-Bewilligungsbescheid als Nachweis, dass nur der Regelbedarf zählt
+
+document_types:
+  - id: referral-with-placement-code
+    name: Überweisung mit Vermittlungscode
+    nameEn: Referral with placement code
+    description: Überweisungsschein der behandelnden Praxis mit aufgedrucktem Vermittlungscode für die Buchung
+      bei der Terminservicestelle.
+  - id: health-insurance-card
+    name: Elektronische Gesundheitskarte (eGK)
+    nameEn: Electronic health insurance card
+    description: Karte der Krankenkasse mit Lichtbild. Es gilt immer die zuletzt zugeschickte Karte.
+  - id: co-payment-receipts
+    name: Quittungen über Zuzahlungen
+    nameEn: Co-payment receipts
+    description: Belege über gesetzliche Zuzahlungen, etwa aus der Apotheke. Eigenanteile wie beim Zahnersatz
+      zählen nicht dazu.
+  - id: co-payment-exemption-notice
+    name: Befreiungsbescheid von Zuzahlungen
+    nameEn: Co-payment exemption notice
+    description: Bescheinigung der Krankenkasse, dass für den Rest des Kalenderjahres keine Zuzahlungen mehr
+      zu leisten sind, oft mit Befreiungsausweis.
+
+conditions:
+  - id: not-life-threatening
+    question: Ist die Lage nach Ihrer Einschätzung nicht lebensbedrohlich?
+    questionEn: In your judgement, is the situation not life-threatening?
+  - id: practice-closed-cannot-wait
+    question: Ist Ihre Arztpraxis geschlossen und kann die Behandlung nicht bis zur nächsten Sprechstunde warten?
+    questionEn: Is your doctor's practice closed and can treatment not wait until the next opening hours?
+  - id: statutory-health-insured
+    question: Sind Sie gesetzlich krankenversichert?
+    questionEn: Do you have statutory health insurance?
+  - id: specialty-without-referral
+    question: Brauchen Sie einen Termin bei Haus-, Kinder-, Augen- oder Frauenarzt oder ein psychotherapeutisches
+      Erstgespräch?
+    questionEn: Do you need an appointment with a GP, paediatrician, ophthalmologist or gynaecologist, or an
+      initial psychotherapy consultation?
+  - id: uninsured-in-berlin
+    question: Leben Sie in Berlin und haben keine, keine ausreichende oder eine ungeklärte Krankenversicherung?
+    questionEn: Do you live in Berlin and have no, insufficient or unclear health insurance?
+  - id: health-insurer-chosen
+    question: Haben Sie sich für eine gesetzliche Krankenkasse entschieden?
+    questionEn: Have you chosen a statutory health insurance fund?
+  - id: other-insurance-ground
+    question: Gibt es für Sie einen anderen Grund für die gesetzliche Versicherung, etwa eine Beschäftigung
+      oder fehlende anderweitige Absicherung im Krankheitsfall?
+    questionEn: Is there another basis for statutory insurance, such as employment or having no other cover
+      for illness?
+  - id: in-psychosocial-crisis
+    question: Sind Sie oder eine nahestehende Person gerade in einer seelischen Krise?
+    questionEn: Are you or someone close to you in a mental health crisis right now?
+
+authorities:
+  - id: kv-berlin-on-call
+    name: Ärztlicher Bereitschaftsdienst der Kassenärztlichen Vereinigung Berlin
+    nameEn: Medical on-call service of the Berlin Association of Statutory Health Insurance Physicians
+    url: https://www.berlin.de/sen/gesundheit/gesundheitswesen/notdienste/
+    region: Berlin
+  - id: appointment-service-center
+    name: Terminservicestelle der Kassenärztlichen Vereinigung Berlin (116117)
+    nameEn: Appointment service centre of the Berlin Association of Statutory Health Insurance Physicians
+    url: https://www.116117-termine.de/
+    region: Berlin
+  - id: treating-practice
+    name: Behandelnde Arztpraxis (meist Hausarztpraxis)
+    nameEn: Treating doctor's practice (usually the GP)
+    url: https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117
+    region: Berlin
+  - id: uninsured-clearing-office
+    name: Clearingstelle für nicht krankenversicherte Menschen (Berliner Stadtmission)
+    nameEn: Clearing office for people without health insurance (Berliner Stadtmission)
+    url: https://www.berliner-stadtmission.de/clearingstelle
+    region: Berlin
+  - id: statutory-health-insurer
+    name: Gesetzliche Krankenkasse
+    nameEn: Statutory health insurance fund
+    url: https://www.gesetze-im-internet.de/sgb_5/__175.html
+    region: Berlin
+  - id: co-payment-recipient
+    name: Apotheke oder Leistungserbringer, an den die Zuzahlung geht
+    nameEn: Pharmacy or provider receiving the co-payment
+    url: https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/b/belastungsgrenze
+    region: Berlin
+  - id: berlin-crisis-service-office
+    name: Berliner Krisendienst
+    nameEn: Berlin crisis service
+    url: https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/hilfen-fuer-erwachsene/
+    region: Berlin
+
+contacts:
+  - id: medical-on-call-line
+    name: Ärztlicher Bereitschaftsdienst
+    phone: '116117'
+    url: https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php
+    kind: counseling
+    crisisKinds: [medical_urgent]
+    hours: Rund um die Uhr
+  - id: uninsured-clearing-office-contact
+    name: Clearingstelle für nicht krankenversicherte Menschen
+    phone: 030 690 33 5972
+    url: https://www.berliner-stadtmission.de/clearingstelle/oeffnungszeiten-und-kontakt
+    kind: counseling
+    hours: Telefon Mo und Do 13:30–16 Uhr, Di 10–15 Uhr, Fr 9–12 Uhr; offene Sprechstunde Mo 10–12:30 Uhr,
+      Mi 13–16:30 Uhr, Do 10–12:30 Uhr (Zinzendorfstraße 18, 10555 Berlin); Kapazität derzeit eingeschränkt
+  - id: berlin-crisis-service-line
+    name: Berliner Krisendienst
+    phone: 030 39063-00
+    url: https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/hilfen-fuer-erwachsene/
+    kind: counseling
+    crisisKinds: [self_harm]
+    hours: Regionale Standorte täglich 16–24 Uhr; überregionaler Bereitschaftsdienst täglich 0–8 Uhr sowie
+      an Wochenenden und Feiertagen 8–16 Uhr
+  - id: church-telephone-counseling
+    name: Kirchliche Telefonseelsorge Berlin
+    phone: 0800 111 0 222
+    url: https://www.berlin.de/lb/psychiatrie/hilfe-in-krisen/weitere-krisen-und-notrufnummern-fuer-erwachsene/
+    kind: counseling
+    crisisKinds: [self_harm]
+    hours: Rund um die Uhr
+
+relationships:
+  # Ärztlicher Bereitschaftsdienst
+  - type: ACHIEVES
+    from: medical-on-call-service
+    to: doctor-after-hours
+    properties: {}
+  - type: HANDLED_BY
+    from: medical-on-call-service
+    to: kv-berlin-on-call
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: medical-on-call-service
+    to: on-call-service-info
+    properties: {}
+  - type: DESCRIBED_BY
+    from: medical-on-call-service
+    to: kbv-patient-service
+    properties: {}
+  - type: DESCRIBED_BY
+    from: medical-on-call-service
+    to: berlin-health-on-call
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: medical-on-call-service
+    to: on-call-not-life-threatening
+    properties: {}
+  - type: ASKS
+    from: on-call-not-life-threatening
+    to: not-life-threatening
+    properties: {}
+  - type: SUPPORTED_BY
+    from: on-call-not-life-threatening
+    to: on-call-service-info
+    properties:
+      quote: In lebensbedrohlichen Fällen alarmieren Sie bitte den Rettungsdienst unter der Notrufnummer 112.
+  - type: ADVICE_FROM
+    from: on-call-not-life-threatening
+    to: fire-and-rescue-emergency
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: medical-on-call-service
+    to: on-call-cannot-wait
+    properties: {}
+  - type: ASKS
+    from: on-call-cannot-wait
+    to: practice-closed-cannot-wait
+    properties: {}
+  - type: SUPPORTED_BY
+    from: on-call-cannot-wait
+    to: kbv-patient-service
+    properties:
+      quote: wenn die eigene Arztpraxis geschlossen ist und die Behandlung nicht bis zum nächsten Tag warten kann.
+  - type: SUPPORTED_BY
+    from: on-call-cannot-wait
+    to: on-call-service-info
+    properties:
+      quote: Die Beschwerden treten zu einem Zeitpunkt auf, an dem die Praxen geschlossen sind
+  - type: ADVICE_FROM
+    from: on-call-cannot-wait
+    to: medical-on-call-line
+    properties: {}
+  # Facharzttermin über die Terminservicestelle
+  - type: ACHIEVES
+    from: specialist-appointment-referral
+    to: specialist-appointment
+    properties: {}
+  - type: HANDLED_BY
+    from: specialist-appointment-referral
+    to: appointment-service-center
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: specialist-appointment-referral
+    to: kbv-patient-service
+    properties: {}
+  - type: DESCRIBED_BY
+    from: specialist-appointment-referral
+    to: sgb5-appointments
+    properties: {}
+  - type: DESCRIBED_BY
+    from: specialist-appointment-referral
+    to: kbv-appointment-services
+    properties: {}
+  - type: DESCRIBED_BY
+    from: specialist-appointment-referral
+    to: appointment-service-portal
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: specialist-appointment-referral
+    to: appointment-statutory-insured
+    properties: {}
+  - type: ASKS
+    from: appointment-statutory-insured
+    to: statutory-health-insured
+    properties: {}
+  - type: SUPPORTED_BY
+    from: appointment-statutory-insured
+    to: appointment-service-portal
+    properties:
+      quote: Arzttermine für gesetzlich Versicherte online buchen
+  - type: ADVICE_FROM
+    from: appointment-statutory-insured
+    to: uninsured-clearing-office-contact
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: specialist-appointment-referral
+    to: appointment-referral-code
+    properties: {}
+  - type: ACCEPTS
+    from: appointment-referral-code
+    to: appointment-referral-code-evidence
+    properties: {}
+  - type: INCLUDES
+    from: appointment-referral-code-evidence
+    to: referral-with-placement-code
+    properties: {}
+  - type: SUPPORTED_BY
+    from: appointment-referral-code
+    to: sgb5-appointments
+    properties:
+      quote: Für die Vermittlung von Behandlungsterminen bei einem Facharzt muss mit Ausnahme
+  - type: SUPPORTED_BY
+    from: appointment-referral-code
+    to: kbv-appointment-services
+    properties:
+      quote: Patienten benötigen für die meisten Fachrichtungen von ihrem Arzt eine Überweisung mit einem Vermittlungscode.
+  - type: ACHIEVES
+    from: appointment-without-referral
+    to: specialist-appointment
+    properties: {}
+  - type: HANDLED_BY
+    from: appointment-without-referral
+    to: appointment-service-center
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: appointment-without-referral
+    to: kbv-appointment-services
+    properties: {}
+  - type: DESCRIBED_BY
+    from: appointment-without-referral
+    to: kbv-patient-service
+    properties: {}
+  - type: DESCRIBED_BY
+    from: appointment-without-referral
+    to: sgb5-appointments
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: appointment-without-referral
+    to: appointment-statutory-insured
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: appointment-without-referral
+    to: appointment-specialty-exempt
+    properties: {}
+  - type: ASKS
+    from: appointment-specialty-exempt
+    to: specialty-without-referral
+    properties: {}
+  - type: SUPPORTED_BY
+    from: appointment-specialty-exempt
+    to: kbv-appointment-services
+    properties:
+      quote: Ausgenommen sind Termine bei Haus-, Kinder-, Augen- und Frauenärzten sowie für ein psychotherapeutisches
+        Erstgespräch.
+  - type: SUPPORTED_BY
+    from: appointment-specialty-exempt
+    to: sgb5-appointments
+    properties:
+      quote: von Behandlungsterminen bei einem Augenarzt oder einem Frauenarzt
+  - type: HANDLED_BY
+    from: referral-code-issuance
+    to: treating-practice
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: referral-code-issuance
+    to: kbv-patient-service
+    properties: {}
+  - type: ISSUES
+    from: referral-code-issuance
+    to: referral-with-placement-code
+    properties:
+      sourceId: kbv-patient-service
+  # Krankenversicherung
+  - type: ACHIEVES
+    from: uninsured-clearing-counseling
+    to: health-insurance-coverage
+    properties: {}
+  - type: HANDLED_BY
+    from: uninsured-clearing-counseling
+    to: uninsured-clearing-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: uninsured-clearing-counseling
+    to: clearing-office-info
+    properties: {}
+  - type: DESCRIBED_BY
+    from: uninsured-clearing-counseling
+    to: clearing-office-contact
+    properties: {}
+  - type: DESCRIBED_BY
+    from: uninsured-clearing-counseling
+    to: berlin-uninsured
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: uninsured-clearing-counseling
+    to: clearing-uninsured-in-berlin
+    properties: {}
+  - type: ASKS
+    from: clearing-uninsured-in-berlin
+    to: uninsured-in-berlin
+    properties: {}
+  - type: SUPPORTED_BY
+    from: clearing-uninsured-in-berlin
+    to: clearing-office-info
+    properties:
+      quote: Die Clearingstelle berät alle Personen, die in Berlin leben und keine (ausreichende) Krankenversicherung
+        haben.
+  - type: SUPPORTED_BY
+    from: clearing-uninsured-in-berlin
+    to: berlin-uninsured
+    properties:
+      quote: Die Clearingstelle richtet sich an Menschen, die nicht krankenversichert sind
+  - type: ADVICE_FROM
+    from: clearing-uninsured-in-berlin
+    to: uninsured-clearing-office-contact
+    properties: {}
+  - type: ACHIEVES
+    from: statutory-health-insurance-membership
+    to: health-insurance-coverage
+    properties: {}
+  - type: HANDLED_BY
+    from: statutory-health-insurance-membership
+    to: statutory-health-insurer
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: statutory-health-insurance-membership
+    to: sgb5-insurer-choice
+    properties: {}
+  - type: DESCRIBED_BY
+    from: statutory-health-insurance-membership
+    to: sgb5-insured
+    properties: {}
+  - type: DESCRIBED_BY
+    from: statutory-health-insurance-membership
+    to: sgb5-health-card
+    properties: {}
+  - type: DESCRIBED_BY
+    from: statutory-health-insurance-membership
+    to: bmg-health-card
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: statutory-health-insurance-membership
+    to: membership-declaration
+    properties: {}
+  - type: ASKS
+    from: membership-declaration
+    to: health-insurer-chosen
+    properties: {}
+  - type: SUPPORTED_BY
+    from: membership-declaration
+    to: sgb5-insurer-choice
+    properties:
+      quote: Die Ausübung des Wahlrechts ist gegenüber der gewählten Krankenkasse zu erklären.
+  - type: HAS_REQUIREMENT
+    from: statutory-health-insurance-membership
+    to: membership-insurance-ground
+    properties: {}
+  - type: ACCEPTS
+    from: membership-insurance-ground
+    to: membership-basic-income-evidence
+    properties: {}
+  - type: INCLUDES
+    from: membership-basic-income-evidence
+    to: basic-income-notice
+    properties: {}
+  - type: ASKS
+    from: membership-insurance-ground
+    to: other-insurance-ground
+    properties: {}
+  - type: SUPPORTED_BY
+    from: membership-insurance-ground
+    to: sgb5-insured
+    properties:
+      quote: Personen in der Zeit, für die sie Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches
+        beziehen
+  - type: ADVICE_FROM
+    from: membership-insurance-ground
+    to: uninsured-clearing-office-contact
+    properties: {}
+  - type: ISSUES
+    from: statutory-health-insurance-membership
+    to: health-insurance-card
+    properties:
+      sourceId: sgb5-health-card
+  - type: ACHIEVES
+    from: basic-income-support
+    to: health-insurance-coverage
+    properties: {}
+  - type: DESCRIBED_BY
+    from: basic-income-support
+    to: ba-health-insurance
+    properties: {}
+  # Zuzahlungsbefreiung
+  - type: ACHIEVES
+    from: co-payment-exemption-service
+    to: co-payment-exemption
+    properties: {}
+  - type: HANDLED_BY
+    from: co-payment-exemption-service
+    to: statutory-health-insurer
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: co-payment-exemption-service
+    to: sgb5-copay
+    properties: {}
+  - type: DESCRIBED_BY
+    from: co-payment-exemption-service
+    to: vz-copay-exemption
+    properties: {}
+  - type: DESCRIBED_BY
+    from: co-payment-exemption-service
+    to: bmg-copay-limit
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: co-payment-exemption-service
+    to: copay-receipts
+    properties: {}
+  - type: ACCEPTS
+    from: copay-receipts
+    to: copay-receipts-evidence
+    properties: {}
+  - type: INCLUDES
+    from: copay-receipts-evidence
+    to: co-payment-receipts
+    properties: {}
+  - type: SUPPORTED_BY
+    from: copay-receipts
+    to: vz-copay-exemption
+    properties:
+      quote: Zusammen mit dem Antrag müssen Sie alle Original-Quittungen über die geleisteten Zuzahlungen
+  - type: SUPPORTED_BY
+    from: copay-receipts
+    to: bmg-copay-limit
+    properties:
+      quote: die Quittungen sammeln
+  - type: HAS_REQUIREMENT
+    from: co-payment-exemption-service
+    to: copay-income
+    properties: {}
+  - type: ACCEPTS
+    from: copay-income
+    to: copay-income-proof-evidence
+    properties: {}
+  - type: INCLUDES
+    from: copay-income-proof-evidence
+    to: income-proof
+    properties: {}
+  - type: ACCEPTS
+    from: copay-income
+    to: copay-basic-income-evidence
+    properties: {}
+  - type: INCLUDES
+    from: copay-basic-income-evidence
+    to: basic-income-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: copay-income
+    to: vz-copay-exemption
+    properties:
+      quote: Kopien der Einkommensnachweise (zum Beispiel Gehaltsbescheinigung)
+  - type: SUPPORTED_BY
+    from: copay-income
+    to: sgb5-copay
+    properties:
+      quote: nur der Regelbedarf nach § 20 Absatz 2 Satz 1 des Zweiten Buches maßgeblich.
+  - type: ISSUES
+    from: co-payment-exemption-service
+    to: co-payment-exemption-notice
+    properties:
+      sourceId: sgb5-copay
+  - type: HANDLED_BY
+    from: co-payment-receipt-issuance
+    to: co-payment-recipient
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: co-payment-receipt-issuance
+    to: bmg-copay-limit
+    properties: {}
+  - type: ISSUES
+    from: co-payment-receipt-issuance
+    to: co-payment-receipts
+    properties:
+      sourceId: bmg-copay-limit
+  # Seelische Krise
+  - type: ACHIEVES
+    from: berlin-crisis-service
+    to: mental-health-crisis-support
+    properties: {}
+  - type: HANDLED_BY
+    from: berlin-crisis-service
+    to: berlin-crisis-service-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: berlin-crisis-service
+    to: berlin-crisis-service-info
+    properties: {}
+  - type: DESCRIBED_BY
+    from: berlin-crisis-service
+    to: berlin-crisis-service-site
+    properties: {}
+  - type: DESCRIBED_BY
+    from: berlin-crisis-service
+    to: berlin-crisis-line
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: berlin-crisis-service
+    to: crisis-psychosocial
+    properties: {}
+  - type: ASKS
+    from: crisis-psychosocial
+    to: in-psychosocial-crisis
+    properties: {}
+  - type: SUPPORTED_BY
+    from: crisis-psychosocial
+    to: berlin-crisis-service-site
+    properties:
+      quote: hilft schnell und qualifiziert bei psychosozialen Krisen bis hin zu akuten psychiatrischen Notsituationen
+  - type: ADVICE_FROM
+    from: crisis-psychosocial
+    to: berlin-crisis-service-line
+    properties: {}
+  - type: ADVICE_FROM
+    from: crisis-psychosocial
+    to: telephone-counseling
+    properties: {}
+  - type: ADVICE_FROM
+    from: crisis-psychosocial
+    to: church-telephone-counseling
+    properties: {}
+  - type: ADVICE_FROM
+    from: crisis-psychosocial
+    to: fire-and-rescue-emergency
+    properties: {}

@@ -1,0 +1,989 @@
+sources:
+  - id: berlin-asylum-benefits
+    title: Leistungen nach dem Asylbewerberleistungsgesetz beantragen
+    url: https://service.berlin.de/dienstleistung/324475/
+    publisher: Land Berlin · ServicePortal
+    retrievedAt: 2026-11-24
+    section: Voraussetzungen, erforderliche Unterlagen, Gebühren und Zuständigkeit
+  - id: berlin-refugee-benefits
+    title: Geld & Sachleistungen
+    url: https://www.berlin.de/lfu/leistungen/geld-sachleistungen/
+    publisher: Land Berlin · Landesamt für Flüchtlingsangelegenheiten und Unterbringung
+    retrievedAt: 2026-11-24
+    section: Leistungsbescheid, Leistungsstelle und Anrechnung eigenen Einkommens
+  - id: berlin-asylum-benefits-jurisdiction
+    title: VV ZustAsylbLG
+    url: https://sozialrecht.berlin.de/kategorie/ausfuehrungsvorschriften/vv-zustasylblg-1615057.html
+    publisher: Land Berlin · Berliner Sozialrecht
+    retrievedAt: 2026-11-24
+    section: Abschnitt II Nr. 3 Abs. 1 Nr. 3
+  - id: asylum-benefits-eligibility-law
+    title: Asylbewerberleistungsgesetz (AsylbLG)
+    url: https://www.gesetze-im-internet.de/asylblg/__1.html
+    publisher: Gesetze im Internet · Bundesministerium der Justiz und Bundesamt für Justiz
+    retrievedAt: 2026-11-24
+    section: § 1 Abs. 1 Nr. 1 und 1a sowie Abs. 2 und 3
+  - id: asylum-basic-benefits-law
+    title: Asylbewerberleistungsgesetz (AsylbLG)
+    url: https://www.gesetze-im-internet.de/asylblg/__3.html
+    publisher: Gesetze im Internet · Bundesministerium der Justiz und Bundesamt für Justiz
+    retrievedAt: 2026-11-24
+    section: § 3 Abs. 1 bis 3 – Bedarf und Leistungsformen
+  - id: asylum-procedure-document-law
+    title: Asylgesetz (AsylG)
+    url: https://www.gesetze-im-internet.de/asylvfg_1992/BJNR111260992.html
+    publisher: Gesetze im Internet · Bundesministerium der Justiz und Bundesamt für Justiz
+    retrievedAt: 2026-11-24
+    section: §§ 13a, 14 und 63 bis 64 – Registrierung, Antragseinreichung und Nachweise
+  - id: berlin-broadcast-exemption
+    title: Rundfunkbeitrag – Befreiung oder Ermäßigung beantragen
+    url: https://service.berlin.de/dienstleistung/324531/
+    publisher: Land Berlin · ServicePortal
+    retrievedAt: 2026-11-24
+    section: Verfahrensablauf, Voraussetzungen, erforderliche Unterlagen und Gebühren
+  - id: bamf-integration-course-leaflet
+    title: Merkblatt zum Integrationskurs
+    url: https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Integrationskurse/Kursteilnehmer/Merkblaetter/630-009_merkblatt-zum-antrag-auf-zulassung.pdf?__blob=publicationFile&v=1
+    publisher: Bundesamt für Migration und Flüchtlinge
+    retrievedAt: 2026-11-24
+    section: Stand August 2026, S. 1–3 und 5–6 – Teilnahme, Zulassung, Anmeldung und Kosten
+  - id: integration-course-admission-law
+    title: Integrationskursverordnung (IntV)
+    url: https://www.gesetze-im-internet.de/intv/BJNR337000004.html
+    publisher: Gesetze im Internet · Bundesministerium der Justiz und Bundesamt für Justiz
+    retrievedAt: 2026-11-24
+    section: §§ 3 bis 7 – Kursziel, Teilnahmerecht, Zulassung, Bestätigung und Anmeldung
+  - id: integration-course-fee-law
+    title: Integrationskursverordnung (IntV)
+    url: https://www.gesetze-im-internet.de/intv/BJNR337000004.html
+    publisher: Gesetze im Internet · Bundesministerium der Justiz und Bundesamt für Justiz
+    retrievedAt: 2026-11-24
+    section: § 9 Abs. 1, 2 und 5 – Kostenbeitrag und Befreiung
+
+goals:
+  - id: asylum-basic-needs-support
+    name: Als asylsuchende Person Hilfe zum Leben bekommen
+    nameEn: Get help with living costs as an asylum seeker
+    aliases: [AsylbLG, Asylbewerberleistungen, Geld vom LFU, Grundleistungen im Asylverfahren, Ankunftsnachweis, Aufenthaltsgestattung, Bescheinigung zum Asylverfahren]
+    description: Während des Asylverfahrens in Berlin Hilfe für den Lebensunterhalt bekommen, etwa für Essen, Unterkunft, Heizung und Kleidung.
+  - id: integration-course-access
+    name: An einem Integrationskurs teilnehmen
+    nameEn: Attend an integration course
+    aliases: [Deutschkurs, Integrationskurs, BAMF-Zulassung, Berechtigungsschein, Teilnahmerecht, kostenloser Integrationskurs, BAMF-Kostenbefreiung, Kursgebühr erlassen]
+    description: Einen Deutsch- und Orientierungskurs besuchen und bei Bedarf Hilfe bei den Kurskosten bekommen.
+
+services:
+  - id: asylum-basic-benefits-lfu
+    name: Grundleistungen nach dem AsylbLG beim LFU
+    nameEn: Basic asylum seeker benefits from Berlin’s LFU
+    description: >-
+      Grundleistungen nach § 3 AsylbLG für volljährige, Berlin zugewiesene Personen im laufenden Asylverfahren
+      mit Aufenthaltsgestattung oder Ankunftsnachweis beantragen. Das LFU prüft den individuellen Bedarf.
+    summary: >-
+      Bekommen Sie Hilfe für Essen, Unterkunft, Heizung, Kleidung und den persönlichen Alltag. Wenn Sie
+      Berlin für Ihr laufendes Asylverfahren zugewiesen wurden, reichen Sie Antrag, Anlage und Ihre
+      Unterlagen beim Leistungsbereich des LFU ein. Das LFU prüft Einkommen und Vermögen. Je nach
+      Unterbringung erhalten Sie Leistungen etwa als Sachleistungen, in Geld oder über eine Bezahlkarte.
+      Der Antrag ist gebührenfrei.
+    summaryEn: >-
+      Get help with food, housing, heating, clothing and daily personal needs. If you have been assigned
+      to Berlin for your ongoing asylum procedure, submit the application, annex and supporting documents
+      to the LFU benefits office. It checks your income and assets. Depending on where you are housed,
+      you may receive support in kind, in cash or via a payment card. There is no application fee.
+    url: https://service.berlin.de/dienstleistung/324475/
+    initiatedBy: applicant
+  - id: asylum-arrival-certificate-issuance
+    name: Ankunftsnachweis bei der Registrierung des Asylantrags
+    nameEn: Arrival certificate on registration of an asylum application
+    description: Erstausstellung bei der zuerst kontaktierten Aufnahmeeinrichtung im regulären Verfahren in Berlin.
+    summary: >-
+      Erhalten Sie einen Ankunftsnachweis, wenn die Aufnahmeeinrichtung Ihren Asylantrag registriert und
+      er noch nicht förmlich eingereicht ist. Die Einrichtung stellt den Nachweis bei der Registrierung
+      aus. Mit der Ausstellung der Aufenthaltsgestattung verliert der Ankunftsnachweis seine Gültigkeit.
+    summaryEn: >-
+      Get an arrival certificate when the reception facility registers your asylum application before
+      formal lodging. The facility issues the certificate at registration. It ceases to be valid when
+      your certificate of permission to stay is issued.
+    url: https://www.berlin.de/lfu/ankommen/registrierung-laf/
+    initiatedBy: authority
+  - id: asylum-stay-certificate-bamf-issuance
+    name: Bescheinigung über die Aufenthaltsgestattung vom BAMF
+    nameEn: BAMF certificate of permission to stay during the asylum procedure
+    description: Regulärer Ausstellungsweg bei Wohnpflicht in einer Aufnahmeeinrichtung.
+    summary: >-
+      Lassen Sie Ihren gestatteten Aufenthalt im Asylverfahren bescheinigen. Wenn Sie keinen
+      Aufenthaltstitel haben und in einer Aufnahmeeinrichtung wohnen müssen, stellt das BAMF die
+      Bescheinigung bei der förmlichen Einreichung des Asylantrags oder kurz danach aus.
+    summaryEn: >-
+      Get written proof of permission to stay during your asylum procedure. If you have no residence
+      permit and are required to live in a reception facility, BAMF issues the certificate when you
+      formally lodge your asylum application or as soon as possible afterwards.
+    url: https://www.berlin.de/lfu/ankommen/asylantrag-bamf/
+    initiatedBy: authority
+  - id: asylum-stay-certificate-immigration-office-issuance
+    name: Bescheinigung über die Aufenthaltsgestattung vom LEA
+    nameEn: Berlin immigration office certificate of permission to stay during the asylum procedure
+    description: Ausstellungsweg nach § 63 Abs. 2 Satz 2 AsylG bei Berliner Zuständigkeit.
+    summary: >-
+      Lassen Sie Ihren gestatteten Aufenthalt bescheinigen. Wenn Ihre Aufenthaltsgestattung auf
+      Berlin beschränkt ist oder Sie dort wohnen müssen und das BAMF für die Ausstellung nicht
+      zuständig ist, beantragen Sie die Bescheinigung beim LEA. In diesem Zweig erfolgt der Antrag
+      innerhalb von drei Tagen nach der Aufforderung bei der Asylantragstellung.
+    summaryEn: >-
+      Get proof of permission to stay. If your permission is restricted to Berlin or you must live
+      there and BAMF does not issue the certificate in your case, apply to the Berlin Immigration
+      Office. In this route, apply within three days of being instructed to do so when applying for asylum.
+    url: https://www.berlin.de/einwanderung/aufenthalt/informationen-fuer-gefluechtete/artikel.1462316.php
+    initiatedBy: applicant
+  - id: broadcast-fee-exemption-asylum-benefits
+    name: Rundfunkbeitragsbefreiung bei Bezug von AsylbLG-Leistungen
+    nameEn: Broadcasting licence fee exemption for asylum seeker benefit recipients
+    description: Antrag beim Beitragsservice mit Befreiungsgrund 404 für eine beitragspflichtige Wohnung.
+    summary: >-
+      Sparen Sie den Rundfunkbeitrag für Ihre beitragspflichtige Wohnung, wenn Sie AsylbLG-Leistungen
+      erhalten. Schicken Sie den unterschriebenen Antrag mit einer lesbaren Kopie Ihres
+      Bewilligungsbescheids oder einer geeigneten Bescheinigung an den Beitragsservice. Die Befreiung
+      ist gebührenfrei und kann höchstens drei Jahre ab Antragstellung zurückreichen.
+    summaryEn: >-
+      Stop paying the broadcasting fee for your home if it is liable for the fee and you receive
+      asylum seeker benefits. Send the signed application and a legible copy of your award notice
+      or an appropriate official certificate to the Contribution Service. Applying is free and the
+      exemption can cover up to three years before the date you apply.
+    url: https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen/empfaenger-von-sozialleistungen
+    initiatedBy: applicant
+  - id: integration-course-admission-bamf
+    name: Zulassung zum Integrationskurs durch das BAMF
+    nameEn: BAMF admission to an integration course
+    description: Antrag auf Zulassung nach § 44 Abs. 4 AufenthG mit Prüfung des Integrationsbedarfs und verfügbarer Plätze.
+    summary: >-
+      Beantragen Sie Zugang zu einem Deutsch- und Orientierungskurs beim BAMF, auch über einen
+      zugelassenen Kursträger. Das BAMF berücksichtigt Integrationsbedarf und freie Plätze.
+      Personen mit Aufenthaltserlaubnis nach § 24 AufenthG gehören zu den vorrangigen Gruppen.
+      Mit der ein Jahr gültigen Bestätigung melden Sie sich beim Kursträger an.
+      Kostenbefreiung können Sie zugleich mit der Zulassung beantragen.
+    summaryEn: >-
+      Apply to BAMF for access to a German language and orientation course, either directly or
+      through an approved course provider. BAMF considers integration needs and available places.
+      People with a residence permit under section 24 of the Residence Act are among the priority
+      groups. Use the admission confirmation, valid for one year, to enrol with a provider.
+      You can request a fee exemption at the same time as admission.
+    url: https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99011002007000
+    initiatedBy: applicant
+  - id: integration-course-entitlement-confirmation-lfu
+    name: Bestätigung der Integrationskursberechtigung bei Verpflichtung durch das LFU
+    nameEn: Confirmation of integration course entitlement after an LFU attendance order
+    description: Das LFU bestätigt das Teilnahmerecht im Fall einer Verpflichtung nach § 44a Abs. 1 Satz 1 Nr. 4 AufenthG.
+    summary: >-
+      Erhalten Sie einen Nachweis für die Anmeldung beim Kursträger. Wenn das LFU Sie als
+      AsylbLG-Leistungsträger zur Teilnahme am Integrationskurs verpflichtet, bestätigt es
+      Ihr Teilnahmerecht. Das LFU vermerkt die Verpflichtung und die Gültigkeitsgrenze auf
+      der Bestätigung. Melden Sie sich bei einer Verpflichtung unverzüglich an.
+    summaryEn: >-
+      Get the document you need to enrol with a course provider. If the LFU, as your asylum seeker
+      benefits authority, requires you to attend an integration course, it confirms your right to
+      attend. The confirmation states the attendance obligation and when the entitlement expires.
+      Enrol without delay if you are required to attend.
+    url: https://www.berlin.de/lfu/leistungen/geld-sachleistungen/
+    initiatedBy: authority
+  - id: integration-course-fee-exemption-asylum-benefits
+    name: BAMF-Kostenbefreiung für den Integrationskurs bei AsylbLG-Bezug
+    nameEn: BAMF integration course fee exemption for asylum seeker benefit recipients
+    description: Antragsbefreiung für teilnahmeberechtigte, beitragspflichtige Personen mit aktuellem AsylbLG-Bezug nach § 9 Abs. 2 Satz 1 Nr. 1 IntV.
+    summary: >-
+      Lassen Sie den Kursbeitrag erlassen, wenn Sie teilnahmeberechtigt und beitragspflichtig sind und
+      AsylbLG-Leistungen beziehen. Reichen Sie bei Ihrer BAMF-Regionalstelle den Antrag mit einer Kopie
+      des aktuellen Nachweises ein. Das geht auch zusammen mit dem Zulassungsantrag. Stellen Sie den
+      Antrag möglichst vor Kursbeginn. Wird er erst im laufenden Kurs gestellt, gilt die Befreiung
+      nicht rückwirkend ab Kursbeginn.
+    summaryEn: >-
+      Get the course fee waived if you are entitled to attend, owe a fee and receive asylum seeker
+      benefits. Apply to your BAMF regional office with a copy of current proof. You can apply for
+      admission and the fee waiver together. Apply before the course starts if possible. If you
+      apply during the course, the exemption cannot be backdated to its start.
+    url: https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99011029080000
+    initiatedBy: applicant
+
+requirements:
+  - id: asylum-benefits-berlin-assignment
+    description: >-
+      Für diese LFU-Variante läuft das Asylverfahren noch und die Person ist dafür Berlin zugewiesen.
+      Bei einem Wechsel des Verfahrens- oder Aufenthaltsstatus ist die zuständige Stelle erneut zu klären.
+    descriptionEn: >-
+      This LFU route is for applicants assigned to Berlin whose asylum procedure is still under way.
+      Check which office is responsible if the procedure or residence status changes.
+  - id: asylum-benefits-actual-presence
+    description: Die asylsuchende Person hält sich tatsächlich in Deutschland auf.
+    descriptionEn: The asylum seeker is physically present in Germany.
+  - id: asylum-benefits-current-status
+    description: >-
+      Legen Sie für diese Variante die gültige Aufenthaltsgestattung oder den gültigen Ankunftsnachweis vor.
+      Bringen Sie vorhandene weitere Personal- und Aufenthaltspapiere zur Klärung mit.
+    descriptionEn: >-
+      For this route, provide either your valid certificate of permission to stay or your valid arrival
+      certificate. Bring any other identity or residence documents you have for clarification.
+  - id: asylum-benefits-no-excluding-residence-title
+    description: >-
+      Das LFU prüft, ob ein anderer Aufenthaltstitel mit einer Gesamtgültigkeit von mehr als sechs Monaten
+      den Anspruch ausschließt. Für die in § 1 Abs. 1 Nr. 3 AsylbLG genannten Aufenthaltserlaubnisse
+      gelten eigene Regeln.
+    descriptionEn: >-
+      The LFU checks whether another residence title valid for more than six months in total rules out
+      an entitlement. The permits listed in section 1(1) no. 3 AsylbLG are subject to separate rules.
+    assessmentOnly: true
+  - id: asylum-benefits-financial-need
+    description: >-
+      Das LFU prüft, ob und in welcher Höhe Hilfe zum Lebensunterhalt nötig ist.
+      Einkommen und Vermögen können die Höhe der Leistung beeinflussen.
+    descriptionEn: >-
+      The LFU assesses whether and how much support is needed to cover living costs.
+      Income and assets can affect the amount of support.
+    assessmentOnly: true
+  - id: asylum-benefits-income-evidence-needed
+    description: Bereiten Sie bei vorhandenem Einkommen die vom LFU im Einzelfall verlangten Einkommensnachweise vor.
+    descriptionEn: If you have income, prepare the proof of income requested by the LFU for your case.
+    assessmentOnly: true
+  - id: asylum-benefits-asset-evidence-needed
+    description: Bereiten Sie bei vorhandenem Vermögen die vom LFU im Einzelfall verlangten Vermögensnachweise vor.
+    descriptionEn: If you have assets, prepare the proof of assets requested by the LFU for your case.
+    assessmentOnly: true
+  - id: asylum-benefits-additional-needs
+    description: >-
+      Falls Sie im Antrag einen weiteren notwendigen Bedarf geltend machen, klären Sie mit dem LFU,
+      welchen Nachweis es dafür braucht.
+    descriptionEn: If you claim any additional essential needs, ask the LFU what evidence it needs for them.
+    assessmentOnly: true
+  - id: asylum-benefits-application-papers
+    description: Für den Antrag gehören der Antrag auf Sozialhilfe und die dazugehörige Anlage zusammen.
+    descriptionEn: Submit the social assistance application form together with its annex.
+  - id: asylum-arrival-registration-stage
+    description: >-
+      Die zuerst kontaktierte Aufnahmeeinrichtung registriert den Asylantrag im regulären Verfahren.
+      Der Antrag ist zu diesem Zeitpunkt noch nicht förmlich eingereicht.
+    descriptionEn: >-
+      The first reception facility contacted registers the asylum application in the regular procedure.
+      At this point the application has yet to be formally lodged.
+  - id: asylum-stay-certificate-application-stage
+    description: Voraussetzung für die Erstausstellung ist die Einreichung des Asylantrags ohne bestehenden Aufenthaltstitel.
+    descriptionEn: The first certificate is issued when the asylum application is lodged and you have no existing residence title.
+  - id: asylum-stay-certificate-reception-obligation
+    description: In diesem regulären Ausstellungsweg ist das BAMF bei Wohnpflicht in einer Aufnahmeeinrichtung zuständig.
+    descriptionEn: In this standard route, BAMF is responsible while you are required to live in a reception facility.
+  - id: asylum-stay-certificate-berlin-immigration-jurisdiction
+    description: >-
+      Das Berliner LEA ist für diesen Zweig zuständig, wenn weder die Wohnpflicht in einer
+      Aufnahmeeinrichtung noch ein anderer BAMF-Zuständigkeitsfall nach § 63 Abs. 2 Satz 1 AsylG
+      vorliegt und Berlin der Gestattungsbezirk oder der vorgeschriebene Wohnort ist.
+    descriptionEn: >-
+      The Berlin Immigration Office handles this route if BAMF is not responsible under section 63(2)
+      sentence 1 AsylG and Berlin is either the district of your permission to stay or your required place of residence.
+  - id: broadcast-asylum-benefits-liable-dwelling
+    description: Klären Sie, ob für Ihre Wohnung ein Rundfunkbeitrag anfällt und Sie eine Befreiung benötigen.
+    descriptionEn: Check whether your home is liable for the broadcasting fee and you need an exemption.
+  - id: broadcast-asylum-benefits-receipt
+    description: >-
+      Sie beziehen AsylbLG-Leistungen im beantragten Zeitraum. Die lesbare Kopie des
+      Bewilligungsbescheids oder einer geeigneten Behördenbescheinigung muss Ihren Namen,
+      die bewilligte Leistung und den Leistungszeitraum erkennen lassen.
+    descriptionEn: >-
+      You receive asylum seeker benefits during the period you are applying for. A legible copy of the
+      award notice or official certificate must show your name, the benefit and the award period.
+  - id: broadcast-asylum-benefits-application
+    description: Füllen Sie den Befreiungsantrag aus, unterschreiben Sie ihn und senden Sie ihn mit dem Nachweis ab.
+    descriptionEn: Complete and sign the exemption application and send it with the supporting evidence.
+  - id: integration-course-admission-procedure
+    description: >-
+      Klären Sie mit dem BAMF, ob die Zulassung nach § 44 Abs. 4 AufenthG für Ihren Fall der
+      passende Zugang ist. Ein gesetzlicher Teilnahmeanspruch oder eine schon ausgesprochene
+      Teilnahmeverpflichtung können das Teilnahmerecht bereits begründen.
+    descriptionEn: >-
+      Check with BAMF whether applying under section 44(4) of the Residence Act is the right route.
+      A statutory entitlement or an existing order to attend may already give you a right to take part.
+  - id: integration-course-admission-application
+    description: Reichen Sie beim BAMF einen vollständigen Zulassungsantrag ein, bei Bedarf über einen zugelassenen Kursträger.
+    descriptionEn: Submit a complete application for admission to BAMF, through an approved provider if you wish.
+  - id: integration-course-admission-integration-need
+    description: >-
+      Das BAMF berücksichtigt den individuellen Integrationsbedarf und die gesetzlich
+      vorrangig zu berücksichtigenden Personengruppen.
+    descriptionEn: BAMF considers individual integration needs and the groups given priority by law.
+    assessmentOnly: true
+  - id: integration-course-admission-available-place
+    description: Das BAMF prüft, ob im Rahmen der verfügbaren Haushaltsmittel ein Kursplatz vergeben werden kann.
+    descriptionEn: BAMF checks whether a course place can be offered within the available budget.
+    assessmentOnly: true
+  - id: integration-course-lfu-attendance-order
+    description: Das LFU hat Sie als zuständiger Leistungsträger nach § 44a Abs. 1 Satz 1 Nr. 4 AufenthG zur Teilnahme verpflichtet.
+    descriptionEn: >-
+      The LFU has required you to attend under section 44a(1) sentence 1 no. 4 of the Residence Act
+      in its role as your asylum seeker benefits authority.
+  - id: integration-course-fee-payable
+    description: Der Befreiungsantrag betrifft Personen, die für den Integrationskurs einen Kostenbeitrag leisten müssen.
+    descriptionEn: This exemption application is for people who owe a contribution to the course fee.
+  - id: integration-course-fee-participation
+    description: >-
+      Für die Befreiung muss ein gültiges Teilnahmerecht bestehen. Beim gemeinsamen Antrag
+      entscheidet das BAMF über die Zulassung und die Kostenbefreiung im selben Verfahren.
+    descriptionEn: >-
+      A valid entitlement to attend is required for the exemption. You can ask BAMF to
+      consider admission and the fee exemption together.
+  - id: integration-course-fee-asylum-benefits-receipt
+    description: Für diesen Befreiungsgrund beziehen Sie aktuell AsylbLG-Leistungen und belegen den Bezug mit einem aktuellen Nachweis in Kopie.
+    descriptionEn: For this exemption ground, you currently receive asylum seeker benefits and provide a copy of current proof.
+  - id: integration-course-fee-application
+    description: >-
+      Beantragen Sie die Kostenbefreiung schriftlich bei der zuständigen BAMF-Regionalstelle.
+      Das BAMF kann in bestimmten Fällen auf einen gesonderten Antrag verzichten.
+    descriptionEn: >-
+      Apply in writing to the responsible BAMF regional office. In some cases, BAMF may waive
+      the requirement to apply separately.
+
+evidence_lists:
+  - id: asylum-benefits-application-evidence
+    description: Antrag auf Sozialhilfe mit der zugehörigen Anlage
+  - id: asylum-benefits-stay-certificate-evidence
+    description: Gültige Bescheinigung über die Aufenthaltsgestattung
+  - id: asylum-benefits-arrival-certificate-evidence
+    description: Gültiger Ankunftsnachweis
+  - id: asylum-benefits-income-evidence
+    description: Bei vorhandenem Einkommen die im Einzelfall vom LFU verlangten Einkommensnachweise
+  - id: asylum-benefits-asset-evidence
+    description: Bei vorhandenem Vermögen die im Einzelfall vom LFU verlangten Vermögensnachweise
+  - id: broadcast-asylum-benefits-notice-evidence
+    description: Lesbare Kopie des AsylbLG-Bewilligungsbescheids mit Name, Leistung und Bezugszeitraum
+  - id: broadcast-asylum-benefits-certificate-evidence
+    description: Lesbare Kopie der Behördenbescheinigung mit Name, Leistung und Bezugszeitraum
+  - id: broadcast-asylum-benefits-application-evidence
+    description: Ausgefüllter und unterschriebener Befreiungsantrag
+  - id: integration-course-participation-evidence
+    description: Gültige Bestätigung der Integrationskurs-Teilnahmeberechtigung
+  - id: integration-course-asylum-benefits-notice-evidence
+    description: Kopie des aktuellen AsylbLG-Bewilligungsbescheids
+
+document_types:
+  - id: asylum-arrival-certificate
+    name: Ankunftsnachweis für Asylsuchende
+    nameEn: Asylum seeker arrival certificate
+    description: Bescheinigung über die Meldung als Asylantragsteller nach § 63a AsylG.
+  - id: asylum-stay-certificate
+    name: Bescheinigung über die Aufenthaltsgestattung
+    nameEn: Certificate of permission to stay during the asylum procedure
+    description: Bescheinigung über den gestatteten Aufenthalt im Asylverfahren nach § 63 AsylG.
+  - id: asylum-benefits-application-form
+    name: Antrag auf Sozialhilfe für AsylbLG-Leistungen
+    nameEn: Social assistance application form for asylum seeker benefits
+    description: Vom ServicePortal für den AsylbLG-Antrag benannter Hauptantrag.
+  - id: asylum-benefits-application-annex
+    name: Anlage zum AsylbLG-Antrag
+    nameEn: Annex to the asylum seeker benefits application
+    description: Anlage, die laut ServicePortal mit dem Hauptantrag einzureichen ist.
+  - id: asylum-benefits-award-notice
+    name: AsylbLG-Bewilligungsbescheid
+    nameEn: Asylum seeker benefits award notice
+    description: Bescheid des zuständigen Leistungsträgers über die Bewilligung von Leistungen nach dem AsylbLG.
+  - id: asylum-benefits-contribution-certificate
+    name: AsylbLG-Bescheinigung für den Beitragsservice
+    nameEn: Asylum seeker benefit certificate for the Contribution Service
+    description: Behördenbescheinigung über den AsylbLG-Bezug mit Name, Leistung und Leistungszeitraum.
+  - id: broadcast-fee-exemption-application-form
+    name: Antrag auf Befreiung vom Rundfunkbeitrag
+    nameEn: Broadcasting licence fee exemption application form
+    description: Ausgefülltes und unterschriebenes Formular für den Beitragsservice.
+  - id: integration-course-participation-certificate
+    name: Bestätigung der Teilnahmeberechtigung zum Integrationskurs
+    nameEn: Confirmation of entitlement to attend an integration course
+    description: >-
+      Amtliche Bestätigung des Teilnahmerechts, etwa die BAMF-Zulassung oder die schriftliche
+      Bestätigung bei einer Verpflichtung durch den AsylbLG-Leistungsträger.
+  - id: integration-course-fee-exemption-notice
+    name: BAMF-Bescheid über die Integrationskurs-Kostenbefreiung
+    nameEn: BAMF decision granting an integration course fee exemption
+    description: Entscheidung über die bewilligte Befreiung vom Kostenbeitrag nach § 9 Abs. 2 IntV.
+
+conditions:
+  - id: asylum-case-assigned-to-berlin
+    question: Wurden Sie für Ihr noch laufendes Asylverfahren dem Land Berlin zugewiesen?
+    questionEn: Have you been assigned to Berlin for your ongoing asylum procedure?
+  - id: asylum-applicant-present-in-germany
+    question: Halten Sie sich zurzeit in Deutschland auf?
+    questionEn: Are you currently in Germany?
+  - id: asylum-benefits-residence-title-check
+    question: Hat das LFU geklärt, ob ein anderer Aufenthaltstitel mit mehr als sechs Monaten Gesamtgültigkeit Ihren Anspruch berührt?
+    questionEn: Has the LFU checked whether another residence title valid for more than six months in total affects your claim?
+  - id: asylum-benefits-living-cost-support-needed
+    question: Brauchen Sie Unterstützung, weil Ihre verfügbaren Mittel für den Lebensunterhalt nicht ausreichen?
+    questionEn: Do you need support because your available funds cannot cover your basic living costs?
+  - id: asylum-benefits-no-income-evidence-needed
+    question: Hat das LFU geklärt, dass Sie in Ihrem Fall keine weiteren Einkommensnachweise benötigen?
+    questionEn: Has the LFU confirmed that you need no further proof of income for your case?
+  - id: asylum-benefits-no-asset-evidence-needed
+    question: Hat das LFU geklärt, dass Sie in Ihrem Fall keine weiteren Vermögensnachweise benötigen?
+    questionEn: Has the LFU confirmed that you need no further proof of assets for your case?
+  - id: asylum-benefits-extra-evidence-clarified
+    question: >-
+      Geht es nur um den Grundbedarf, oder haben Sie bei zusätzlichem Bedarf die dafür nötigen
+      Nachweise bereits mit dem LFU geklärt?
+    questionEn: >-
+      Are you claiming only basic needs, or have you already checked with the LFU what evidence is
+      needed for any additional needs you are claiming?
+  - id: asylum-application-at-registration-stage
+    question: Wird oder wurde Ihr Asylantrag in der Berliner Aufnahmeeinrichtung registriert und ist er noch nicht förmlich eingereicht?
+    questionEn: Is your asylum application being registered or already registered at the Berlin reception facility, with formal lodging still pending?
+  - id: asylum-application-lodged-without-residence-title
+    question: Haben Sie Ihren Asylantrag förmlich eingereicht und besitzen Sie derzeit keinen Aufenthaltstitel?
+    questionEn: Have you formally lodged your asylum application, and do you currently have no residence title?
+  - id: asylum-reception-facility-obligation
+    question: Müssen Sie in einer Aufnahmeeinrichtung wohnen?
+    questionEn: Are you required to live in a reception facility?
+  - id: asylum-stay-certificate-berlin-immigration-office-responsible
+    question: Hat das BAMF Sie für die Ausstellung der Bescheinigung an das Berliner LEA verwiesen?
+    questionEn: Has BAMF referred you to the Berlin Immigration Office to get your certificate?
+  - id: broadcasting-fee-applies-to-home
+    question: Wohnen Sie in einer Privatwohnung, für die Sie einen Rundfunkbeitrag zahlen müssen?
+    questionEn: Do you live in a private home for which you are liable for the broadcasting fee?
+  - id: integration-course-bamf-route-confirmed
+    question: Möchten Sie den Zugang über das BAMF beantragen, weil Sie weder einen Teilnahmeanspruch noch eine Teilnahmeverpflichtung haben?
+    questionEn: Do you want to apply through BAMF because you have neither a statutory right nor an order to attend?
+  - id: integration-course-admission-application-ready
+    question: Haben Sie den Zulassungsantrag vollständig vorbereitet?
+    questionEn: Have you prepared the complete application for admission?
+  - id: integration-course-need-assessed
+    question: Hat das BAMF Ihren Bedarf an einem Integrationskurs bereits geprüft?
+    questionEn: Has BAMF already assessed your need for an integration course?
+  - id: integration-course-place-available
+    question: Hat das BAMF schon geklärt, ob für Ihre Zulassung ein Platz verfügbar ist?
+    questionEn: Has BAMF already checked whether a place is available for your admission?
+  - id: integration-course-attendance-ordered-by-lfu
+    question: Hat das LFU Sie zur Teilnahme an einem Integrationskurs verpflichtet?
+    questionEn: Has the LFU required you to attend an integration course?
+  - id: integration-course-fee-is-payable
+    question: Müssen Sie für Ihren Integrationskurs einen Kostenbeitrag leisten?
+    questionEn: Are you required to pay a contribution towards your integration course?
+  - id: integration-course-fee-application-ready
+    question: Ist Ihr Befreiungsantrag vorbereitet oder hat das BAMF darauf verzichtet?
+    questionEn: Have you prepared the exemption application, or has BAMF waived the application requirement?
+
+authorities:
+  - id: berlin-refugee-affairs-office
+    name: Landesamt für Flüchtlingsangelegenheiten und Unterbringung (LFU)
+    nameEn: Berlin State Office for Refugee Affairs and Accommodation (LFU)
+    url: https://www.berlin.de/lfu/leistungen/geld-sachleistungen/
+    region: Berlin
+  - id: berlin-asylum-reception-facility
+    name: Berliner Aufnahmeeinrichtung für Asylsuchende
+    nameEn: Berlin reception facility for asylum seekers
+    url: https://www.berlin.de/lfu/ankommen/registrierung-laf/
+    region: Berlin
+  - id: federal-migration-and-refugees-office
+    name: Bundesamt für Migration und Flüchtlinge (BAMF)
+    nameEn: Federal Office for Migration and Refugees (BAMF)
+    url: https://bamf-navi.bamf.de/de/
+    region: Deutschland
+  - id: berlin-immigration-office
+    name: Landesamt für Einwanderung Berlin (LEA)
+    nameEn: Berlin Immigration Office (LEA)
+    url: https://www.berlin.de/einwanderung/aufenthalt/informationen-fuer-gefluechtete/artikel.1462316.php
+    region: Berlin
+
+relationships:
+  - type: ACHIEVES
+    from: asylum-basic-benefits-lfu
+    to: asylum-basic-needs-support
+  - type: HANDLED_BY
+    from: asylum-basic-benefits-lfu
+    to: berlin-refugee-affairs-office
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: asylum-basic-benefits-lfu
+    to: berlin-asylum-benefits
+  - type: DESCRIBED_BY
+    from: asylum-basic-benefits-lfu
+    to: berlin-refugee-benefits
+  - type: DESCRIBED_BY
+    from: asylum-basic-benefits-lfu
+    to: asylum-basic-benefits-law
+  - type: DESCRIBED_BY
+    from: asylum-basic-benefits-lfu
+    to: berlin-asylum-benefits-jurisdiction
+  - type: ISSUES
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-award-notice
+    properties: {sourceId: berlin-refugee-benefits}
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-berlin-assignment
+  - type: ASKS
+    from: asylum-benefits-berlin-assignment
+    to: asylum-case-assigned-to-berlin
+  - type: SUPPORTED_BY
+    from: asylum-benefits-berlin-assignment
+    to: berlin-asylum-benefits-jurisdiction
+    properties:
+      quote: Asylbewerberinnen und Asylbewerber, die dem Land Berlin zur Durchführung des Asylverfahrens zugewiesen worden sind
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-actual-presence
+  - type: ASKS
+    from: asylum-benefits-actual-presence
+    to: asylum-applicant-present-in-germany
+  - type: SUPPORTED_BY
+    from: asylum-benefits-actual-presence
+    to: asylum-benefits-eligibility-law
+    properties:
+      quote: Leistungsberechtigt nach diesem Gesetz sind Ausländer, die sich tatsächlich im Bundesgebiet aufhalten
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-current-status
+  - type: ACCEPTS
+    from: asylum-benefits-current-status
+    to: asylum-benefits-stay-certificate-evidence
+  - type: ACCEPTS
+    from: asylum-benefits-current-status
+    to: asylum-benefits-arrival-certificate-evidence
+  - type: INCLUDES
+    from: asylum-benefits-stay-certificate-evidence
+    to: asylum-stay-certificate
+    properties: {sourceId: berlin-asylum-benefits-jurisdiction}
+  - type: INCLUDES
+    from: asylum-benefits-arrival-certificate-evidence
+    to: asylum-arrival-certificate
+    properties: {sourceId: berlin-asylum-benefits-jurisdiction}
+  - type: SUPPORTED_BY
+    from: asylum-benefits-current-status
+    to: asylum-procedure-document-law
+    properties:
+      quote: Der Ausländer genügt für die Dauer des Asylverfahrens seiner Ausweispflicht mit der Bescheinigung über die Aufenthaltsgestattung oder dem Ankunftsnachweis.
+  - type: SUPPORTED_BY
+    from: asylum-benefits-current-status
+    to: berlin-asylum-benefits-jurisdiction
+    properties:
+      quote: und die eine Aufenthaltsgestattung zur Durchführung des Asylverfahrens oder einen Ankunftsnachweis erhalten haben
+  - type: ADVICE_FROM
+    from: asylum-benefits-current-status
+    to: berlin-welcome-center
+  - type: ADVICE_FROM
+    from: asylum-benefits-current-status
+    to: adult-migration-counseling
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-no-excluding-residence-title
+  - type: ASKS
+    from: asylum-benefits-no-excluding-residence-title
+    to: asylum-benefits-residence-title-check
+  - type: SUPPORTED_BY
+    from: asylum-benefits-no-excluding-residence-title
+    to: asylum-benefits-eligibility-law
+    properties:
+      quote: mit einer Gesamtgeltungsdauer von mehr als sechs Monaten erteilt worden ist, nicht nach diesem Gesetz leistungsberechtigt.
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-financial-need
+  - type: ASKS
+    from: asylum-benefits-financial-need
+    to: asylum-benefits-living-cost-support-needed
+  - type: SUPPORTED_BY
+    from: asylum-benefits-financial-need
+    to: berlin-refugee-benefits
+    properties:
+      quote: Sobald Sie ein eigenes Einkommen beziehen, werden Ihre Leistungen entsprechend gemindert oder entfallen ganz.
+  - type: SUPPORTED_BY
+    from: asylum-benefits-financial-need
+    to: asylum-basic-benefits-law
+    properties:
+      quote: >-
+        Leistungsberechtigte nach § 1 erhalten Leistungen zur Deckung des Bedarfs an Ernährung,
+        Unterkunft, Heizung, Kleidung, Gesundheitspflege und Gebrauchs- und Verbrauchsgütern des Haushalts
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-income-evidence-needed
+  - type: ASKS
+    from: asylum-benefits-income-evidence-needed
+    to: asylum-benefits-no-income-evidence-needed
+  - type: ACCEPTS
+    from: asylum-benefits-income-evidence-needed
+    to: asylum-benefits-income-evidence
+  - type: INCLUDES
+    from: asylum-benefits-income-evidence
+    to: income-proof
+    properties: {sourceId: berlin-asylum-benefits}
+  - type: SUPPORTED_BY
+    from: asylum-benefits-income-evidence-needed
+    to: berlin-asylum-benefits
+    properties:
+      quote: Der Umfang der benötigten Unterlagen, insbesondere Einkommens- und Vermögensnachweise, richtet sich nach den Besonderheiten des Einzelfalls.
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-asset-evidence-needed
+  - type: ASKS
+    from: asylum-benefits-asset-evidence-needed
+    to: asylum-benefits-no-asset-evidence-needed
+  - type: ACCEPTS
+    from: asylum-benefits-asset-evidence-needed
+    to: asylum-benefits-asset-evidence
+  - type: INCLUDES
+    from: asylum-benefits-asset-evidence
+    to: financial-asset-proof
+    properties: {sourceId: berlin-asylum-benefits}
+  - type: SUPPORTED_BY
+    from: asylum-benefits-asset-evidence-needed
+    to: berlin-asylum-benefits
+    properties:
+      quote: Der Umfang der benötigten Unterlagen, insbesondere Einkommens- und Vermögensnachweise, richtet sich nach den Besonderheiten des Einzelfalls.
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-additional-needs
+  - type: ASKS
+    from: asylum-benefits-additional-needs
+    to: asylum-benefits-extra-evidence-clarified
+  - type: SUPPORTED_BY
+    from: asylum-benefits-additional-needs
+    to: berlin-asylum-benefits
+    properties:
+      quote: Nachweis gegebenenfalls sonstiger notwendiger Bedarfe Der Umfang der benötigten Unterlagen
+  - type: HAS_REQUIREMENT
+    from: asylum-basic-benefits-lfu
+    to: asylum-benefits-application-papers
+  - type: ACCEPTS
+    from: asylum-benefits-application-papers
+    to: asylum-benefits-application-evidence
+  - type: INCLUDES
+    from: asylum-benefits-application-evidence
+    to: asylum-benefits-application-form
+    properties: {sourceId: berlin-asylum-benefits}
+  - type: INCLUDES
+    from: asylum-benefits-application-evidence
+    to: asylum-benefits-application-annex
+    properties: {sourceId: berlin-asylum-benefits}
+  - type: SUPPORTED_BY
+    from: asylum-benefits-application-papers
+    to: berlin-asylum-benefits
+    properties:
+      quote: Erforderliche Unterlagen Antrag auf Sozialhilfe mit Anlage
+
+  - type: HANDLED_BY
+    from: asylum-arrival-certificate-issuance
+    to: berlin-asylum-reception-facility
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: asylum-arrival-certificate-issuance
+    to: asylum-procedure-document-law
+  - type: ISSUES
+    from: asylum-arrival-certificate-issuance
+    to: asylum-arrival-certificate
+    properties: {sourceId: asylum-procedure-document-law}
+  - type: HAS_REQUIREMENT
+    from: asylum-arrival-certificate-issuance
+    to: asylum-arrival-registration-stage
+  - type: ASKS
+    from: asylum-arrival-registration-stage
+    to: asylum-application-at-registration-stage
+  - type: SUPPORTED_BY
+    from: asylum-arrival-registration-stage
+    to: asylum-procedure-document-law
+    properties:
+      quote: dessen Asylantrag registriert wurde, der den Asylantrag aber noch nicht eingereicht hat
+
+  - type: HANDLED_BY
+    from: asylum-stay-certificate-bamf-issuance
+    to: federal-migration-and-refugees-office
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: asylum-stay-certificate-bamf-issuance
+    to: asylum-procedure-document-law
+  - type: ISSUES
+    from: asylum-stay-certificate-bamf-issuance
+    to: asylum-stay-certificate
+    properties: {sourceId: asylum-procedure-document-law}
+  - type: HAS_REQUIREMENT
+    from: asylum-stay-certificate-bamf-issuance
+    to: asylum-stay-certificate-application-stage
+  - type: HAS_REQUIREMENT
+    from: asylum-stay-certificate-bamf-issuance
+    to: asylum-stay-certificate-reception-obligation
+  - type: ASKS
+    from: asylum-stay-certificate-application-stage
+    to: asylum-application-lodged-without-residence-title
+  - type: SUPPORTED_BY
+    from: asylum-stay-certificate-application-stage
+    to: asylum-procedure-document-law
+    properties:
+      quote: >-
+        Dem Ausländer wird bei der Antragseinreichung oder so schnell wie möglich im Anschluss daran eine
+        mit den Angaben zur Person und einem Lichtbild versehene Bescheinigung über die Aufenthaltsgestattung
+        im Sinne von Artikel 29 Absatz 4 der Verordnung (EU) 2024/1348 ausgestellt, wenn er nicht im Besitz
+        eines Aufenthaltstitels ist.
+  - type: ASKS
+    from: asylum-stay-certificate-reception-obligation
+    to: asylum-reception-facility-obligation
+  - type: SUPPORTED_BY
+    from: asylum-stay-certificate-reception-obligation
+    to: asylum-procedure-document-law
+    properties:
+      quote: >-
+        Zuständig für die Ausstellung der Bescheinigung ist das Bundesamt, solange der Ausländer
+        verpflichtet ist, in einer Aufnahmeeinrichtung zu wohnen
+
+  - type: HANDLED_BY
+    from: asylum-stay-certificate-immigration-office-issuance
+    to: berlin-immigration-office
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: asylum-stay-certificate-immigration-office-issuance
+    to: asylum-procedure-document-law
+  - type: ISSUES
+    from: asylum-stay-certificate-immigration-office-issuance
+    to: asylum-stay-certificate
+    properties: {sourceId: asylum-procedure-document-law}
+  - type: HAS_REQUIREMENT
+    from: asylum-stay-certificate-immigration-office-issuance
+    to: asylum-stay-certificate-application-stage
+  - type: HAS_REQUIREMENT
+    from: asylum-stay-certificate-immigration-office-issuance
+    to: asylum-stay-certificate-berlin-immigration-jurisdiction
+  - type: ASKS
+    from: asylum-stay-certificate-berlin-immigration-jurisdiction
+    to: asylum-stay-certificate-berlin-immigration-office-responsible
+  - type: SUPPORTED_BY
+    from: asylum-stay-certificate-berlin-immigration-jurisdiction
+    to: asylum-procedure-document-law
+    properties:
+      quote: >-
+        Im Übrigen ist die Ausländerbehörde zuständig, auf deren Bezirk die Aufenthaltsgestattung
+        beschränkt ist oder in deren Bezirk der Ausländer Wohnung zu nehmen hat.
+
+  - type: ACHIEVES
+    from: broadcast-fee-exemption-asylum-benefits
+    to: broadcast-fee-exemption
+  - type: HANDLED_BY
+    from: broadcast-fee-exemption-asylum-benefits
+    to: broadcast-contribution-service
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: broadcast-fee-exemption-asylum-benefits
+    to: berlin-broadcast-exemption
+  - type: DESCRIBED_BY
+    from: broadcast-fee-exemption-asylum-benefits
+    to: contribution-exemption
+  - type: DESCRIBED_BY
+    from: broadcast-fee-exemption-asylum-benefits
+    to: contribution-decision
+  - type: ISSUES
+    from: broadcast-fee-exemption-asylum-benefits
+    to: broadcast-exemption-confirmation
+    properties: {sourceId: contribution-decision}
+  - type: HAS_REQUIREMENT
+    from: broadcast-fee-exemption-asylum-benefits
+    to: broadcast-asylum-benefits-liable-dwelling
+  - type: ASKS
+    from: broadcast-asylum-benefits-liable-dwelling
+    to: broadcasting-fee-applies-to-home
+  - type: SUPPORTED_BY
+    from: broadcast-asylum-benefits-liable-dwelling
+    to: berlin-broadcast-exemption
+    properties:
+      quote: wird monatlich ein Rundfunkbeitrag für jede Wohnung erhoben
+  - type: HAS_REQUIREMENT
+    from: broadcast-fee-exemption-asylum-benefits
+    to: broadcast-asylum-benefits-receipt
+  - type: ACCEPTS
+    from: broadcast-asylum-benefits-receipt
+    to: broadcast-asylum-benefits-notice-evidence
+  - type: ACCEPTS
+    from: broadcast-asylum-benefits-receipt
+    to: broadcast-asylum-benefits-certificate-evidence
+  - type: INCLUDES
+    from: broadcast-asylum-benefits-notice-evidence
+    to: asylum-benefits-award-notice
+    properties: {sourceId: contribution-exemption}
+  - type: INCLUDES
+    from: broadcast-asylum-benefits-certificate-evidence
+    to: asylum-benefits-contribution-certificate
+    properties: {sourceId: contribution-exemption}
+  - type: SUPPORTED_BY
+    from: broadcast-asylum-benefits-receipt
+    to: contribution-exemption
+    properties:
+      quote: Leistungen nach dem Asylbewerberleistungsgesetz - Befreiungsgrund 404
+  - type: HAS_REQUIREMENT
+    from: broadcast-fee-exemption-asylum-benefits
+    to: broadcast-asylum-benefits-application
+  - type: ACCEPTS
+    from: broadcast-asylum-benefits-application
+    to: broadcast-asylum-benefits-application-evidence
+  - type: INCLUDES
+    from: broadcast-asylum-benefits-application-evidence
+    to: broadcast-fee-exemption-application-form
+    properties: {sourceId: contribution-exemption}
+  - type: SUPPORTED_BY
+    from: broadcast-asylum-benefits-application
+    to: contribution-exemption
+    properties:
+      quote: Ihren Antrag online ausfüllen, ausdrucken, unterschreiben und mit den erforderlichen Nachweisen an den Beitragsservice schicken.
+
+  - type: ACHIEVES
+    from: integration-course-admission-bamf
+    to: integration-course-access
+  - type: HANDLED_BY
+    from: integration-course-admission-bamf
+    to: federal-migration-and-refugees-office
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: integration-course-admission-bamf
+    to: integration-course-admission-law
+  - type: DESCRIBED_BY
+    from: integration-course-admission-bamf
+    to: bamf-integration-course-leaflet
+  - type: ISSUES
+    from: integration-course-admission-bamf
+    to: integration-course-participation-certificate
+    properties: {sourceId: integration-course-admission-law}
+  - type: HAS_REQUIREMENT
+    from: integration-course-admission-bamf
+    to: integration-course-admission-procedure
+  - type: ASKS
+    from: integration-course-admission-procedure
+    to: integration-course-bamf-route-confirmed
+  - type: SUPPORTED_BY
+    from: integration-course-admission-procedure
+    to: integration-course-admission-law
+    properties:
+      quote: Die Zulassung zur Teilnahme am Integrationskurs nach § 44 Absatz 4 des Aufenthaltsgesetzes erfolgt durch das Bundesamt auf Antrag.
+  - type: ADVICE_FROM
+    from: integration-course-admission-procedure
+    to: adult-migration-counseling
+  - type: HAS_REQUIREMENT
+    from: integration-course-admission-bamf
+    to: integration-course-admission-application
+  - type: ASKS
+    from: integration-course-admission-application
+    to: integration-course-admission-application-ready
+  - type: SUPPORTED_BY
+    from: integration-course-admission-application
+    to: bamf-integration-course-leaflet
+    properties:
+      quote: Berücksichtigt werden ausschließlich vollständige Anträge. Unvollständige Anträge werden abgelehnt.
+  - type: HAS_REQUIREMENT
+    from: integration-course-admission-bamf
+    to: integration-course-admission-integration-need
+  - type: ASKS
+    from: integration-course-admission-integration-need
+    to: integration-course-need-assessed
+  - type: SUPPORTED_BY
+    from: integration-course-admission-integration-need
+    to: integration-course-admission-law
+    properties:
+      quote: Bei der Entscheidung über die Zulassung ist die Integrationsbedürftigkeit des Antragstellers zu beachten.
+  - type: HAS_REQUIREMENT
+    from: integration-course-admission-bamf
+    to: integration-course-admission-available-place
+  - type: ASKS
+    from: integration-course-admission-available-place
+    to: integration-course-place-available
+  - type: SUPPORTED_BY
+    from: integration-course-admission-available-place
+    to: bamf-integration-course-leaflet
+    properties:
+      quote: durch das BAMF erfolgt im Rahmen verfügbarer Kursplätze, die von den verfügbaren Haushaltsmitteln abhängig sind.
+
+  - type: ACHIEVES
+    from: integration-course-entitlement-confirmation-lfu
+    to: integration-course-access
+  - type: HANDLED_BY
+    from: integration-course-entitlement-confirmation-lfu
+    to: berlin-refugee-affairs-office
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: integration-course-entitlement-confirmation-lfu
+    to: integration-course-admission-law
+  - type: ISSUES
+    from: integration-course-entitlement-confirmation-lfu
+    to: integration-course-participation-certificate
+    properties: {sourceId: integration-course-admission-law}
+  - type: HAS_REQUIREMENT
+    from: integration-course-entitlement-confirmation-lfu
+    to: integration-course-lfu-attendance-order
+  - type: ASKS
+    from: integration-course-lfu-attendance-order
+    to: integration-course-attendance-ordered-by-lfu
+  - type: SUPPORTED_BY
+    from: integration-course-lfu-attendance-order
+    to: integration-course-admission-law
+    properties:
+      quote: Ausländer, die nach § 44a Absatz 1 Satz 1 Nummer 4 des Aufenthaltsgesetzes zur Teilnahme verpflichtet worden sind.
+
+  - type: ACHIEVES
+    from: integration-course-fee-exemption-asylum-benefits
+    to: integration-course-access
+  - type: HANDLED_BY
+    from: integration-course-fee-exemption-asylum-benefits
+    to: federal-migration-and-refugees-office
+    properties: {region: Berlin}
+  - type: DESCRIBED_BY
+    from: integration-course-fee-exemption-asylum-benefits
+    to: integration-course-fee-law
+  - type: DESCRIBED_BY
+    from: integration-course-fee-exemption-asylum-benefits
+    to: integration-course-admission-law
+  - type: DESCRIBED_BY
+    from: integration-course-fee-exemption-asylum-benefits
+    to: bamf-integration-course-leaflet
+  - type: ISSUES
+    from: integration-course-fee-exemption-asylum-benefits
+    to: integration-course-fee-exemption-notice
+    properties: {sourceId: integration-course-fee-law}
+  - type: HAS_REQUIREMENT
+    from: integration-course-fee-exemption-asylum-benefits
+    to: integration-course-fee-payable
+  - type: ASKS
+    from: integration-course-fee-payable
+    to: integration-course-fee-is-payable
+  - type: SUPPORTED_BY
+    from: integration-course-fee-payable
+    to: integration-course-fee-law
+    properties:
+      quote: Für die Teilnahme am Integrationskurs haben Teilnahmeberechtigte einen Kostenbeitrag zu leisten
+  - type: HAS_REQUIREMENT
+    from: integration-course-fee-exemption-asylum-benefits
+    to: integration-course-fee-participation
+  - type: ACCEPTS
+    from: integration-course-fee-participation
+    to: integration-course-participation-evidence
+  - type: INCLUDES
+    from: integration-course-participation-evidence
+    to: integration-course-participation-certificate
+    properties: {sourceId: integration-course-fee-law}
+  - type: SUPPORTED_BY
+    from: integration-course-fee-participation
+    to: integration-course-fee-law
+    properties:
+      quote: Von der Pflicht, einen Kostenbeitrag zu leisten, befreit das Bundesamt auf Antrag und gegen Vorlage eines aktuellen Nachweises Teilnahmeberechtigte
+  - type: HAS_REQUIREMENT
+    from: integration-course-fee-exemption-asylum-benefits
+    to: integration-course-fee-asylum-benefits-receipt
+  - type: ACCEPTS
+    from: integration-course-fee-asylum-benefits-receipt
+    to: integration-course-asylum-benefits-notice-evidence
+  - type: INCLUDES
+    from: integration-course-asylum-benefits-notice-evidence
+    to: asylum-benefits-award-notice
+    properties: {sourceId: bamf-integration-course-leaflet}
+  - type: SUPPORTED_BY
+    from: integration-course-fee-asylum-benefits-receipt
+    to: integration-course-fee-law
+    properties:
+      quote: Hilfe zum Lebensunterhalt nach dem Zwölften Buch Sozialgesetzbuch oder nach dem Asylbewerberleistungsgesetz beziehen
+  - type: HAS_REQUIREMENT
+    from: integration-course-fee-exemption-asylum-benefits
+    to: integration-course-fee-application
+  - type: ASKS
+    from: integration-course-fee-application
+    to: integration-course-fee-application-ready
+  - type: SUPPORTED_BY
+    from: integration-course-fee-application
+    to: bamf-integration-course-leaflet
+    properties:
+      quote: Die Befreiung vom Kostenbeitrag müssen Sie schriftlich bei der für Sie zuständigen Regionalstelle des Bundesamtes beantragen.
+  - type: SUPPORTED_BY
+    from: integration-course-fee-application
+    to: integration-course-fee-law
+    properties:
+      quote: kann das Bundesamt in bestimmten Fällen vom Antragserfordernis nach Satz 1 oder 2 absehen.

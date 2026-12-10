@@ -1,0 +1,166 @@
+# Synthetische Fälle und vorab aus catalog/topics abgeleitete Sollwerte.
+- id: klassenfahrt-wohngeld
+  goal: school-trip-support
+  text: >-
+    Mein zwölfjähriges Kind lebt mit mir in Berlin und ist in unserem gültigen
+    Wohngeldbescheid berücksichtigt. Die Schule hat eine mehrtägige Klassenfahrt
+    genehmigt. Ich habe einen gültigen Personalausweis. Schul 174 hat uns die
+    Lehrkraft noch nicht ausgefüllt. Wir bekommen Kindergeld, haben aber gerade
+    weder Bescheid noch aktuellen Zahlbeleg zur Hand. Eine Schulbescheinigung
+    oder einen Schülerausweis haben wir auch nicht. Wo beantrage ich die Hilfe
+    und was muss ich noch besorgen?
+  held: [housing-benefit-notice, id-document]
+  basis: family.yaml · BuT-Wohngeldpfad, Schul 174, Kindergeldanspruch und Schulbesuch.
+  gold:
+    service: but-school-trip-housing-supplement
+    authorities: [housing-allowance-office]
+    missing: [school-trip-confirmation]
+    alternatives:
+      - [[child-benefit-notice], [child-benefit-payment-proof]]
+      - [[school-attendance-certificate], [student-id]]
+
+- id: klassenfahrt-buergergeld
+  goal: school-trip-support
+  text: >-
+    Mein zwölfjähriges Kind lebt mit mir in Berlin und steht im gültigen
+    Bürgergeldbescheid vom Jobcenter. Wir beziehen kein Wohngeld. Die Schule
+    hat eine mehrtägige Klassenfahrt genehmigt, aber das Formular Schul 174 ist
+    noch nicht ausgefüllt. Wo reiche ich den Bedarf ein und was fehlt?
+  held: [basic-income-notice]
+  basis: family.yaml · Beim laufenden SGB-II-Bezug den konkreten Bedarf mit Schul 174 nachweisen.
+  gold:
+    service: but-school-trip-basic-income
+    authorities: [jobcenter]
+    missing: [school-trip-confirmation]
+    alternatives: []
+
+- id: klassenfahrt-wohngeld-vollstaendig
+  goal: school-trip-support
+  text: >-
+    Für die genehmigte mehrtägige Klassenfahrt meines zwölfjährigen Kindes
+    habe ich das von der Schule unterschriebene Formular Schul 174. Mein Kind
+    lebt mit mir in Berlin und ist in unserem gültigen Wohngeldbescheid
+    berücksichtigt. Ich habe meinen gültigen Ausweis, den aktuellen Zahlbeleg
+    fürs Kindergeld und den Schülerausweis I meines Kindes. Wo beantrage ich
+    die Kostenübernahme und fehlt von den Nachweisen noch etwas?
+  held: [housing-benefit-notice, id-document, school-trip-confirmation,
+         child-benefit-payment-proof, student-id]
+  basis: family.yaml · Zahlbeleg und Schülerausweis erfüllen je eine Nachweisgruppe.
+  gold:
+    service: but-school-trip-housing-supplement
+    authorities: [housing-allowance-office]
+    missing: []
+    alternatives: []
+
+- id: kindergeld-steuer-id-fehlt
+  goal: child-benefit-goal
+  text: >-
+    Wir wohnen in Berlin und ich möchte für mein sechsjähriges, im Ausland
+    geborenes Kind erstmals Kindergeld per Papierantrag beantragen. Die
+    ausländische Geburtsurkunde liegt vor und mein Aufenthaltsstatus wurde
+    für den Antrag bereits geklärt. Meine Steuer-ID habe ich, die meines
+    Kindes wurde noch nicht vergeben. Wo stelle ich den Antrag und was fehlt
+    noch für die Prüfung?
+  held: [birth-certificate]
+  conditions: {residence-status-clear: "yes"}
+  basis: family.yaml · Geburtsnachweis liegt vor, fehlende IdNr des Kindes ist nachreichbar.
+  gold:
+    service: child-benefit
+    authorities: [family-benefits-office]
+    missing: [tax-id-letter]
+    alternatives: []
+
+- id: kindergeld-steuer-id-vorhanden
+  goal: child-benefit-goal
+  text: >-
+    Wir wohnen in Berlin und ich möchte für mein sechsjähriges, im Ausland
+    geborenes Kind erstmals Kindergeld per Papierantrag beantragen. Ich habe
+    die Geburtsurkunde und die Schreiben mit unseren beiden Steuer-IDs. Mein
+    Aufenthaltsstatus wurde für den Antrag bereits geklärt. Welche Stelle ist
+    zuständig und fehlt von den Nachweisen noch etwas?
+  held: [birth-certificate, tax-id-letter]
+  conditions: {residence-status-clear: "yes"}
+  basis: family.yaml · Die beiden im Katalog erfassten Nachweise liegen vor.
+  gold:
+    service: child-benefit
+    authorities: [family-benefits-office]
+    missing: []
+    alternatives: []
+
+- id: anmeldung-bestaetigung-fehlt
+  goal: register-residence
+  text: >-
+    Ich bin vor einer Woche in meine Berliner Wohnung eingezogen und möchte
+    mich persönlich anmelden. Mein gültiger Ausweis liegt vor. Der Vermieter
+    hat mir noch keine Wohnungsgeberbestätigung gegeben. Wo kann ich mich
+    anmelden und welcher Nachweis fehlt?
+  held: [id-document]
+  conditions: {residence-moved-in: "yes"}
+  basis: arrival.yaml · Einzug erfolgt, Wohnungsgeberbestätigung fehlt und kann nachgereicht werden.
+  gold:
+    service: residence-registration
+    authorities: [citizens-office]
+    missing: [housing-provider-confirmation]
+    alternatives: []
+
+- id: p-konto-bestehendes-konto
+  goal: protect-account-from-seizure
+  text: >-
+    Mein Girokonto bei meiner Bank ist gepfändet. Ich habe kein anderes P-Konto
+    und finde den Kontovertrag nicht mehr. Kann ich das bestehende Konto
+    umwandeln lassen, an wen wende ich mich und fehlt ein Nachweis?
+  conditions: {holds-account-at-bank: "yes", no-other-p-account: "yes"}
+  basis: money.yaml · Das bestehende Zahlungskonto kann die eigene Bank umwandeln.
+  gold:
+    service: p-account-conversion
+    authorities: [bank]
+    missing: []
+    alternatives: []
+
+- id: p-konto-kein-konto
+  goal: protect-account-from-seizure
+  text: >-
+    Ich habe derzeit nirgendwo ein Girokonto oder Basiskonto und auch kein
+    P-Konto. Kann die Bank jetzt ein bestehendes Konto für mich in ein
+    P-Konto umwandeln? Falls ja, an wen wende ich mich und was fehlt dafür?
+  conditions: {holds-account-at-bank: "no", no-other-p-account: "yes"}
+  basis: money.yaml · Die Umwandlung setzt ein vorhandenes Zahlungskonto voraus.
+  gold:
+    service: null
+    authorities: []
+    missing: []
+    alternatives: []
+
+- id: berlin-ticket-jugendlich
+  goal: cheaper-transport
+  text: >-
+    Ich bin 15, wohne mit Hauptwohnsitz in Berlin und stehe im gültigen
+    Bürgergeldbescheid meiner Familie. Für das Berlin-Ticket S habe ich den
+    Bescheid, aber gerade weder einen amtlichen Lichtbildausweis noch
+    einen Schülerausweis I. Wo bekomme ich das Ticket und welche Nachweise
+    kann ich für die Fahrt mitnehmen?
+  held: [basic-income-notice]
+  conditions: {ticket-berlin-residence: "yes"}
+  basis: daily-life.yaml · Bei Personen unter 16 Jahren ist der Schülerausweis eine Alternative.
+  gold:
+    service: berlin-ticket-s
+    authorities: [berlin-transport-operator]
+    missing: []
+    alternatives:
+      - [[id-document], [student-id]]
+
+- id: berlin-ticket-volljaehrig
+  goal: cheaper-transport
+  text: >-
+    Ich bin 19, gehe zur Schule und wohne mit Hauptwohnsitz in Berlin.
+    Ich habe einen gültigen Bürgergeldbescheid und meinen Schülerausweis I,
+    aber keinen gültigen amtlichen Lichtbildausweis. Wo bekomme ich das
+    Berlin-Ticket S und welcher Nachweis fehlt für die Fahrt noch?
+  held: [basic-income-notice, student-id]
+  conditions: {ticket-berlin-residence: "yes"}
+  basis: daily-life.yaml · Der Schülerausweis ersetzt den amtlichen Nachweis nur unter 16.
+  gold:
+    service: berlin-ticket-s
+    authorities: [berlin-transport-operator]
+    missing: [id-document]
+    alternatives: []

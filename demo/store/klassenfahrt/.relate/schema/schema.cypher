@@ -1,0 +1,14 @@
+CREATE CONSTRAINT `answer_id` FOR (n:`Answer`) REQUIRE (n.`answerId`) IS UNIQUE;
+CREATE CONSTRAINT `authority_id` FOR (n:`Authority`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `case_id` FOR (n:`Case`) REQUIRE (n.`caseId`) IS UNIQUE;
+CREATE CONSTRAINT `catalogitem_id` FOR (n:`CatalogItem`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `catalogmeta_id` FOR (n:`CatalogMeta`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `condition_id` FOR (n:`Condition`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `contact_id` FOR (n:`Contact`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `documenttype_id` FOR (n:`DocumentType`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `evidencetypelist_id` FOR (n:`EvidenceTypeList`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `fact_id` FOR (n:`Fact`) REQUIRE (n.`factId`) IS UNIQUE;
+CREATE CONSTRAINT `goal_id` FOR (n:`Goal`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `requirement_id` FOR (n:`Requirement`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `service_id` FOR (n:`Service`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `source_id` FOR (n:`Source`) REQUIRE (n.`id`) IS UNIQUE;

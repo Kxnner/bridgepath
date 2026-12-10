@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "frozen_on": "2026-11-24",
+  "reference_commit": "abe62ee5dec5ac5eec6e3c9d3f6a6a725a724243",
+  "purpose": "Nur für die unabhängige Evaluation. Niemals zum Prompt-Tuning verwenden.",
+  "catalog_sha256": "2cb65a6710683e102b74139fce6ba21de86ac8a6c95aca62bf0adcd393735618",
+  "sha256": {
+    "../run.py": "200217257e6f35b595e4ed107c21fbe1a860d0ffc889ded874fa256e5022d9ef",
+    "../holdout.py": "4ade2d25eb649fdb38edd48988637ae16ff632146c97fe159988c9f88304a1de",
+    "conversations.json": "c3cc0509bd3e15a6bc8ea2ea082778c9542cb850ab4e317a681f40822e8e76b0",
+    "oracles.py": "a4592b0cb23e1875e5a48e6610e9d2df8db18fcb24f1086cc3732ee05480b050",
+    "run_blind.py": "72938df765aa33ea6535c8f631db29918de24535d269ad0d7ee553dd83e0f883"
+  }
+}

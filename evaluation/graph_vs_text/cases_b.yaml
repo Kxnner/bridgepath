@@ -1,0 +1,127 @@
+# Vor dem Lauf aus catalog/topics abgeleitet. Alle Fälle sind synthetisch.
+- id: kindergeld-steuer-id-erstzuzug-ohne-ausweis
+  goal: child-benefit-goal
+  text: >-
+    Wir sind gerade zum ersten Mal nach Deutschland gezogen und bereits in unsere
+    Berliner Wohnung eingezogen. Für mein achtjähriges, im Ausland geborenes Kind
+    möchte ich Kindergeld auf Papier beantragen. Die Geburtsurkunde und die
+    Wohnungsgeberbestätigung liegen vor. Mein Aufenthaltsstatus für den Antrag
+    ist geklärt. Mein Kind ist deutsch, hat aber keinen gültigen Ausweis oder
+    Reisepass, ist noch nicht angemeldet und hat noch keine Steuer-ID. Welche
+    Stelle bearbeitet das Kindergeld, was fehlt dafür und welchen Schritt kann
+    ich jetzt unternehmen, um die fehlende Steuer-ID zu bekommen?
+  held: [birth-certificate, housing-provider-confirmation]
+  conditions: {residence-status-clear: 'yes', residence-moved-in: 'yes', german-citizenship: 'yes'}
+  basis: family.yaml und arrival.yaml · Steuer-ID folgt auf die Erstanmeldung, für die ein gültiger Ausweis nötig ist. Der Reisepass ist der modellierte Ausstellungsweg bei deutscher Staatsangehörigkeit.
+  gold:
+    service: child-benefit
+    authorities: [family-benefits-office]
+    missing: [tax-id-letter]
+    alternatives: []
+    next_step: identity-document-issuance
+
+- id: p-konto-freibetrag-ohne-zahlungskonto
+  goal: higher-protected-amount
+  text: >-
+    Ich habe eine gültige P-Konto-Bescheinigung für einen höheren Freibetrag
+    und einen gültigen Personalausweis. Ich habe kein Zahlungskonto und kein
+    anderes P-Konto. Ich möchte den höheren Freibetrag über meine Bank geltend
+    machen, sobald die Voraussetzungen dafür erfüllt sind. Welche Leistung und
+    Stelle sind dafür zuständig, was fehlt dort noch und was kann ich jetzt als
+    Erstes tun, um die fehlende Voraussetzung zu beschaffen?
+  held: [p-account-certificate, id-document]
+  conditions: {holds-account-at-bank: 'no', no-other-p-account: 'yes'}
+  basis: money.yaml und daily-life.yaml · Für die Vorlage bei der Bank fehlt das P-Konto. Erst Basiskonto beantragen, dann das bestehende Konto umwandeln lassen. Der gerichtliche Ersatzweg für die fehlende oder abgelehnte Bescheinigung greift hier nicht.
+  gold:
+    service: p-account-higher-allowance
+    authorities: [bank]
+    missing: [p-account]
+    alternatives: []
+    next_step: basic-account
+
+- id: ein-bescheid-zwei-ziele
+  goal: cheaper-transport
+  text: >-
+    Ich bin 32, habe meinen Hauptwohnsitz in Berlin, wohne in einer
+    beitragspflichtigen Wohnung und habe einen gültigen Personalausweis und
+    einen aktuellen, lesbaren Bürgergeld-Bewilligungsbescheid mit meinem Namen
+    und dem Bewilligungszeitraum. Ich beziehe kein Wohngeld. Kann ich denselben
+    Bescheid für das Berlin-Ticket S und für die Befreiung vom Rundfunkbeitrag
+    nutzen? Welche Stelle und welche noch fehlenden Nachweise gehören zu jedem Ziel?
+  held: [basic-income-notice, id-document]
+  conditions: {ticket-berlin-residence: 'yes', ticket-passenger-under-16: 'no', broadcasting-fee-applies-to-home: 'yes'}
+  basis: daily-life.yaml · Der SGB-II-Bescheid deckt den Leistungsnachweis für das Ticket und den Befreiungsnachweis beim Beitragsservice.
+  gold:
+    service: berlin-ticket-s
+    authorities: [berlin-transport-operator]
+    missing: []
+    alternatives: []
+  other_goals:
+    - goal: broadcast-fee-exemption
+      gold:
+        service: broadcast-fee-exemption-service
+        authorities: [broadcast-contribution-service]
+        missing: []
+        alternatives: []
+
+- id: klassenfahrt-bescheid-korrigiert
+  goal: school-trip-support
+  text: >-
+    Ich wohne mit meinem elfjährigen Kind in Berlin. Für die genehmigte
+    mehrtägige Klassenfahrt habe ich das unterschriebene Formular Schul 174,
+    einen gültigen Ausweis und den aktuellen Kindergeld-Zahlbeleg. Einen
+    Schülerausweis und eine Schulbescheinigung haben wir nicht. Zuerst hatte
+    ich angegeben, dass wir einen gültigen Bürgergeldbescheid haben und kein
+    Wohngeld beziehen. Später habe ich die Angabe korrigiert: Es gibt keinen
+    gültigen Bürgergeldbescheid. Unser tatsächlich gültiger Bescheid ist ein
+    Wohngeldbescheid, in dem mein Kind berücksichtigt ist. Welche Stelle und
+    welche offenen Nachweise ergeben sich vor und nach der Korrektur?
+  held: [basic-income-notice, school-trip-confirmation, id-document, child-benefit-payment-proof]
+  basis: family.yaml · Bei SGB II genügt hier Schul 174. Nach der Korrektur gilt der Wohngeldpfad mit zusätzlichem Schulbesuchsnachweis.
+  gold:
+    service: but-school-trip-basic-income
+    authorities: [jobcenter]
+    missing: []
+    alternatives: []
+  correction:
+    old_document: basic-income-notice
+    new_document: housing-benefit-notice
+    gold:
+      service: but-school-trip-housing-supplement
+      authorities: [housing-allowance-office]
+      missing: []
+      alternatives: [[[school-attendance-certificate], [student-id]]]
+
+- id: berlin-ticket-genau-15-mit-schuelerausweis
+  goal: cheaper-transport
+  text: >-
+    Ich bin 15 Jahre alt, wohne in Berlin und bin in unserem gültigen
+    Wohngeldbescheid als Haushaltsmitglied berücksichtigt. Ich möchte mit
+    dem Berlin-Ticket S fahren. Ich habe einen gültigen Schülerausweis I,
+    aber keinen amtlichen Lichtbildausweis. Wo bekomme ich das Ticket und
+    fehlt für die Fahrt noch ein Nachweis?
+  held: [housing-benefit-notice, student-id]
+  conditions: {ticket-berlin-residence: 'yes', ticket-passenger-under-16: 'yes'}
+  basis: daily-life.yaml · Unter 16 deckt der vorhandene Schülerausweis den Identitätsnachweis.
+  gold:
+    service: berlin-ticket-s
+    authorities: [berlin-transport-operator]
+    missing: []
+    alternatives: []
+
+- id: berlin-ticket-genau-16-mit-schuelerausweis
+  goal: cheaper-transport
+  text: >-
+    Ich bin gerade 16 geworden, wohne in Berlin und bin in unserem gültigen
+    Wohngeldbescheid als Haushaltsmitglied berücksichtigt. Ich möchte mit dem
+    Berlin-Ticket S fahren. Ich habe einen gültigen Schülerausweis I, aber
+    keinen amtlichen Lichtbildausweis. Wo bekomme ich das Ticket und fehlt
+    für die Fahrt noch ein Nachweis?
+  held: [housing-benefit-notice, student-id]
+  conditions: {ticket-berlin-residence: 'yes', ticket-passenger-under-16: 'no'}
+  basis: daily-life.yaml · Mit 16 gilt die Ausnahme für den Schülerausweis nicht mehr. Der amtliche Identitätsnachweis fehlt.
+  gold:
+    service: berlin-ticket-s
+    authorities: [berlin-transport-operator]
+    missing: [id-document]
+    alternatives: []

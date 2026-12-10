@@ -1,0 +1,440 @@
+{
+  "format_version": 5,
+  "next_node_id": 848,
+  "next_rel_id": 1500,
+  "checkpoint_lsn": 17,
+  "commit_ts": 17,
+  "node_parts": [
+    {
+      "path": "nodes/0-262144-1baac3790c5d97e5de954e4a8dacecfe.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 848,
+      "bytes": 140619
+    }
+  ],
+  "rel_parts": [
+    {
+      "path": "relationships/0-262144-b9fda4adfd6c325b2831eada8152d241.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 1499,
+      "bytes": 37450
+    }
+  ],
+  "bytes_per_node": 165.82429245283018,
+  "bytes_per_rel": 24.98332221480987,
+  "codec": "parquet",
+  "indexes": [
+    {
+      "name": "answer_id",
+      "label": "Answer",
+      "property": "answerId#RANGE#answer_id"
+    },
+    {
+      "name": "authority_id",
+      "label": "Authority",
+      "property": "id#RANGE#authority_id"
+    },
+    {
+      "name": "case_id",
+      "label": "Case",
+      "property": "caseId#RANGE#case_id"
+    },
+    {
+      "name": "catalogitem_id",
+      "label": "CatalogItem",
+      "property": "id#RANGE#catalogitem_id"
+    },
+    {
+      "name": "catalogmeta_id",
+      "label": "CatalogMeta",
+      "property": "id#RANGE#catalogmeta_id"
+    },
+    {
+      "name": "condition_id",
+      "label": "Condition",
+      "property": "id#RANGE#condition_id"
+    },
+    {
+      "name": "contact_id",
+      "label": "Contact",
+      "property": "id#RANGE#contact_id"
+    },
+    {
+      "name": "documenttype_id",
+      "label": "DocumentType",
+      "property": "id#RANGE#documenttype_id"
+    },
+    {
+      "name": "evidencetypelist_id",
+      "label": "EvidenceTypeList",
+      "property": "id#RANGE#evidencetypelist_id"
+    },
+    {
+      "name": "fact_id",
+      "label": "Fact",
+      "property": "factId#RANGE#fact_id"
+    },
+    {
+      "name": "goal_id",
+      "label": "Goal",
+      "property": "id#RANGE#goal_id"
+    },
+    {
+      "name": "requirement_id",
+      "label": "Requirement",
+      "property": "id#RANGE#requirement_id"
+    },
+    {
+      "name": "service_id",
+      "label": "Service",
+      "property": "id#RANGE#service_id"
+    },
+    {
+      "name": "source_id",
+      "label": "Source",
+      "property": "id#RANGE#source_id"
+    }
+  ],
+  "constraints": [
+    {
+      "name": "answer_id",
+      "relationship": false,
+      "label": "Answer",
+      "properties": [
+        "answerId"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "authority_id",
+      "relationship": false,
+      "label": "Authority",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "case_id",
+      "relationship": false,
+      "label": "Case",
+      "properties": [
+        "caseId"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "catalogitem_id",
+      "relationship": false,
+      "label": "CatalogItem",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "catalogmeta_id",
+      "relationship": false,
+      "label": "CatalogMeta",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "condition_id",
+      "relationship": false,
+      "label": "Condition",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "contact_id",
+      "relationship": false,
+      "label": "Contact",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "documenttype_id",
+      "relationship": false,
+      "label": "DocumentType",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "evidencetypelist_id",
+      "relationship": false,
+      "label": "EvidenceTypeList",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "fact_id",
+      "relationship": false,
+      "label": "Fact",
+      "properties": [
+        "factId"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "goal_id",
+      "relationship": false,
+      "label": "Goal",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "requirement_id",
+      "relationship": false,
+      "label": "Requirement",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "service_id",
+      "relationship": false,
+      "label": "Service",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "source_id",
+      "relationship": false,
+      "label": "Source",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    }
+  ],
+  "theater": {
+    "databases": {
+      "neo4j": [
+        25,
+        false
+      ],
+      "system": [
+        25,
+        false
+      ],
+      "system_ontologies": [
+        25,
+        false
+      ]
+    },
+    "index_details": {
+      "answer_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Answer"
+        ],
+        "properties": [
+          "answerId"
+        ],
+        "with_properties": []
+      },
+      "authority_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Authority"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "case_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Case"
+        ],
+        "properties": [
+          "caseId"
+        ],
+        "with_properties": []
+      },
+      "catalogitem_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "CatalogItem"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "catalogmeta_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "CatalogMeta"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "condition_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Condition"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "contact_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Contact"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "documenttype_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "DocumentType"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "evidencetypelist_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "EvidenceTypeList"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "fact_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Fact"
+        ],
+        "properties": [
+          "factId"
+        ],
+        "with_properties": []
+      },
+      "goal_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Goal"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "requirement_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Requirement"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "service_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Service"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "source_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Source"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      }
+    },
+    "index_options": {
+      "answer_id": {},
+      "authority_id": {},
+      "case_id": {},
+      "catalogitem_id": {},
+      "catalogmeta_id": {},
+      "condition_id": {},
+      "contact_id": {},
+      "documenttype_id": {},
+      "evidencetypelist_id": {},
+      "fact_id": {},
+      "goal_id": {},
+      "requirement_id": {},
+      "service_id": {},
+      "source_id": {}
+    },
+    "graph_types": {},
+    "current_graph_type": {
+      "node_types": [],
+      "edge_types": [],
+      "constraints": [],
+      "drop_constraint_names": []
+    },
+    "derived_constraints": {}
+  },
+  "query_engine": "in-memory",
+  "write_engine": "local"
+}

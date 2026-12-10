@@ -1,0 +1,1193 @@
+sources:
+  - id: zpo-p-account
+    title: § 850k ZPO – Einrichtung und Beendigung des Pfändungsschutzkontos
+    url: https://www.gesetze-im-internet.de/zpo/__850k.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 850k Abs. 1 bis 3
+  - id: zpo-allowance-amounts
+    title: § 902 ZPO – Erhöhungsbeträge
+    url: https://www.gesetze-im-internet.de/zpo/__902.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 902 Satz 1 Nr. 1 bis 6
+  - id: zpo-allowance-proof
+    title: § 903 ZPO – Nachweise über Erhöhungsbeträge
+    url: https://www.gesetze-im-internet.de/zpo/__903.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 903 Abs. 1 Satz 2, Abs. 3 und Abs. 4
+  - id: berlin-p-account-court
+    title: Zwangsvollstreckung – Pfändungsschutzkonto (P-Konto) – Erweiterung des Pfändungsschutzes beantragen
+    url: https://service.berlin.de/dienstleistung/326812/
+    publisher: Land Berlin · ServicePortal Berlin
+    retrievedAt: 2026-11-22
+    section: Voraussetzungen, erforderliche Unterlagen, Gebühren und zuständige Vollstreckungsgerichte
+  - id: vz-p-account-certificate
+    title: '5 Wege: So erhalten Sie eine P-Konto-Bescheinigung'
+    url: https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/5-wege-so-erhalten-sie-eine-pkontobescheinigung-6428
+    publisher: Verbraucherzentrale Bundesverband · verbraucherzentrale.de
+    retrievedAt: 2026-11-22
+    section: Wege 1 bis 5 – Familienkasse und Jobcenter, Schuldnerberatungsstellen, Vollstreckungsgericht
+  - id: vz-p-account-faq
+    title: Fragen und Antworten zum Pfändungsschutzkonto (P-Konto)
+    url: https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/fragen-und-antworten-zum-pfaendungsschutzkonto-pkonto-5959
+    publisher: Verbraucherzentrale Bundesverband · verbraucherzentrale.de
+    retrievedAt: 2026-11-22
+    section: Umwandlung, ein P-Konto pro Person, Basiskonto als P-Konto, Bescheinigung
+  - id: vzb-p-account
+    title: Das P-Konto als Schutz vor Kontopfändung
+    url: https://www.verbraucherzentrale-berlin.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/das-pkonto-als-schutz-vor-kontopfaendung-5944
+    publisher: Verbraucherzentrale Berlin
+    retrievedAt: 2026-11-22
+    section: Umwandlungsverlangen, Kosten und Frist nach einer Pfändung
+  - id: berlin-debt-counseling-offices
+    title: Anerkannte Beratungsstellen
+    url: https://www.berlin.de/sen/soziales/besondere-lebenssituationen/schuldner/anerkannte-beratungsstellen/
+    publisher: Land Berlin · Senatsverwaltung für Arbeit, Soziales, Gleichstellung, Integration, Vielfalt und
+      Antidiskriminierung
+    retrievedAt: 2026-11-22
+    section: Beratungsstellen nach Bezirken und Warnung vor unseriösen Anbietern
+  - id: berlin-debt-counseling
+    title: Schuldnerinnen und Schuldner
+    url: https://www.berlin.de/sen/soziales/besondere-lebenssituationen/schuldner/
+    publisher: Land Berlin · Senatsverwaltung für Arbeit, Soziales, Gleichstellung, Integration, Vielfalt und
+      Antidiskriminierung
+    retrievedAt: 2026-11-22
+    section: Staatlich anerkannte Schuldner- und Insolvenzberatungsstellen
+  - id: enwg-disconnection
+    title: § 41f EnWG – Versorgungsunterbrechungen wegen Nichtzahlung bei Haushaltskunden
+    url: https://www.gesetze-im-internet.de/enwg_2005/__41f.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 41f Abs. 1 bis 5
+  - id: vzb-energy-cutoff
+    title: Stromsperre oder Gassperre – was Sie dagegen tun können
+    url: https://www.verbraucherzentrale-berlin.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen/stromsperre-oder-gassperre-was-sie-dagegen-tun-koennen-11674
+    publisher: Verbraucherzentrale Berlin
+    retrievedAt: 2026-11-22
+    section: Voraussetzungen einer Sperre, Ratenzahlung, Jobcenter oder Sozialamt, Energieschuldenberatung
+  - id: berlin-energy-debt-counseling
+    title: Verbraucherzentrale e. V. – Energieschuldenberatung
+    url: https://www.berlin.de/sen/verbraucherschutz/aufgaben/projektfoerderungen/energie/artikel.1393912.php
+    publisher: Land Berlin · Senatsverwaltung für Justiz und Verbraucherschutz
+    retrievedAt: 2026-11-22
+    section: Projektbeschreibung und Projektlaufzeit 01.01.2026 – 31.12.2026
+  - id: jobcenter-energy-debts
+    title: Miet- und Energieschulden
+    url: https://www.berlin.de/jobcenter-tempelhof-schoeneberg/geldleistungen/miet-und-energieschulden/
+    publisher: Land Berlin · Jobcenter Berlin Tempelhof-Schöneberg
+    retrievedAt: 2026-11-22
+    section: Energieschulden – Ratenzahlung, benötigte Unterlagen und Notfall ohne Termin
+  - id: sgb2-debts
+    title: § 22 SGB II – Bedarfe für Unterkunft und Heizung
+    url: https://www.gesetze-im-internet.de/sgb_2/__22.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 22 Abs. 8
+  - id: sgb12-debts
+    title: § 36 SGB XII – Sonstige Hilfen zur Sicherung der Unterkunft
+    url: https://www.gesetze-im-internet.de/sgb_12/__36.html
+    publisher: Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz und Bundesamt für
+      Justiz)
+    retrievedAt: 2026-11-22
+    section: § 36 Abs. 1
+
+goals:
+  - id: protect-account-from-seizure
+    name: Konto vor Pfändung schützen
+    nameEn: Protect my bank account from seizure
+    aliases:
+      - P-Konto einrichten
+      - Pfändungsschutzkonto
+      - Kontopfändung abwehren
+      - Konto gepfändet
+    description: Das eigene Zahlungskonto als Pfändungsschutzkonto führen lassen, damit ein Grundfreibetrag
+      bei einer Kontopfändung geschützt bleibt.
+  - id: higher-protected-amount
+    name: Höheren Freibetrag auf dem P-Konto nachweisen
+    nameEn: Prove a higher protected amount on my protected account
+    aliases:
+      - P-Konto-Bescheinigung
+      - Freibetrag erhöhen
+      - Bescheinigung nach § 903 ZPO
+      - Kindergeld auf dem P-Konto schützen
+    description: Erhöhungsbeträge etwa für Unterhaltspflichten, Kindergeld oder bestimmte Sozialleistungen
+      auf dem P-Konto bei der Bank oder beim Vollstreckungsgericht nachweisen.
+  - id: free-debt-counseling
+    name: Kostenlose Schuldnerberatung finden
+    nameEn: Find free debt counselling
+    aliases:
+      - Schuldnerberatung Berlin
+      - Insolvenzberatung
+      - Hilfe bei Schulden
+      - Privatinsolvenz Beratung
+    description: Eine staatlich anerkannte Schuldner- und Insolvenzberatungsstelle im eigenen Berliner Bezirk
+      finden.
+  - id: prevent-energy-cutoff
+    name: Strom- oder Gassperre abwenden
+    nameEn: Prevent a power or gas cut-off
+    aliases:
+      - Stromsperre droht
+      - Gassperre
+      - Energieschulden
+      - Sperrandrohung vom Stromanbieter
+    description: Bei Zahlungsrückständen beim Energielieferanten eine angedrohte Unterbrechung der Strom- oder
+      Gasversorgung abwenden.
+
+services:
+  - id: p-account-conversion
+    name: Zahlungskonto als Pfändungsschutzkonto führen lassen
+    nameEn: Have a payment account run as a protected account (P-Konto)
+    description: Von der eigenen Bank verlangen, das dort geführte Girokonto oder Basiskonto als P-Konto zu
+      führen. Das geht auch bei negativem Kontostand. Das P-Konto wird dann nur auf Guthabenbasis geführt.
+      Nach einer Kontopfändung muss die Bank spätestens zum vierten Geschäftstag nach dem Verlangen umstellen.
+      Die Umwandlung muss nach Angaben der Verbraucherzentralen kostenfrei sein.
+    summary: >-
+      Bitten Sie Ihre Bank, Ihr bestehendes Giro- oder Basiskonto in ein Pfändungsschutzkonto
+      umzuwandeln. Das geht auch bei einem Minus auf dem Konto. Jede Person darf nur ein P-Konto
+      führen. Ist das Konto bereits gepfändet, muss die Umstellung zum Beginn des vierten
+      Geschäftstags nach dem Verlangen möglich sein.
+    summaryEn: >-
+      Ask your bank to convert your existing current or basic account into a protected account
+      (P-Konto). You can do this even if the account is overdrawn. Each person may have only one
+      P-Konto. If the account is already garnished, you can require conversion from the start of the
+      fourth business day after your request.
+    url: https://www.gesetze-im-internet.de/zpo/__850k.html
+    initiatedBy: applicant
+  - id: p-account-certificate-jobcenter
+    name: P-Konto-Bescheinigung des Jobcenters
+    nameEn: Protected account certificate from the Jobcenter
+    description: Das Jobcenter stellt auf Antrag eine Bescheinigung nach § 903 ZPO über die von ihm erbrachten
+      Leistungen aus. Nach Angaben der Verbraucherzentrale bescheinigen solche Stellen in der Regel nur ihre
+      eigenen Leistungen.
+    summary: >-
+      Wer Leistungen vom Jobcenter erhält, kann dort eine Bescheinigung für höhere Freibeträge auf
+      dem P-Konto beantragen. Das Jobcenter bescheinigt die von ihm erbrachten Leistungen. Halten
+      Sie den Bewilligungsbescheid bereit und reichen Sie die Bescheinigung bei der Bank ein.
+    summaryEn: >-
+      If you receive Jobcenter benefits, you can ask it for a certificate to increase the protected
+      amount on your P-Konto. The Jobcenter certifies the benefits it provides. Have your award
+      notice to hand and submit the certificate to your bank.
+    url: https://www.gesetze-im-internet.de/zpo/__903.html
+    initiatedBy: applicant
+  - id: p-account-certificate-family-office
+    name: P-Konto-Bescheinigung der Familienkasse
+    nameEn: Protected account certificate from the Family Benefits Office
+    description: Die Familienkasse stellt auf Antrag eine Bescheinigung nach § 903 ZPO über ihre Leistungen
+      aus, in der Regel über das Kindergeld. Weitere Erhöhungsbeträge, etwa für Unterhaltspflichten, können
+      eine zusätzliche Bescheinigung erfordern.
+    summary: >-
+      Beantragen Sie bei der Familienkasse eine P-Konto-Bescheinigung für die von ihr ausgezahlten
+      Leistungen, etwa Kindergeld. Legen Sie die Bescheinigung der Bank vor. Für Erhöhungsbeträge
+      aus anderen Gründen können weitere Nachweise nötig sein.
+    summaryEn: >-
+      Request a P-Konto certificate from the Family Benefits Office for payments it makes, such as
+      child benefit. Give the certificate to your bank. Additional evidence may be needed for
+      increases on other grounds.
+    url: https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/5-wege-so-erhalten-sie-eine-pkontobescheinigung-6428
+    initiatedBy: applicant
+  - id: p-account-certificate-counseling
+    name: P-Konto-Bescheinigung einer anerkannten Schuldnerberatungsstelle
+    nameEn: Protected account certificate from a recognised debt counselling office
+    description: Anerkannte Schuldner- und Insolvenzberatungsstellen sind geeignete Stellen nach § 305 Abs.
+      1 Nr. 1 InsO und können die Bescheinigung ausstellen. Sie sind dazu nicht verpflichtet. Vorher telefonisch
+      nachfragen, besonders wenn man dort noch nicht beraten wird.
+    summary: >-
+      Eine anerkannte Schuldner- oder Insolvenzberatung kann eine Bescheinigung für einen höheren
+      Freibetrag auf dem P-Konto ausstellen. Fragen Sie vorab bei der Stelle nach, ob sie das in
+      Ihrem Fall übernimmt.
+    summaryEn: >-
+      A recognised debt or insolvency advice centre can issue a certificate to increase the
+      protected amount on a P-Konto. Ask the centre beforehand whether it can issue one in your
+      case.
+    url: https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/5-wege-so-erhalten-sie-eine-pkontobescheinigung-6428
+    initiatedBy: applicant
+  - id: p-account-higher-allowance
+    name: Erhöhten Freibetrag bei der Bank nachweisen
+    nameEn: Prove a higher protected amount to the bank
+    description: Der Bank die P-Konto-Bescheinigung vorlegen. Die Bank muss sie ab dem zweiten Geschäftstag
+      nach Vorlage beachten. Unbefristete Bescheinigungen beachtet sie für zwei Jahre.
+    summary: >-
+      Für einen höheren Freibetrag auf dem P-Konto reichen Sie eine Bescheinigung bei Ihrer Bank
+      ein. Die Bank muss sie ab dem zweiten Geschäftstag nach Vorlage berücksichtigen. Für
+      unbefristete Bescheinigungen gilt das zunächst für zwei Jahre.
+    summaryEn: >-
+      To raise the protected amount on your P-Konto, submit the certificate to your bank. It must
+      apply the certificate from the second business day after submission. For a certificate without
+      an expiry date, this initially applies for two years.
+    url: https://www.gesetze-im-internet.de/zpo/__903.html
+    initiatedBy: applicant
+  - id: p-account-court-allowance
+    name: Erweiterung des Pfändungsschutzes beim Vollstreckungsgericht
+    nameEn: Apply to the enforcement court to extend account protection
+    description: Ersatzweg, wenn keine kostenfreie Bescheinigung rechtzeitig zu bekommen ist oder die Bank sie
+      nicht akzeptiert. Zuständig ist das Vollstreckungsgericht, das den Pfändungs- und Überweisungsbeschluss
+      erlassen hat. Das Verfahren löst keine Gebühren aus, Auslagen für Zustellungen sind möglich.
+    summary: >-
+      Fehlt rechtzeitig eine kostenfreie Bescheinigung oder lehnt die Bank sie ab, können Sie beim
+      zuständigen Vollstreckungsgericht eine Erhöhung des P-Konto-Freibetrags beantragen. Halten Sie
+      Pfändungsbeschluss, Kontoauszüge und Nachweise für den Erhöhungsgrund bereit. Das Verfahren
+      ist gebührenfrei, Zustellauslagen sind möglich.
+    summaryEn: >-
+      If you cannot obtain a free certificate in time or the bank rejects it, ask the competent
+      enforcement court to increase the protected amount on your P-Konto. Prepare the garnishment
+      order, bank statements and supporting evidence. The procedure is free of court fees, though
+      service costs may apply.
+    url: https://service.berlin.de/dienstleistung/326812/
+    initiatedBy: applicant
+  - id: debt-counseling
+    name: Schuldner- und Insolvenzberatung
+    nameEn: Debt and insolvency counselling
+    description: In jedem Berliner Bezirk gibt es mindestens eine staatlich anerkannte Beratungsstelle, die
+      kostenlos berät. Nur Stellen mit Nachweis der Anerkennung nach § 4 AGInsO wählen, unseriöse Anbieter
+      verlangen Gebühren oder Vorkosten.
+    summary: >-
+      Bei Schulden können Sie sich an eine staatlich anerkannte Schuldner- und
+      Insolvenzberatungsstelle in Ihrem Berliner Wohnbezirk wenden. Die anerkannten Berliner Stellen
+      bieten kostenlose Beratung an.
+    summaryEn: >-
+      If you have debts, contact a recognised debt and insolvency advice centre in the Berlin
+      district where you live. Berlin's recognised centres provide free advice.
+    url: https://www.berlin.de/sen/soziales/besondere-lebenssituationen/schuldner/anerkannte-beratungsstellen/
+    initiatedBy: applicant
+  - id: energy-disconnection-threat
+    name: Androhung einer Versorgungsunterbrechung durch den Energielieferanten
+    nameEn: Disconnection warning from the energy supplier
+    description: Bei Zahlungsverzug trotz Mahnung darf der Lieferant die Unterbrechung frühestens vier Wochen
+      nach Androhung veranlassen und muss sie acht Werktage vorher schriftlich ankündigen. Der Verzug muss
+      zusätzlich mindestens 100 Euro betragen. Mit der Androhung informiert der Lieferant über Wege, die Sperre
+      zu vermeiden.
+    summary: >-
+      Wenn ein Energieversorger wegen Zahlungsrückständen eine Sperre androht, muss er in Textform
+      über Möglichkeiten informieren, sie abzuwenden. Zwischen Androhung und Sperre müssen
+      mindestens vier Wochen liegen. Der Versorger muss den geplanten Beginn zusätzlich acht
+      Werktage vorher ankündigen.
+    summaryEn: >-
+      When an energy supplier threatens disconnection over arrears, it must explain in text form how
+      to avoid it. At least four weeks must pass between the warning and disconnection. The supplier
+      must also announce the planned date eight working days in advance.
+    url: https://www.gesetze-im-internet.de/enwg_2005/__41f.html
+    initiatedBy: authority
+  - id: energy-installment-request
+    name: Ratenzahlung beim Energielieferanten anfragen
+    nameEn: Ask the energy supplier for a payment plan
+    description: Zuerst den Energielieferanten kontaktieren und eine Ratenzahlung oder Stundung erfragen. In
+      der Grundversorgung besteht laut Verbraucherzentrale ein Recht auf eine zinsfreie Ratenzahlungsvereinbarung.
+      Gegenüber dem Lieferanten können in Textform Gründe genannt werden, warum eine Sperre unverhältnismäßig
+      wäre, etwa eine konkrete Gefahr für Leib oder Leben.
+    summary: >-
+      Wenden Sie sich bei einer drohenden Energiesperre an den Versorger und fragen Sie nach einer
+      Ratenzahlung oder Stundung. Teilen Sie in Textform mit, wenn besondere Umstände gegen die
+      Sperre sprechen, etwa eine konkrete Gesundheitsgefahr. Für die Grundversorgung gibt es eine
+      zinsfreie Abwendungsvereinbarung.
+    summaryEn: >-
+      If your energy supply is at risk of disconnection, ask the supplier about paying in
+      instalments or deferring payment. Explain in writing if circumstances weigh against
+      disconnection, such as a specific threat to health. An interest-free arrangement is available
+      under basic supply.
+    url: https://www.verbraucherzentrale-berlin.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen/stromsperre-oder-gassperre-was-sie-dagegen-tun-koennen-11674
+    initiatedBy: applicant
+  - id: energy-debt-loan-jobcenter
+    name: Darlehen des Jobcenters für Energieschulden
+    nameEn: Jobcenter loan for energy debts
+    description: Wer Grundsicherungsgeld für Unterkunft und Heizung bezieht, kann beim Jobcenter die Übernahme
+      von Energieschulden beantragen, wenn keine Ratenzahlung möglich ist. Die Leistung wird in der Regel
+      als Darlehen erbracht. Bei Eilbedürftigkeit ist laut Jobcenter Tempelhof-Schöneberg eine Vorsprache
+      als Notfall ohne Termin möglich. Die Unterlagenliste stammt von diesem Jobcenter. Andere Bezirke können
+      abweichen.
+    summary: >-
+      Wer vom Jobcenter Leistungen für Unterkunft und Heizung erhält, kann dort bei drohender
+      Energiesperre Unterstützung wegen der Rückstände beantragen. Das Jobcenter prüft eine
+      Übernahme, in der Regel als Darlehen. Tempelhof-Schöneberg verlangt unter anderem einen Beleg
+      über die Höhe der Rückstände und darüber, dass eine Ratenzahlung ausscheidet.
+    summaryEn: >-
+      If the Jobcenter pays your housing and heating benefits and disconnection is imminent, you can
+      apply there for help with energy arrears. It assesses whether to cover the debt, usually as a
+      loan. Tempelhof-Schöneberg asks for evidence of the amount owed and that instalment payments
+      are unavailable.
+    url: https://www.berlin.de/jobcenter-tempelhof-schoeneberg/geldleistungen/miet-und-energieschulden/
+    initiatedBy: applicant
+  - id: energy-debt-help-social-office
+    name: Übernahme von Energieschulden durch das Sozialamt
+    nameEn: Social welfare office help with energy debts
+    description: Ohne Grundsicherungsgeld vom Jobcenter kommt das örtliche Sozialamt in Betracht. Nach § 36
+      SGB XII können Schulden zur Behebung einer vergleichbaren Notlage als Beihilfe oder Darlehen übernommen
+      werden. Das Sozialamt prüft den Einzelfall und die benötigten Unterlagen.
+    summary: >-
+      Wenn bei drohender Energiesperre keine Ratenzahlung möglich ist und Sie kein
+      Grundsicherungsgeld vom Jobcenter beziehen, wenden Sie sich an das örtliche Sozialamt. Es
+      prüft, ob es zur Abwendung der Notlage eine Beihilfe oder ein Darlehen zur Übernahme der
+      Energieschulden gewähren kann.
+    summaryEn: >-
+      If energy disconnection is imminent, instalment payments are unavailable and you do not
+      receive Jobcenter basic income support, contact your local social welfare office. It assesses
+      whether a grant or loan to cover the arrears can avert the hardship.
+    url: https://www.gesetze-im-internet.de/sgb_12/__36.html
+    initiatedBy: applicant
+
+requirements:
+  - id: p-account-existing-account
+    description: Umgewandelt wird ein Zahlungskonto, das die Person bei dieser Bank bereits führt. Auch ein
+      Basiskonto kann als P-Konto geführt werden.
+    descriptionEn: The conversion applies to a payment account the person already holds at this bank. A basic
+      payment account can also be run as a protected account.
+  - id: p-account-single
+    description: Jede Person darf nur ein P-Konto haben. Gegenüber der Bank ist zu versichern, dass kein weiteres
+      P-Konto besteht.
+    descriptionEn: Each person may hold only one protected account and must assure the bank that they hold
+      no other.
+  - id: p-certificate-jobcenter-benefits
+    description: Das Jobcenter bescheinigt die Leistungen, die es selbst erbringt. Den laufenden SGB-II-Bewilligungsbescheid
+      bereithalten.
+    descriptionEn: The Jobcenter certifies the benefits it provides itself. Have the current SGB II award notice
+      ready.
+  - id: p-certificate-family-office-benefits
+    description: Die Familienkasse bescheinigt die Leistungen, die sie auszahlt, in der Regel das Kindergeld.
+      Den Kindergeld- oder Kinderzuschlagsbescheid bereithalten.
+    descriptionEn: The Family Benefits Office certifies the benefits it pays, usually child benefit. Have the
+      child benefit or child supplement notice ready.
+  - id: p-certificate-counseling-agreement
+    description: Beratungsstellen sind zur Bescheinigung nicht verpflichtet. Vorher klären, ob die Stelle die
+      Bescheinigung ausstellt.
+    descriptionEn: Counselling offices are not obliged to issue the certificate. Check beforehand whether the
+      office will issue it.
+  - id: higher-allowance-p-account
+    description: Erhöhungsbeträge gelten für das Guthaben auf einem Pfändungsschutzkonto. Das Konto muss als
+      P-Konto geführt werden.
+    descriptionEn: Higher protected amounts apply to the balance of a protected account. The account must be
+      run as a P-Konto.
+  - id: higher-allowance-certificate
+    description: Den Nachweis über Erhöhungsbeträge durch eine Bescheinigung führen, etwa von Familienkasse,
+      Sozialleistungsträger, Arbeitgeber oder einer geeigneten Stelle nach der Insolvenzordnung.
+    descriptionEn: Prove the higher amounts with a certificate, for example from the Family Benefits Office,
+      a social benefits agency, the employer or a suitable body under the Insolvency Code.
+  - id: court-allowance-p-account
+    description: Für den gerichtlichen Pfändungsschutz muss das Girokonto in ein P-Konto umgewandelt sein.
+    descriptionEn: For court-ordered account protection, the current account must have been converted into
+      a protected account.
+  - id: court-allowance-bank-statements
+    description: Lückenlose Kontoauszüge der letzten drei Monate bis zum Tag des Antrags vorlegen.
+    descriptionEn: Provide complete bank statements for the last three months up to the day of the application.
+  - id: court-allowance-seizure-order
+    description: Die Pfändungs- und Überweisungsbeschlüsse vorlegen.
+    descriptionEn: Provide the garnishment and transfer orders.
+  - id: court-allowance-circumstances
+    description: Lebensumstände, die den Freibetrag erhöhen, nachweisen, etwa für Kinder im Haushalt die Geburtsurkunde.
+      Welche Nachweise im Einzelfall nötig sind, klärt das Gericht.
+    descriptionEn: Prove the circumstances that raise the protected amount, for example a birth certificate
+      for children in the household. The court clarifies which evidence is needed in each case.
+    assessmentOnly: true
+  - id: debt-counseling-district
+    description: An eine anerkannte Beratungsstelle in dem Berliner Bezirk wenden, in dem man wohnt.
+    descriptionEn: Contact a recognised counselling office in the Berlin district where you live.
+  - id: energy-plan-disconnection-notice
+    description: Grundlage ist die Androhung der Sperre. Mit ihr muss der Lieferant in Textform über Möglichkeiten
+      zur Vermeidung der Unterbrechung informieren.
+    descriptionEn: The starting point is the disconnection warning. With it, the supplier must inform in text
+      form about ways to avoid the cut-off.
+  - id: energy-loan-basic-income
+    description: Der Weg über das Jobcenter setzt voraus, dass Grundsicherungsgeld für Unterkunft und Heizung
+      erbracht wird.
+    descriptionEn: The Jobcenter route requires that basic income support for housing and heating is being
+      paid.
+  - id: energy-loan-no-installment
+    description: Einen Nachweis des Energielieferanten vorlegen, dass keine Ratenzahlung möglich ist.
+    descriptionEn: Provide confirmation from the energy supplier that no payment plan is possible.
+  - id: energy-loan-arrears
+    description: Einen Nachweis über die Höhe der aktuellen Rückstände vorlegen.
+    descriptionEn: Provide proof of the current amount of arrears.
+  - id: energy-loan-authorization
+    description: Dem Jobcenter eine Vollmacht geben, damit es sich bei Bedarf mit dem Energielieferanten in
+      Verbindung setzen kann.
+    descriptionEn: Give the Jobcenter authorisation to contact the energy supplier if needed.
+  - id: energy-social-no-basic-income
+    description: Wenn keine Ratenzahlung möglich ist, ist je nach Lage das Jobcenter oder das Sozialamt Anlaufstelle.
+      Der Sozialamtsweg betrifft Menschen ohne Grundsicherungsgeld vom Jobcenter.
+    descriptionEn: If no payment plan is possible, the Jobcenter or the social welfare office is the point
+      of contact depending on the situation. The social welfare route concerns people not receiving basic
+      income support from the Jobcenter.
+  - id: energy-social-emergency
+    description: Schulden werden nur übernommen, wenn dies zur Behebung einer vergleichbaren Notlage gerechtfertigt
+      ist. Das prüft das Sozialamt.
+    descriptionEn: Debts are only covered if this is justified to remedy a comparable emergency. The social
+      welfare office assesses this.
+    assessmentOnly: true
+
+evidence_lists:
+  - id: p-account-basic-account-evidence
+    description: Basiskontovertrag mit der Bank, bei der das P-Konto geführt werden soll
+  - id: p-certificate-basic-income-evidence
+    description: SGB-II-Bewilligungsbescheid des Jobcenters
+  - id: p-certificate-child-benefit-evidence
+    description: Kindergeld-Festsetzungsbescheid der Familienkasse
+  - id: p-certificate-child-supplement-evidence
+    description: Kinderzuschlags-Bewilligungsbescheid der Familienkasse
+  - id: higher-allowance-p-account-evidence
+    description: Als P-Konto geführtes Zahlungskonto
+  - id: higher-allowance-certificate-evidence
+    description: P-Konto-Bescheinigung nach § 903 ZPO
+  - id: court-allowance-p-account-evidence
+    description: Als P-Konto geführtes Girokonto
+  - id: court-allowance-statement-evidence
+    description: Lückenlose Kontoauszüge der letzten drei Monate
+  - id: court-allowance-order-evidence
+    description: Pfändungs- und Überweisungsbeschluss
+  - id: court-allowance-child-evidence
+    description: Geburtsurkunde für Kinder im gemeinsamen Haushalt
+  - id: energy-plan-notice-evidence
+    description: Schreiben des Lieferanten mit der Androhung der Unterbrechung
+  - id: energy-loan-basic-income-evidence
+    description: SGB-II-Bewilligungsbescheid mit Leistungen für Unterkunft und Heizung
+  - id: energy-loan-refusal-evidence
+    description: Bestätigung des Lieferanten, dass keine Ratenzahlung möglich ist
+  - id: energy-loan-arrears-evidence
+    description: Aktuelle Aufstellung der Rückstände
+
+document_types:
+  - id: p-account
+    name: Als Pfändungsschutzkonto geführtes Zahlungskonto
+    nameEn: Payment account run as a protected account (P-Konto)
+    description: Girokonto oder Basiskonto, das die Bank auf Verlangen als P-Konto führt. Steht im Graphen für
+      den Nachweis, dass die Umwandlung erfolgt ist.
+  - id: p-account-certificate
+    name: P-Konto-Bescheinigung nach § 903 ZPO
+    nameEn: Protected account certificate under section 903 ZPO
+    description: Bescheinigung über Erhöhungsbeträge des Pfändungsfreibetrags, etwa für Unterhaltspflichten,
+      Kindergeld oder Sozialleistungen.
+  - id: seizure-order
+    name: Pfändungs- und Überweisungsbeschluss
+    nameEn: Garnishment and transfer order
+    description: Beschluss des Vollstreckungsgerichts, mit dem ein Gläubiger das Kontoguthaben pfändet.
+  - id: energy-disconnection-notice
+    name: Androhung einer Strom- oder Gassperre
+    nameEn: Power or gas disconnection warning
+    description: Schreiben des Energielieferanten, das die Unterbrechung der Versorgung wegen Zahlungsverzugs
+      androht.
+  - id: energy-installment-refusal
+    name: Bestätigung des Energielieferanten, dass keine Ratenzahlung möglich ist
+    nameEn: Supplier confirmation that no payment plan is possible
+    description: Schriftliche Auskunft des Lieferanten, dass er keine Ratenzahlung vereinbart.
+  - id: energy-arrears-statement
+    name: Nachweis über die Höhe der Energieschulden
+    nameEn: Statement of energy arrears
+    description: Aufstellung der aktuellen Rückstände beim Energielieferanten.
+
+conditions:
+  - id: energy-cutoff-threatened
+    question: Hat der Energielieferant eine Strom- oder Gassperre angedroht oder bereits durchgeführt?
+    questionEn: Has the energy supplier threatened or already carried out an electricity or gas cut-off?
+  - id: holds-account-at-bank
+    question: Haben Sie bei der Bank, die das P-Konto führen soll, bereits ein Girokonto oder Basiskonto?
+    questionEn: Do you already hold a current or basic account at the bank that is to run the protected account?
+  - id: no-other-p-account
+    question: Haben Sie bisher kein anderes P-Konto?
+    questionEn: Do you currently have no other protected account?
+  - id: counseling-office-issues-certificate
+    question: Hat eine anerkannte Schuldnerberatungsstelle zugesagt, Ihnen die P-Konto-Bescheinigung auszustellen?
+    questionEn: Has a recognised debt counselling office agreed to issue your protected account certificate?
+  - id: lives-in-berlin
+    question: Wohnen Sie in Berlin?
+    questionEn: Do you live in Berlin?
+  - id: jobcenter-authorization-given
+    question: Sind Sie bereit, dem Jobcenter eine Vollmacht zur Kontaktaufnahme mit Ihrem Energielieferanten
+      zu geben?
+    questionEn: Are you willing to give the Jobcenter authorisation to contact your energy supplier?
+  - id: no-basic-income-support
+    question: Beziehen Sie kein Grundsicherungsgeld vom Jobcenter?
+    questionEn: Are you not receiving basic income support from the Jobcenter?
+
+authorities:
+  - id: debt-counseling-office
+    name: Staatlich anerkannte Schuldner- und Insolvenzberatungsstelle im Wohnbezirk
+    nameEn: State-recognised debt and insolvency counselling office in your district
+    url: https://www.berlin.de/sen/soziales/besondere-lebenssituationen/schuldner/anerkannte-beratungsstellen/
+    region: Berlin
+  - id: enforcement-court
+    name: Vollstreckungsgericht (Amtsgericht), das den Pfändungsbeschluss erlassen hat
+    nameEn: Enforcement court (local court) that issued the garnishment order
+    url: https://service.berlin.de/dienstleistung/326812/
+    region: Berlin
+  - id: energy-supplier
+    name: Energielieferant (Strom oder Gas)
+    nameEn: Energy supplier (electricity or gas)
+    url: https://www.gesetze-im-internet.de/enwg_2005/__41f.html
+    region: Berlin
+  - id: district-social-office
+    name: Sozialamt des Bezirks
+    nameEn: District social welfare office
+    url: https://www.gesetze-im-internet.de/sgb_12/__36.html
+    region: Berlin
+
+contacts:
+  - id: energy-debt-counseling
+    name: Energieschuldenberatung der Verbraucherzentrale Berlin
+    phone: 030 214 85 202
+    url: https://www.verbraucherzentrale-berlin.de/wissen/energie/probleme-mit-vertraegen-und-rechnungen/stromsperre-oder-gassperre-was-sie-dagegen-tun-koennen-11674
+    kind: counseling
+    hours: Kostenfrei. Sprechzeiten auf der Seite der Verbraucherzentrale; auch per E-Mail an energieschulden@vz-bln.de
+  - id: debt-counseling-mitte-caritas
+    name: Schuldner- und Insolvenzberatung des Caritasverbands Berlin, Bezirk Mitte
+    phone: (030) 666334-20
+    url: https://www.berlin.de/sen/soziales/besondere-lebenssituationen/schuldner/anerkannte-beratungsstellen/
+    kind: counseling
+    hours: Kostenlos für Menschen aus dem Bezirk. Sprechzeiten telefonisch erfragen
+  - id: debt-counseling-neukoelln-awo
+    name: Schuldner- und Insolvenzberatung Neukölln, AWO Berlin Kreisverband Südost
+    phone: (030) 3198720-0
+    url: https://www.berlin.de/sen/soziales/besondere-lebenssituationen/schuldner/anerkannte-beratungsstellen/
+    kind: counseling
+    hours: Kostenlos für Menschen aus dem Bezirk. Sprechzeiten telefonisch erfragen
+
+relationships:
+  # P-Konto einrichten
+  - type: ACHIEVES
+    from: p-account-conversion
+    to: protect-account-from-seizure
+    properties: {}
+  - type: HANDLED_BY
+    from: p-account-conversion
+    to: bank
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: p-account-conversion
+    to: zpo-p-account
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-conversion
+    to: vzb-p-account
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-conversion
+    to: vz-p-account-faq
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: p-account-conversion
+    to: p-account-existing-account
+    properties: {}
+  - type: ASKS
+    from: p-account-existing-account
+    to: holds-account-at-bank
+    properties: {}
+  - type: ACCEPTS
+    from: p-account-existing-account
+    to: p-account-basic-account-evidence
+    properties: {}
+  - type: INCLUDES
+    from: p-account-basic-account-evidence
+    to: basic-account-agreement
+    properties:
+      sourceId: vz-p-account-faq
+  - type: SUPPORTED_BY
+    from: p-account-existing-account
+    to: zpo-p-account
+    properties:
+      quote: dass ein von ihr dort geführtes Zahlungskonto als Pfändungsschutzkonto geführt wird
+  - type: SUPPORTED_BY
+    from: p-account-existing-account
+    to: vz-p-account-faq
+    properties:
+      quote: Das Basiskonto kann auch als P-Konto geführt werden.
+  - type: HAS_REQUIREMENT
+    from: p-account-conversion
+    to: p-account-single
+    properties: {}
+  - type: ASKS
+    from: p-account-single
+    to: no-other-p-account
+    properties: {}
+  - type: SUPPORTED_BY
+    from: p-account-single
+    to: zpo-p-account
+    properties:
+      quote: Jede Person darf nur ein Pfändungsschutzkonto unterhalten.
+  - type: ISSUES
+    from: p-account-conversion
+    to: p-account
+    properties:
+      sourceId: zpo-p-account
+  # P-Konto-Bescheinigung: Jobcenter
+  - type: HANDLED_BY
+    from: p-account-certificate-jobcenter
+    to: jobcenter
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: p-account-certificate-jobcenter
+    to: zpo-allowance-proof
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-certificate-jobcenter
+    to: vz-p-account-certificate
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: p-account-certificate-jobcenter
+    to: p-certificate-jobcenter-benefits
+    properties: {}
+  - type: ACCEPTS
+    from: p-certificate-jobcenter-benefits
+    to: p-certificate-basic-income-evidence
+    properties: {}
+  - type: INCLUDES
+    from: p-certificate-basic-income-evidence
+    to: basic-income-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: p-certificate-jobcenter-benefits
+    to: zpo-allowance-proof
+    properties:
+      quote: ist verpflichtet, auf Antrag des Schuldners eine Bescheinigung nach Absatz 1 Satz 2 über ihre Leistungen
+        auszustellen.
+  - type: SUPPORTED_BY
+    from: p-certificate-jobcenter-benefits
+    to: vz-p-account-certificate
+    properties:
+      quote: Diese Stellen sind verpflichtet, Ihnen eine solche Bescheinigung auszustellen.
+  - type: ISSUES
+    from: p-account-certificate-jobcenter
+    to: p-account-certificate
+    properties:
+      sourceId: zpo-allowance-proof
+  # P-Konto-Bescheinigung: Familienkasse
+  - type: HANDLED_BY
+    from: p-account-certificate-family-office
+    to: family-benefits-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: p-account-certificate-family-office
+    to: zpo-allowance-proof
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-certificate-family-office
+    to: vz-p-account-certificate
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: p-account-certificate-family-office
+    to: p-certificate-family-office-benefits
+    properties: {}
+  - type: ACCEPTS
+    from: p-certificate-family-office-benefits
+    to: p-certificate-child-benefit-evidence
+    properties: {}
+  - type: INCLUDES
+    from: p-certificate-child-benefit-evidence
+    to: child-benefit-notice
+    properties: {}
+  - type: ACCEPTS
+    from: p-certificate-family-office-benefits
+    to: p-certificate-child-supplement-evidence
+    properties: {}
+  - type: INCLUDES
+    from: p-certificate-child-supplement-evidence
+    to: child-supplement-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: p-certificate-family-office-benefits
+    to: vz-p-account-certificate
+    properties:
+      quote: die Familienkassen nur den Bezug vom Kindergeld
+  - type: SUPPORTED_BY
+    from: p-certificate-family-office-benefits
+    to: zpo-allowance-proof
+    properties:
+      quote: ist verpflichtet, auf Antrag des Schuldners eine Bescheinigung nach Absatz 1 Satz 2 über ihre Leistungen
+        auszustellen.
+  - type: ISSUES
+    from: p-account-certificate-family-office
+    to: p-account-certificate
+    properties:
+      sourceId: zpo-allowance-proof
+  # P-Konto-Bescheinigung: Schuldnerberatung
+  - type: HANDLED_BY
+    from: p-account-certificate-counseling
+    to: debt-counseling-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: p-account-certificate-counseling
+    to: vz-p-account-certificate
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-certificate-counseling
+    to: zpo-allowance-proof
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-certificate-counseling
+    to: berlin-debt-counseling
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: p-account-certificate-counseling
+    to: p-certificate-counseling-agreement
+    properties: {}
+  - type: ASKS
+    from: p-certificate-counseling-agreement
+    to: counseling-office-issues-certificate
+    properties: {}
+  - type: SUPPORTED_BY
+    from: p-certificate-counseling-agreement
+    to: vz-p-account-certificate
+    properties:
+      quote: Die Beratungsstellen sind zur Bescheinigung nicht verpflichtet.
+  - type: ADVICE_FROM
+    from: p-certificate-counseling-agreement
+    to: debt-counseling-mitte-caritas
+    properties: {}
+  - type: ADVICE_FROM
+    from: p-certificate-counseling-agreement
+    to: debt-counseling-neukoelln-awo
+    properties: {}
+  - type: ISSUES
+    from: p-account-certificate-counseling
+    to: p-account-certificate
+    properties:
+      sourceId: zpo-allowance-proof
+  # Erhöhten Freibetrag bei der Bank nachweisen
+  - type: ACHIEVES
+    from: p-account-higher-allowance
+    to: higher-protected-amount
+    properties: {}
+  - type: HANDLED_BY
+    from: p-account-higher-allowance
+    to: bank
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: p-account-higher-allowance
+    to: zpo-allowance-proof
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-higher-allowance
+    to: zpo-allowance-amounts
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-higher-allowance
+    to: vzb-p-account
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: p-account-higher-allowance
+    to: higher-allowance-p-account
+    properties: {}
+  - type: ACCEPTS
+    from: higher-allowance-p-account
+    to: higher-allowance-p-account-evidence
+    properties: {}
+  - type: INCLUDES
+    from: higher-allowance-p-account-evidence
+    to: p-account
+    properties: {}
+  - type: SUPPORTED_BY
+    from: higher-allowance-p-account
+    to: zpo-allowance-amounts
+    properties:
+      quote: werden folgende Erhöhungsbeträge nicht von der Pfändung des Guthabens auf einem Pfändungsschutzkonto
+        erfasst
+  - type: HAS_REQUIREMENT
+    from: p-account-higher-allowance
+    to: higher-allowance-certificate
+    properties: {}
+  - type: ACCEPTS
+    from: higher-allowance-certificate
+    to: higher-allowance-certificate-evidence
+    properties: {}
+  - type: INCLUDES
+    from: higher-allowance-certificate-evidence
+    to: p-account-certificate
+    properties: {}
+  - type: SUPPORTED_BY
+    from: higher-allowance-certificate
+    to: zpo-allowance-proof
+    properties:
+      quote: Der Nachweis ist zu führen durch Vorlage einer Bescheinigung
+  - type: SUPPORTED_BY
+    from: higher-allowance-certificate
+    to: vzb-p-account
+    properties:
+      quote: Voraussetzung ist allerdings, dass Sie als Kontoinhaber:in Ihrer Bank eine Bescheinigung vorlegen
+  - type: ADVICE_FROM
+    from: higher-allowance-certificate
+    to: debt-counseling-mitte-caritas
+    properties: {}
+  - type: ADVICE_FROM
+    from: higher-allowance-certificate
+    to: debt-counseling-neukoelln-awo
+    properties: {}
+  # Erweiterung des Pfändungsschutzes beim Vollstreckungsgericht
+  - type: ACHIEVES
+    from: p-account-court-allowance
+    to: higher-protected-amount
+    properties: {}
+  - type: HANDLED_BY
+    from: p-account-court-allowance
+    to: enforcement-court
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: p-account-court-allowance
+    to: berlin-p-account-court
+    properties: {}
+  - type: DESCRIBED_BY
+    from: p-account-court-allowance
+    to: vz-p-account-certificate
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: p-account-court-allowance
+    to: court-allowance-p-account
+    properties: {}
+  - type: ACCEPTS
+    from: court-allowance-p-account
+    to: court-allowance-p-account-evidence
+    properties: {}
+  - type: INCLUDES
+    from: court-allowance-p-account-evidence
+    to: p-account
+    properties: {}
+  - type: SUPPORTED_BY
+    from: court-allowance-p-account
+    to: berlin-p-account-court
+    properties:
+      quote: müssen Sie Ihr Girokonto in ein Pfändungsschutzkonto umwandeln lassen.
+  - type: HAS_REQUIREMENT
+    from: p-account-court-allowance
+    to: court-allowance-bank-statements
+    properties: {}
+  - type: ACCEPTS
+    from: court-allowance-bank-statements
+    to: court-allowance-statement-evidence
+    properties: {}
+  - type: INCLUDES
+    from: court-allowance-statement-evidence
+    to: bank-statements
+    properties: {}
+  - type: SUPPORTED_BY
+    from: court-allowance-bank-statements
+    to: berlin-p-account-court
+    properties:
+      quote: Lückenlose Kontoauszüge der letzten drei Monate
+  - type: HAS_REQUIREMENT
+    from: p-account-court-allowance
+    to: court-allowance-seizure-order
+    properties: {}
+  - type: ACCEPTS
+    from: court-allowance-seizure-order
+    to: court-allowance-order-evidence
+    properties: {}
+  - type: INCLUDES
+    from: court-allowance-order-evidence
+    to: seizure-order
+    properties: {}
+  - type: SUPPORTED_BY
+    from: court-allowance-seizure-order
+    to: berlin-p-account-court
+    properties:
+      quote: Pfändungs- und Überweisungsbeschlüsse
+  - type: HAS_REQUIREMENT
+    from: p-account-court-allowance
+    to: court-allowance-circumstances
+    properties: {}
+  - type: ACCEPTS
+    from: court-allowance-circumstances
+    to: court-allowance-child-evidence
+    properties: {}
+  - type: INCLUDES
+    from: court-allowance-child-evidence
+    to: birth-certificate
+    properties: {}
+  - type: SUPPORTED_BY
+    from: court-allowance-circumstances
+    to: berlin-p-account-court
+    properties:
+      quote: Lebensumstände, die zur Erhöhung führen, sind nachzuweisen.
+  - type: ADVICE_FROM
+    from: court-allowance-circumstances
+    to: debt-counseling-mitte-caritas
+    properties: {}
+  - type: ADVICE_FROM
+    from: court-allowance-circumstances
+    to: debt-counseling-neukoelln-awo
+    properties: {}
+  # Schuldnerberatung
+  - type: ACHIEVES
+    from: debt-counseling
+    to: free-debt-counseling
+    properties: {}
+  - type: HANDLED_BY
+    from: debt-counseling
+    to: debt-counseling-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: debt-counseling
+    to: berlin-debt-counseling-offices
+    properties: {}
+  - type: DESCRIBED_BY
+    from: debt-counseling
+    to: berlin-debt-counseling
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: debt-counseling
+    to: debt-counseling-district
+    properties: {}
+  - type: ASKS
+    from: debt-counseling-district
+    to: lives-in-berlin
+    properties: {}
+  - type: SUPPORTED_BY
+    from: debt-counseling-district
+    to: berlin-debt-counseling-offices
+    properties:
+      quote: Bitte wenden Sie sich an eine Beratungsstelle in dem Bezirk, in dem Sie wohnen.
+  - type: ADVICE_FROM
+    from: debt-counseling-district
+    to: debt-counseling-mitte-caritas
+    properties: {}
+  - type: ADVICE_FROM
+    from: debt-counseling-district
+    to: debt-counseling-neukoelln-awo
+    properties: {}
+  # Androhung der Sperre durch den Lieferanten
+  - type: HANDLED_BY
+    from: energy-disconnection-threat
+    to: energy-supplier
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: energy-disconnection-threat
+    to: enwg-disconnection
+    properties: {}
+  - type: DESCRIBED_BY
+    from: energy-disconnection-threat
+    to: vzb-energy-cutoff
+    properties: {}
+  - type: ISSUES
+    from: energy-disconnection-threat
+    to: energy-disconnection-notice
+    properties:
+      sourceId: enwg-disconnection
+  # Ratenzahlung beim Lieferanten anfragen
+  - type: ACHIEVES
+    from: energy-installment-request
+    to: prevent-energy-cutoff
+    properties: {}
+  - type: HANDLED_BY
+    from: energy-installment-request
+    to: energy-supplier
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: energy-installment-request
+    to: vzb-energy-cutoff
+    properties: {}
+  - type: DESCRIBED_BY
+    from: energy-installment-request
+    to: enwg-disconnection
+    properties: {}
+  - type: DESCRIBED_BY
+    from: energy-installment-request
+    to: jobcenter-energy-debts
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: energy-installment-request
+    to: energy-plan-disconnection-notice
+    properties: {}
+  - type: ACCEPTS
+    from: energy-plan-disconnection-notice
+    to: energy-plan-notice-evidence
+    properties: {}
+  - type: INCLUDES
+    from: energy-plan-notice-evidence
+    to: energy-disconnection-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: energy-plan-disconnection-notice
+    to: enwg-disconnection
+    properties:
+      quote: zugleich in Textform über Möglichkeiten zur Vermeidung der Unterbrechung zu informieren
+  - type: SUPPORTED_BY
+    from: energy-plan-disconnection-notice
+    to: vzb-energy-cutoff
+    properties:
+      quote: Nehmen Sie Kontakt zum Energieversorger auf und fragen, ob er zu einer Ratenzahlung bereit ist.
+  - type: ADVICE_FROM
+    from: energy-plan-disconnection-notice
+    to: energy-debt-counseling
+    properties: {}
+  - type: ISSUES
+    from: energy-installment-request
+    to: energy-installment-refusal
+    properties:
+      sourceId: jobcenter-energy-debts
+  - type: ISSUES
+    from: energy-installment-request
+    to: energy-arrears-statement
+    properties:
+      sourceId: jobcenter-energy-debts
+  - type: HAS_PRIORITY_OVER
+    from: energy-installment-request
+    to: energy-debt-loan-jobcenter
+    properties:
+      note: Vor dem Darlehensantrag zuerst beim Energielieferanten eine Ratenzahlung erfragen. Das Jobcenter
+        verlangt einen Nachweis, dass keine Ratenzahlung möglich ist. In Eilfällen ist eine Vorsprache ohne
+        Termin möglich.
+      sourceId: jobcenter-energy-debts
+  - type: HAS_PRIORITY_OVER
+    from: energy-installment-request
+    to: energy-debt-help-social-office
+    properties:
+      note: Laut Verbraucherzentrale Berlin erst an Jobcenter oder Sozialamt wenden, wenn keine Ratenzahlung
+        möglich ist.
+      sourceId: vzb-energy-cutoff
+  # Darlehen des Jobcenters
+  - type: ACHIEVES
+    from: energy-debt-loan-jobcenter
+    to: prevent-energy-cutoff
+    properties: {}
+  - type: HANDLED_BY
+    from: energy-debt-loan-jobcenter
+    to: jobcenter
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: energy-debt-loan-jobcenter
+    to: jobcenter-energy-debts
+    properties: {}
+  - type: DESCRIBED_BY
+    from: energy-debt-loan-jobcenter
+    to: sgb2-debts
+    properties: {}
+  - type: DESCRIBED_BY
+    from: energy-debt-loan-jobcenter
+    to: vzb-energy-cutoff
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: energy-debt-loan-jobcenter
+    to: energy-loan-basic-income
+    properties: {}
+  - type: ACCEPTS
+    from: energy-loan-basic-income
+    to: energy-loan-basic-income-evidence
+    properties: {}
+  - type: INCLUDES
+    from: energy-loan-basic-income-evidence
+    to: basic-income-notice
+    properties: {}
+  - type: SUPPORTED_BY
+    from: energy-loan-basic-income
+    to: sgb2-debts
+    properties:
+      quote: Sofern Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung erbracht wird, können auch Schulden
+        übernommen werden
+  - type: HAS_REQUIREMENT
+    from: energy-debt-loan-jobcenter
+    to: energy-loan-no-installment
+    properties: {}
+  - type: ACCEPTS
+    from: energy-loan-no-installment
+    to: energy-loan-refusal-evidence
+    properties: {}
+  - type: INCLUDES
+    from: energy-loan-refusal-evidence
+    to: energy-installment-refusal
+    properties: {}
+  - type: SUPPORTED_BY
+    from: energy-loan-no-installment
+    to: jobcenter-energy-debts
+    properties:
+      quote: Nachweis vom Energielieferanten, dass keine Ratenzahlung möglich ist
+  - type: ADVICE_FROM
+    from: energy-loan-no-installment
+    to: energy-debt-counseling
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: energy-debt-loan-jobcenter
+    to: energy-loan-arrears
+    properties: {}
+  - type: ACCEPTS
+    from: energy-loan-arrears
+    to: energy-loan-arrears-evidence
+    properties: {}
+  - type: INCLUDES
+    from: energy-loan-arrears-evidence
+    to: energy-arrears-statement
+    properties: {}
+  - type: SUPPORTED_BY
+    from: energy-loan-arrears
+    to: jobcenter-energy-debts
+    properties:
+      quote: Nachweis über die Höhe der aktuellen Rückstände
+  - type: HAS_REQUIREMENT
+    from: energy-debt-loan-jobcenter
+    to: energy-loan-authorization
+    properties: {}
+  - type: ASKS
+    from: energy-loan-authorization
+    to: jobcenter-authorization-given
+    properties: {}
+  - type: SUPPORTED_BY
+    from: energy-loan-authorization
+    to: jobcenter-energy-debts
+    properties:
+      quote: Vollmacht, damit wir uns bei Bedarf mit Ihrem Energielieferanten in Verbindung setzen können
+  # Hilfe des Sozialamts
+  - type: ACHIEVES
+    from: energy-debt-help-social-office
+    to: prevent-energy-cutoff
+    properties: {}
+  - type: HANDLED_BY
+    from: energy-debt-help-social-office
+    to: district-social-office
+    properties:
+      region: Berlin
+  - type: DESCRIBED_BY
+    from: energy-debt-help-social-office
+    to: sgb12-debts
+    properties: {}
+  - type: DESCRIBED_BY
+    from: energy-debt-help-social-office
+    to: vzb-energy-cutoff
+    properties: {}
+  - type: DESCRIBED_BY
+    from: energy-debt-help-social-office
+    to: berlin-energy-debt-counseling
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: energy-debt-help-social-office
+    to: energy-social-no-basic-income
+    properties: {}
+  - type: ASKS
+    from: energy-social-no-basic-income
+    to: no-basic-income-support
+    properties: {}
+  - type: SUPPORTED_BY
+    from: energy-social-no-basic-income
+    to: vzb-energy-cutoff
+    properties:
+      quote: Wenn keine Ratenzahlung möglich ist, sollten Sie sich an das örtliche Jobcenter oder Sozialamt wenden.
+  - type: ADVICE_FROM
+    from: energy-social-no-basic-income
+    to: energy-debt-counseling
+    properties: {}
+  - type: HAS_REQUIREMENT
+    from: energy-debt-help-social-office
+    to: energy-social-emergency
+    properties: {}
+  - type: SUPPORTED_BY
+    from: energy-social-emergency
+    to: sgb12-debts
+    properties:
+      quote: Schulden können nur übernommen werden, wenn dies zur Sicherung der Unterkunft oder zur Behebung einer
+        vergleichbaren Notlage gerechtfertigt ist.
+  - type: ASKS
+    from: energy-social-emergency
+    to: energy-cutoff-threatened
+    properties: {}
+  - type: ADVICE_FROM
+    from: energy-social-emergency
+    to: energy-debt-counseling
+    properties: {}

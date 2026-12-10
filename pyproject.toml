@@ -1,0 +1,40 @@
+[project]
+name = "bridgepath"
+version = "0.1.0"
+description = "LLM agent that turns a family's situation into a source-backed plan for German bureaucracy, using Relate as private case graph."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "relate-db==1.2.0",          # Pin the Relate version
+    "langgraph>=1.2",
+    "langchain>=1.5",            # Select the model through init_chat_model configuration
+    "langchain-core>=1.8",
+    "langchain-ollama>=1.1",
+    "langchain-anthropic>=1.7",
+    "langchain-openai>=1.8",
+    "python-dotenv>=1.2",
+    "pyyaml>=6.0",
+    "fastapi>=0.120",
+    "uvicorn>=0.38",
+]
+
+[dependency-groups]
+# Build the catalog, validate the ontology and check live quotes.
+catalog = [
+    "neo4j>=6.4",
+    "jsonschema>=4.26",
+    "pypdf[crypto]>=7.1.1",
+]
+dev = [
+    "pytest>=9.2.0",
+]
+# Dependencies for the catalog retrieval evaluation.
+probes = ["fastembed>=0.9"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]

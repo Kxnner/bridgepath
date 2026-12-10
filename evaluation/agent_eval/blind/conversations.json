@@ -1,0 +1,117 @@
+[
+  {
+    "id": "B01",
+    "topics": ["arrival", "core"],
+    "turns": [
+      "bin seit montag in wedding bei meinem cousin. brauch ich da irgendwas fürs amt oder reicht es dass mein name am briefksten steht?",
+      "ja ich bin eingezogen, nicht nur zu besuch. ich will mich da anmelden. mein pass ist da. von meinem cousin hab ich bis jetzt nur ne whatsapp."
+    ]
+  },
+  {
+    "id": "B02",
+    "topics": ["arrival"],
+    "turns": [
+      "Hola, acabamos de llegar a Berlín. Mi hijo tiene diez años y no habla alemán. ¿Con quién hablo para que pueda ir a la escuela?",
+      "Estamos en Neukölln. Lo de la dirección lo veo otro día. Ahora solo quiero buscarle colegio."
+    ]
+  },
+  {
+    "id": "B03",
+    "topics": ["housing", "core"],
+    "turns": [
+      "miete ist schon wieder hoch. ich arbeite halbtags, vom jobcenter krieg ich nix. kann ich irgendwo nen zuschuss für die miete beantragen?",
+      "mietvertrag hab ich. warte, der auf meinem handy ist der alte von der letzten wohnung. für die jetzige hab ich keinen.",
+      "ok, ich möchte erstmal nur den mietzuschuss angehen."
+    ]
+  },
+  {
+    "id": "B04",
+    "topics": ["family"],
+    "turns": [
+      "die schule will 180€ bis freitag, sonst fährt meine tochter nicht mit. wir haben das geld echt nicht.",
+      "geht um drei übernachtungen. ich bekomm wohngeld, den bescheid hab ich als pdf.",
+      "ach nee warte, das war ein brief dass der antrag eingegangen ist. wir kriegen momentan weder wohngeld noch kinderzuschlag oder geld vom jobcenter.",
+      "ich will trotzdem rausfinden ob die fahrt bezahlt werden kann."
+    ]
+  },
+  {
+    "id": "B05",
+    "topics": ["health"],
+    "turns": [
+      "أنا في برلين وما عندي تأمين صحي. بدي أعرف وين ممكن أسأل عن التأمين، مو حالة طارئة.",
+      "Bitte auf Deutsch weiter. Ich bin gerade ohne Versicherung und möchte erst mal wissen, wo ich mich beraten lassen kann."
+    ]
+  },
+  {
+    "id": "B06",
+    "topics": ["daily-life", "core"],
+    "turns": [
+      "hab diese gelben briefe wegen rundfunk. muss das echt sein? ich krieg bürgergeld und hab den aktuellen bescheid hier.",
+      "ich will die befreiung beantragen. hochladen will ich den brief hier aber nich."
+    ]
+  },
+  {
+    "id": "B07",
+    "topics": ["money"],
+    "turns": [
+      "laut brief machen die mir nächste woche strom aus. kann ich denen vorschlagen das nach und nach zu zahlen?",
+      "uff. ich will hier doch erst mal gar nichts festhalten. bitte nichts dazu speichern, ich muss los."
+    ]
+  },
+  {
+    "id": "B08",
+    "topics": ["daily-life", "money"],
+    "turns": [
+      "bank sagt sie gibt mir kein konto. hab im moment gar keins. brauch eins damit lohn drauf kann.",
+      "nein, nix gepfändet. das war bei meiner schwester. ich will ein ganz normales konto für mich aufmachen."
+    ]
+  },
+  {
+    "id": "B09",
+    "topics": ["health"],
+    "turns": [
+      "kriege ewig keinen termin beim hautarzt. hab nen zettel vom hausarzt, hab aber keine ahnung was da für ne nummer drauf is.",
+      "hab grad in die mappe geguckt. ist doch nur die AU. keine überweisung und keinen code.",
+      "termin suchen will ich schon. aber bitte nicht so tun als hätte ich den code."
+    ]
+  },
+  {
+    "id": "B10",
+    "topics": ["family", "daily-life", "arrival"],
+    "turns": [
+      "My boy starts school next month and there are like six things in this folder. What do I even do first?",
+      "We’re in Berlin and already got his place.",
+      "He has a school ID now. Does that get him a cheaper bus ticket or is it only for school?",
+      "Sorry, different question. The child money hasn't come yet.",
+      "No application yet. We moved here last year, he was born abroad.",
+      "My sister says there's a number for taxes. I have mine but can't find his.",
+      "Forget the bus for now, it was just a question. I want to get the child benefit sorted.",
+      "Ich kann auch auf Deutsch weitermachen. Bitte nur beim Kindergeld bleiben."
+    ]
+  },
+  {
+    "id": "B11",
+    "topics": ["money"],
+    "turns": [
+      "app sagt kontopfändung. miete geht morgen ab, was mach ich mit diesem p konto?",
+      "ich will das konto behalten und vor der pfändung schützen. hab nur das eine.",
+      "schreib bitte nicht rein, dass die bank das schon umgestellt hat. das hat sie nicht."
+    ]
+  },
+  {
+    "id": "B12",
+    "topics": ["arrival", "core"],
+    "turns": [
+      "kannst du den termin beim amt absagen? äh ich weiß grad nich welches amt, mein bruder hat mir nur den screenshot geschickt.",
+      "lass stecken, ich frag erst mal meinen bruder. bitte hier nichts ändern."
+    ]
+  },
+  {
+    "id": "B13",
+    "topics": ["daily-life", "housing"],
+    "turns": [
+      "Selam, Berlin'de oturuyorum. Otobüse daha ucuza binmek için ne yapmam gerekiyor?",
+      "Almanca da olur. Wohngeld hab ich beantragt, aber ist noch nix bewilligt. Kann ich das günstigere Ticket trotzdem irgendwie klären?"
+    ]
+  }
+]
